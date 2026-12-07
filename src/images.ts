@@ -71,7 +71,7 @@ export function loadStaticImages(): number {
     const fileName = decodeURIComponent(url.split("/").pop() || "");
     const plant = findPlantByFilename(fileName);
     if (plant) {
-      plant.images.push({ url: encodeURI(url), isStatic: true, season: seasonFromFilename(fileName) });
+      plant.images.push({ url: encodeURI(import.meta.env.BASE_URL + url.slice(1)), isStatic: true, season: seasonFromFilename(fileName) });
       count++;
     }
   }

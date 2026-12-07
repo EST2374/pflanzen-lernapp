@@ -44,4 +44,8 @@ function plantImages(): Plugin {
   };
 }
 
-export default defineConfig({ plugins: [react(), plantImages()] });
+// Beim Build für GitHub Pages liegt die App unter https://est2374.github.io/pflanzen-lernapp/
+export default defineConfig(({ command }) => ({
+  base: command === "build" ? "/pflanzen-lernapp/" : "/",
+  plugins: [react(), plantImages()],
+}));
