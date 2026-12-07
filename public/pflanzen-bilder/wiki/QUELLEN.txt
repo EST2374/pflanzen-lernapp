@@ -19,11 +19,6 @@ spitz-ahorn-acer-platanoides--wiki3-winter-840sq.jpg
   Urheber: MurielBendel
   Lizenz: CC BY-SA 4.0
 
-berg-ahorn-acer-pseudoplatanus--wiki2-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Knoppen_van_een_esdoorn_(Acer_platanoides)._03-04-2023_(d.j.b.).jpg
-  Urheber: Dominicus Johannes Bergsma
-  Lizenz: CC BY-SA 4.0
-
 berg-ahorn-acer-pseudoplatanus--wiki3-winter-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Acer_pseudoplatanus_buds.jpg
   Urheber: MurielBendel
@@ -127,11 +122,6 @@ rote-hecken-berberitze-berberis-thunbergii-atropurpurea--wiki1-840sq.jpg
 rote-hecken-berberitze-berberis-thunbergii-atropurpurea--wiki2-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Berberis_thunbegrii_%27Atropurpurea%27._Locatie,_Tuinen_Mien_Ruys.jpg
   Urheber: Dominicus Johannes Bergsma
-  Lizenz: CC BY-SA 4.0
-
-rote-hecken-berberitze-berberis-thunbergii-atropurpurea--wiki3-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Berberis_thunbergii_(bud).jpg
-  Urheber: Alpsdake
   Lizenz: CC BY-SA 4.0
 
 haenge-birke-betula-pendula--wiki1-840sq.jpg
@@ -2011,30 +2001,15 @@ spitz-ahorn-acer-platanoides--wiki4-840sq.jpg
   Urheber: Janusz Krzyżek
   Lizenz: CC BY-SA 4.0
 
-spitz-ahorn-acer-platanoides--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Acer_platanoides_buds.jpg
-  Urheber: MurielBendel
-  Lizenz: CC BY-SA 4.0
-
 berg-ahorn-acer-pseudoplatanus--wiki6-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Acer_pseudoplatanus_in_nature_reserve_Skocicky_hrad_in_spring_2013.JPG
   Urheber: Chmee2
   Lizenz: CC BY-SA 3.0
 
-berg-ahorn-acer-pseudoplatanus--wiki7-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Acer_pseudoplatanus_buds.jpg
-  Urheber: MurielBendel
-  Lizenz: CC BY-SA 4.0
-
 silber-ahorn-acer-saccharinum--wiki4-sommer-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Acer_saccharinum_female_flowers.jpg
   Urheber: Daniel Cahen
   Lizenz: CC BY-SA 4.0
-
-silber-ahorn-acer-saccharinum--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Acer-saccharinum-bud.JPG
-  Urheber: Sten Porse
-  Lizenz: CC BY-SA 3.0
 
 feuer-ahorn-acer-tataricum-subsp-ginnala--wiki3-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Acer_tataricum_kz03.jpg
@@ -2056,11 +2031,6 @@ gewoehnliche-rosskastanie-aesculus-hippocastanum--wiki4-840sq.jpg
   Urheber: Dominicus Johannes Bergsma
   Lizenz: CC BY-SA 4.0
 
-gewoehnliche-rosskastanie-aesculus-hippocastanum--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Aesculus_hippocastanum_bud_and_its_sticky_cataphylls,_Spiers_Old_School_Grounds,_Beith.jpg
-  Urheber: Rosser1954
-  Lizenz: CC BY-SA 4.0
-
 schwarz-erle-alnus-glutinosa--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_02_by-dpc.jpg
   Urheber: David Perez
@@ -2075,11 +2045,6 @@ kupfer-felsenbirne-amelanchier-lamarckii--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Amelanchier_lamarckii_RF.jpg
   Urheber: Robert Flogaus-Faust
   Lizenz: CC BY 4.0
-
-kupfer-felsenbirne-amelanchier-lamarckii--wiki5-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Amelanchier_lamarckii_%C5%9Awido%C5%9Bliwa_Lamarcka_2017-04-09_01.jpg
-  Urheber: Agnieszka Kwiecień, Nova
-  Lizenz: CC BY-SA 4.0
 
 grossbluetige-berberitze-berberis-julianae--wiki2-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Berberis_julianae_B.jpg
@@ -2096,29 +2061,9 @@ grossbluetige-berberitze-berberis-julianae--wiki4-840sq.jpg
   Urheber: Agnieszka Kwiecień, Nova
   Lizenz: CC BY-SA 4.0
 
-grossbluetige-berberitze-berberis-julianae--wiki5-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Flower_buds_of_Berberis_julianae.jpg
-  Urheber: The original uploader was Gmihail at Serbian Wikipedia.
-  Lizenz: CC BY-SA 3.0 rs
-
 gruene-hecken-berberitze-berberis-thunbergii--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Berberis_thunbergii_Berberys_Thunberga_Katowice_Panewniki.jpg
   Urheber: Abraham
-  Lizenz: CC BY-SA 4.0
-
-gruene-hecken-berberitze-berberis-thunbergii--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Berberis_thunbergii_(bud).jpg
-  Urheber: Alpsdake
-  Lizenz: CC BY-SA 4.0
-
-rote-hecken-berberitze-berberis-thunbergii-atropurpurea--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Berberis_thunbegrii_%27Atropurpurea%27._Locatie,_Tuinen_Mien_Ruys.jpg
-  Urheber: Dominicus Johannes Bergsma
-  Lizenz: CC BY-SA 4.0
-
-rote-hecken-berberitze-berberis-thunbergii-atropurpurea--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Berberis_thunbergii_(bud).jpg
-  Urheber: Alpsdake
   Lizenz: CC BY-SA 4.0
 
 gewoehnliche-berberitze-berberis-vulgaris--wiki1-840sq.jpg
@@ -2191,26 +2136,6 @@ gewoehnlicher-erbsenstrauch-caragana-arborescens--wiki5-840sq.jpg
   Urheber: Juandev
   Lizenz: CC BY-SA 4.0
 
-gewoehnliche-hainbuche-carpinus-betulus--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Carpinus_betulus_-_Hunsr%C3%BCck_001.jpg
-  Urheber: Willow
-  Lizenz: CC BY 2.5
-
-gewoehnliche-hainbuche-carpinus-betulus--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Carpinus_betulus_Knospe_20160403.JPG
-  Urheber: Uoaei1
-  Lizenz: CC BY-SA 4.0
-
-scheinquitte-chaenomeles-x-superba--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:%E9%95%B7%E5%A3%BD%E5%86%A0%E6%B5%B7%E6%A3%A0-%E8%90%BD%E7%B4%85%E9%9D%9E%E6%98%AF%E7%84%A1%E6%83%85%E7%89%A9_Chaenomeles_x_superba_%27Longevity_Champion%27_-%E5%8D%97%E4%BA%AC%E8%8E%AB%E6%84%81%E6%B9%96_Nanjing_Mochou_Lake,_China-_(33582447226).jpg
-  Urheber: 阿橋 HQ
-  Lizenz: CC BY-SA 2.0
-
-scheinquitte-chaenomeles-x-superba--wiki5-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Chaenomeles_x_superba_%27nicolina%27_(chinese_kwee)._Locatie._Tuinreservaat_Jonkervallei_01.JPG
-  Urheber: Dominicus Johannes Bergsma
-  Lizenz: CC BY-SA 4.0
-
 gewoehnliche-waldrebe-clematis-vitalba--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Clematis_vitalba_MHNT.BOT.2006.70.1.jpg
   Urheber: Roger Culos
@@ -2220,11 +2145,6 @@ gewoehnliche-waldrebe-clematis-vitalba--wiki5-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Clematis_vitalba_RF.jpg
   Urheber: Robert Flogaus-Faust
   Lizenz: CC BY 4.0
-
-kornelkirsche-cornus-mas--wiki3-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_ul._Kopernika_27_Pomnik_przyrody_Dere%C5%84_jadalny_Cornus_mas.jpg
-  Urheber: Janusz Krzyżek
-  Lizenz: CC BY-SA 4.0
 
 kornelkirsche-cornus-mas--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Cornus_mas_Dere%C5%84_w%C5%82a%C5%9Bciwy_2023-04-16_02.jpg
@@ -2246,24 +2166,9 @@ gewoehnliche-hasel-corylus-avellana--wiki4-840sq.jpg
   Urheber: Sdjurovic
   Lizenz: CC BY-SA 4.0
 
-gewoehnliche-hasel-corylus-avellana--wiki5-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Corylus_avellana_(Bud_leaf_and_fertilized_flower).JPG
-  Urheber: Abalg
-  Lizenz: CC BY 3.0
-
 baum-hasel-corylus-colurna--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Corylus_colurna_WOR_-_2021-07-23_-_037a.jpg
   Urheber: Martinus KE
-  Lizenz: CC BY-SA 4.0
-
-baum-hasel-corylus-colurna--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Corylus_colurna_buds_TP01.jpg
-  Urheber: Tobias 67
-  Lizenz: CC BY-SA 4.0
-
-teppich-zwergmispel-cotoneaster-dammeri--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:2018-06-18_(114)_Cotoneaster_dammeri_(carpet_cotoneaster)_at_Bichlh%C3%A4usl_in_Frankenfels,_Austria.jpg
-  Urheber: GT1976
   Lizenz: CC BY-SA 4.0
 
 teppich-zwergmispel-cotoneaster-dammeri--wiki5-840sq.jpg
@@ -2281,11 +2186,6 @@ faecher-zwergmispel-cotoneaster-horizontalis--wiki5-840sq.jpg
   Urheber: Agnieszka Kwiecień, Nova
   Lizenz: CC BY-SA 4.0
 
-eingriffliger-weissdorn-crataegus-monogyna--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Crataegus_monogyna_G%C5%82%C3%B3g_jednoszyjkowy_2020-04-19_01.jpg
-  Urheber: Agnieszka Kwiecień, Nova
-  Lizenz: CC BY-SA 4.0
-
 eingriffliger-weissdorn-crataegus-monogyna--wiki5-winter-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Crataegus_monogyna_bud_spine.jpg
   Urheber: MurielBendel
@@ -2295,11 +2195,6 @@ edel-ginster-cytisus-scoparius--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Cytisus_scoparius02.jpg
   Urheber: Meneerke bloem
   Lizenz: CC BY-SA 3.0
-
-edel-ginster-cytisus-scoparius--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Cytisus_scoparius_Trefdraeth_buds.jpg
-  Urheber: Kieran Roy Powell
-  Lizenz: CC BY 4.0
 
 gewoehnlicher-seidelbast-daphne-mezereum--wiki1-sommer-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Daphne_mezereum_flowers_-_Keila.jpg
@@ -2341,25 +2236,10 @@ schnee-heide-erica-carnea--wiki5-840sq.jpg
   Urheber: Krzysztof Ziarnek, Kenraiz
   Lizenz: CC BY-SA 4.0
 
-fluegel-spindelstrauch-euonymus-alatus--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Euonymus_alatus_-_%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%BA%D0%B0_%D0%B3%D1%80%D0%B0%D0%B4%D0%B8%D0%BD%D0%B0_%D0%A1%D0%BA%D0%BE%D0%BF%D1%98%D0%B5_01.jpg
-  Urheber: Dandarmkd
-  Lizenz: CC BY-SA 4.0
-
-fluegel-spindelstrauch-euonymus-alatus--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Euonymus_alatus_buds.JPG
-  Urheber: Mykola Swarnyk
-  Lizenz: CC BY-SA 3.0
-
 gewoehnliches-pfaffenhuetchen-euonymus-europaeus--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Euonymus_europaeus_01_ies.jpg
   Urheber: Frank Vincentz
   Lizenz: CC BY-SA 3.0
-
-gewoehnliches-pfaffenhuetchen-euonymus-europaeus--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Euonymus_europaeus_buds.jpg
-  Urheber: MurielBendel
-  Lizenz: CC BY-SA 4.0
 
 kriechender-spindelstrauch-euonymus-fortunei-var-radicans--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Euonymus_fortunei1.jpg
@@ -2376,30 +2256,10 @@ kriechender-spindelstrauch-euonymus-fortunei-var-radicans--wiki6-840sq.jpg
   Urheber: DouglasGoldman
   Lizenz: CC BY-SA 4.0
 
-blut-buche-fagus-sylvatica-atropunicea--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Fagus_sylvatica_%27Atropunicea%27_Buk_pospolity_2019-04-06_01.jpg
-  Urheber: Agnieszka Kwiecień, Nova
-  Lizenz: CC BY-SA 4.0
-
-blut-buche-fagus-sylvatica-atropunicea--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Fagus_sylvatica_bud_p.jpg
-  Urheber: Przykuta
-  Lizenz: CC BY-SA 2.5
-
-schling-fluegelknoeterich-fallopia-baldschuanica--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Schlingkn%C3%B6terich_(Fallopia_baldschuanica).jpg
-  Urheber: Palauenc05
-  Lizenz: CC BY-SA 4.0
-
 schling-fluegelknoeterich-fallopia-baldschuanica--wiki5-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Fallopia_baldschuanica_infructescence.jpg
   Urheber: 
   Lizenz: CC BY-SA 3.0
-
-forsythie-forsythia-x-intermedia--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Forsythia_%C3%97_intermedia,_Mount_Lebanon,_2015-04-14,_02.jpg
-  Urheber: Cbaile19
-  Lizenz: CC0
 
 forsythie-forsythia-x-intermedia--wiki5-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Forsythia_x_intermedia_01.JPG
@@ -2411,11 +2271,6 @@ gewoehnliche-esche-fraxinus-excelsior--wiki4-840sq.jpg
   Urheber: Agnes Monkelbaan
   Lizenz: CC BY-SA 4.0
 
-gewoehnliche-esche-fraxinus-excelsior--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Ash_(Fraxinus_excelsior)_twig_bud_(8251386379).jpg
-  Urheber: AnemoneProjectors (talk)
-  Lizenz: CC BY-SA 2.0
-
 japanische-zaubernuss-hamamelis-japonica--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Hamamelis_japonica_shrub_august.jpg
   Urheber: 
@@ -2424,11 +2279,6 @@ japanische-zaubernuss-hamamelis-japonica--wiki4-840sq.jpg
 japanische-zaubernuss-hamamelis-japonica--wiki5-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Hamamelis_japonica_Oczar_japo%C5%84ski_2019-05-05_01.jpg
   Urheber: Agnieszka Kwiecień, Nova
-  Lizenz: CC BY-SA 4.0
-
-japanische-zaubernuss-hamamelis-japonica--wiki6-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Hamamelis_japonica_(bud).JPG
-  Urheber: Alpsdake
   Lizenz: CC BY-SA 4.0
 
 chinesische-zaubernuss-hamamelis-mollis--wiki1-840sq.jpg
@@ -2460,11 +2310,6 @@ gewoehnlicher-efeu-hedera-helix--wiki4-sommer-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:(MHNT)_Hedera_helix_-_immature_inflorescences.jpg
   Urheber: Didier Descouens
   Lizenz: CC BY-SA 4.0
-
-gewoehnlicher-efeu-hedera-helix--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Bud_Sport._A_Variegated_Ivy_(Hedera_helix)._Chapeltoun,_North_Ayrshire.jpg
-  Urheber: Rosser1954
-  Lizenz: CC BY 4.0
 
 sanddorn-hippophae-rhamnoides--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:20150627Hippophae_rhamnoides2.jpg
@@ -2506,20 +2351,10 @@ gewoehnliche-stechpalme-ilex-aquifolium--wiki5-840sq.jpg
   Urheber: Sten Porse
   Lizenz: CC BY-SA 3.0
 
-gewoehnlicher-goldregen-laburnum-anagyroides--wiki4-sommer-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:2014_07_Selva_di_Progno_(VR)_Italy_-_Giazza_-_Val_Fraselle_-_forest_Laburnum_anagyroides%27s_flowers_-_Ctg_Baldo_Lessinia_org_photo_Paolo_Villa_FOTO6809bis2.JPG
-  Urheber: Paolo Villa
-  Lizenz: CC BY-SA 4.0
-
 gewoehnlicher-goldregen-laburnum-anagyroides--wiki5-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Laburnum_anagyroides_Medik._Cytise_-_Aubour_JdP.jpg
   Urheber: Jebulon
   Lizenz: CC0
-
-echter-lavendel-lavandula-angustifolia--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Lavendel_Mailette_(Lavandula_angustifolia)_Blumeng%C3%A4rten_Hirschstetten_Wien_2014_c.jpg
-  Urheber: Manfred Werner - Tsui
-  Lizenz: CC BY-SA 3.0
 
 echter-lavendel-lavandula-angustifolia--wiki6-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:LAVANDULA_ANGUSTIFOLIA_-_S%C3%92BOL_-_IB-821_(Esp%C3%ADgol).jpg
@@ -2551,11 +2386,6 @@ gewoehnlicher-liguster-ligustrum-vulgare--wiki4-840sq.jpg
   Urheber: AnRo0002
   Lizenz: CC0
 
-gewoehnlicher-liguster-ligustrum-vulgare--wiki5-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Ligustrum_vulgare_buds_leaves.jpg
-  Urheber: MurielBendel
-  Lizenz: CC BY-SA 4.0
-
 heckenmyrte-lonicera-nitida-elegant--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Lonicera_nitida_%27Lemon_Beauty%27_-_Los_Angeles_County_Arboretum_and_Botanic_Garden_-_Arcadia,_CA_-_DSC03078.jpg
   Urheber: Daderot
@@ -2579,21 +2409,6 @@ tatarische-heckenkirsche-lonicera-tatarica--wiki5-sommer-840sq.jpg
 gewoehnliche-mahonie-mahonia-aquifolium--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Bessen_van_een_Mahonia_aquifolium._17-08-2025._(actm.)_02.jpg
   Urheber: Agnes Monkelbaan
-  Lizenz: CC BY-SA 4.0
-
-gewoehnliche-mahonie-mahonia-aquifolium--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Mahonia_aquifolium_buds.jpg
-  Urheber: Green Yoshi
-  Lizenz: CC BY-SA 3.0
-
-dickmaennchen-pachysandra-terminalis--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Pachysandra_terminalis_Runianka_japo%C5%84ska_2019-10-26_02.jpg
-  Urheber: Agnieszka Kwiecień, Nova
-  Lizenz: CC BY-SA 4.0
-
-dickmaennchen-pachysandra-terminalis--wiki5-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Pachysandra_terminalis_Runianka_japo%C5%84ska_2019-10-26_01.jpg
-  Urheber: Agnieszka Kwiecień, Nova
   Lizenz: CC BY-SA 4.0
 
 wilder-wein-parthenocissus-quinquefolia--wiki1-840sq.jpg
@@ -2620,21 +2435,6 @@ wilder-wein-parthenocissus-quinquefolia--wiki5-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Parthenocissus_quinquefolia_on_wall,_November_1,_2008.jpg
   Urheber: Ragesoss
   Lizenz: CC BY-SA 3.0
-
-selbstklimmender-wilder-wein-parthenocissus-tricuspidata-veitchii--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Chicago_Botanic_Gdn,_Bulb_Gdn_180721_184_Eucomis_%27Glow_Sticks%27_Pineapple_Lily,_Galtonia_candicans,_Parthenocissus_tricuspidata_%27Veitchii%27,_Stephanandra_incisa_%27Crispa%27.jpg
-  Urheber: cultivar413
-  Lizenz: CC BY 2.0
-
-selbstklimmender-wilder-wein-parthenocissus-tricuspidata-veitchii--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Parthenocissus_tricuspidata_winter_bud.jpg
-  Urheber: Kingfiser
-  Lizenz: CC BY-SA 4.0
-
-ahornblaettrige-platane-platanus-x-hispanica--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:%C3%81rbol_pl%C3%A1tano_de_sombra,_platanus_hispanica,_en_Rasquera,_Terra_Alta.jpg
-  Urheber: Juan Emilio Prades Bel
-  Lizenz: CC BY 4.0
 
 ahornblaettrige-platane-platanus-x-hispanica--wiki5-winter-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Platanus_%C3%97hispanica_bud,_side_view.jpg
@@ -2696,50 +2496,15 @@ japanische-blueten-kirsche-prunus-serrulata--wiki5-winter-840sq.jpg
   Urheber: Alpsdake
   Lizenz: CC BY-SA 3.0
 
-mittelmeer-feuerdorn-pyracantha-coccinea--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Pyracantha_coccinea_ognik_szkar%C5%82atny_Franciszka%C5%84ska_Katowice_PL.jpg
-  Urheber: Abraham
-  Lizenz: CC BY 4.0
-
-mittelmeer-feuerdorn-pyracantha-coccinea--wiki5-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Pyracantha_coccinea_ognik_szkar%C5%82atny_Franciszka%C5%84ska_Katowice_spring.jpg
-  Urheber: Abraham
-  Lizenz: CC BY 4.0
-
 trauben-eiche-quercus-petraea--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Quercus_petraea_02.jpg
   Urheber: 
   Lizenz: CC BY-SA 2.5
 
-trauben-eiche-quercus-petraea--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:2013-04-02_1_Quercus-petraea-buds.JPG
-  Urheber: Sten
-  Lizenz: CC BY-SA 3.0
-
 stiel-eiche-quercus-robur--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Quercus_robur.jpg
   Urheber: 
   Lizenz: CC BY-SA 3.0
-
-stiel-eiche-quercus-robur--wiki6-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Dormant_buds_on_twig_of_English_Oak_Quercus_robur_5523.jpg
-  Urheber: JonRichfield
-  Lizenz: CC BY-SA 3.0
-
-amerikanische-rot-eiche-quercus-rubra--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Quercus_rubra_buds_and_leaf_scar.jpg
-  Urheber: Kingfiser
-  Lizenz: CC BY-SA 4.0
-
-catawba-rhododendron-rhododendron-catawbiense--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Rhododendron_catawbiense_infructescence_%C3%96BG_Bayreuth_(02).jpg
-  Urheber: El Grafo
-  Lizenz: CC BY-SA 4.0
-
-catawba-rhododendron-rhododendron-catawbiense--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Rhododendron_catawbiense_bud_%C3%96BG_Bayreuth.jpg
-  Urheber: El Grafo
-  Lizenz: CC BY-SA 4.0
 
 japanische-azalee-rhododendron-molle-subsp-japonicum--wiki1-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Rhododendron_molle_ssp._japonicum_-_University_of_Copenhagen_Botanical_Garden_-_DSC07584.JPG
@@ -2771,25 +2536,10 @@ blut-johannisbeere-ribes-sanguineum--wiki4-840sq.jpg
   Urheber: J Straka
   Lizenz: CC BY 4.0
 
-blut-johannisbeere-ribes-sanguineum--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:(Ribes_sanguineum_buds_in_California_Botanic_Garden,_United_States)_-_DPLA_-_7fd8440f2224d265971eda190293aa85.jpg
-  Urheber: Carlquist, Sherwin John, 1930-2021
-  Lizenz: CC BY 4.0
-
-gewoehnliche-robinie-robinia-pseudoacacia--wiki4-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Concealed_bud_of_Robinia_pseudoacacia_sprouting_(side).jpg
-  Urheber: Kingfiser
-  Lizenz: CC BY-SA 4.0
-
 hunds-rose-rosa-canina--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Rosa_canina_focus_stacked-20220522-RM-123334.jpg
   Urheber: Ermell
   Lizenz: CC BY-SA 4.0
-
-hunds-rose-rosa-canina--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Rosa_canina,_bud_-_geograph.org.uk_-_6495538.jpg
-  Urheber: Bob Harvey
-  Lizenz: CC BY-SA 2.0
 
 vielbluetige-rose-rosa-multiflora--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Rosa_multiflora,_2023-05-20,_Peters_Township,_01.jpg
@@ -2831,11 +2581,6 @@ kartoffel-rose-rosa-rugosa--wiki4-840sq.jpg
   Urheber: Michel Langeveld
   Lizenz: CC BY-SA 4.0
 
-kartoffel-rose-rosa-rugosa--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Rosa_rugosa_buds.jpg
-  Urheber: DickClarkMises
-  Lizenz: CC0
-
 trauer-weide-salix-alba-tristis--wiki3-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Salix_alba_-_Lake_Constance.jpg
   Urheber: H. Zell
@@ -2861,11 +2606,6 @@ sal-weide-salix-caprea--wiki5-840sq.jpg
   Urheber: Vladimír Fuka
   Lizenz: CC BY 4.0
 
-schwarzer-holunder-sambucus-nigra--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Sambucus_nigra_buds.jpg
-  Urheber: El Grafo
-  Lizenz: CC BY-SA 3.0
-
 gewoehnliche-eberesche-sorbus-aucuparia--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Sorbus_aucuparia_water_sprouts_(01).jpg
   Urheber: Rasbak
@@ -2876,50 +2616,10 @@ gewoehnliche-eberesche-sorbus-aucuparia--wiki5-winter-840sq.jpg
   Urheber: MurielBendel
   Lizenz: CC BY-SA 4.0
 
-braut-spierstrauch-spiraea-x-arguta--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Spiraea_%C3%97arguta.jpg
-  Urheber: JJ Harrison (https://www.jjharrison.com.au/)
-  Lizenz: CC BY-SA 3.0
-
-braut-spierstrauch-spiraea-x-arguta--wiki5-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Ruhland,_Hainwiesenweg_H%C3%B6he_Ortrander_Str._7,_Braut-Spierstrauch_(Spiraea_%C3%97_arguta)_bl%C3%BChend,_Sp%C3%A4tfr%C3%BChling,_03.jpg
-  Urheber: Wilhelm Zimmerling PAR
-  Lizenz: CC BY-SA 4.0
-
-dickichtbildende-schneebeere-symphoricarpos-albus-var-laevigatus--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Buds_and_berries,_Symphoricarpos_albus.jpg
-  Urheber: Dominic Nelson
-  Lizenz: CC BY-SA 4.0
-
-gewoehnlicher-flieder-syringa-vulgaris--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Syringa_vulgaris,_Jela%C5%A1ni%C4%8Dka_klisura,_Ni%C5%A1,_Srbija.jpg
-  Urheber: Aporia.j
-  Lizenz: CC BY-SA 4.0
-
-gewoehnlicher-flieder-syringa-vulgaris--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Bud_syringa_vulg.jpg
-  Urheber: Karelj
-  Lizenz: Public domain
-
 winter-linde-tilia-cordata--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_ul._Pod_Strzech%C4%85_pomnik_przyrody._Lipa_drobnolistna_-_Tilia_cordata.jpg
   Urheber: Janusz Krzyżek (Januszk57)
   Lizenz: CC BY-SA 4.0
-
-winter-linde-tilia-cordata--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Tilia-cordata-buds.JPG
-  Urheber: Sten Porse
-  Lizenz: CC BY-SA 3.0
-
-gefuellter-schneeball-viburnum-opulus-roseum--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Viburnum_opulus_%27Roseum%27_Kalina_koralowa_odm._p%C5%82onna_2021-06-02_03.jpg
-  Urheber: Agnieszka Kwiecień, Nova
-  Lizenz: CC BY-SA 4.0
-
-gefuellter-schneeball-viburnum-opulus-roseum--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Viburnum_opulus_bud_kz1.JPG
-  Urheber: Kenraiz
-  Lizenz: CC BY-SA 3.0
 
 gemeines-grosses-immergruen-vinca-major--wiki1-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Korina_2016-04-19_Vinca_major_5.jpg
@@ -2961,50 +2661,15 @@ liebliche-weigelie-weigela-florida--wiki4-sommer-840sq.jpg
   Urheber: Thadguidry
   Lizenz: CC0
 
-liebliche-weigelie-weigela-florida--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Weigela_florida,_red,_buds_01.jpg
-  Urheber: Thadguidry
-  Lizenz: CC0
-
 chinesischer-blauregen-wisteria-sinensis--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Wisteria_sinensis,_Santa_Coloma_de_Farners.jpg
   Urheber: Josep Gesti
-  Lizenz: CC BY-SA 4.0
-
-chinesischer-blauregen-wisteria-sinensis--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Chinese_wisteria_(Wisteria_sinensis)_buds_on_chain-link_fence,_Ponte_de_Sor,_Portugal_(approx._GPS_location)_julesvernex2.jpg
-  Urheber: Jules Verne Times Two
-  Lizenz: CC BY-SA 4.0
-
-grau-tanne-abies-concolor--wiki4-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Abies_concolor_%27Wintergold%27_Jod%C5%82a_kalifornijska_2023-04-30_02.jpg
-  Urheber: Agnieszka Kwiecień, Nova
-  Lizenz: CC BY-SA 4.0
-
-grau-tanne-abies-concolor--wiki5-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Abies_concolor_Jod%C5%82a_kalifornijska_2019-05-29_01.jpg
-  Urheber: Agnieszka Kwiecień, Nova
   Lizenz: CC BY-SA 4.0
 
 nordmanns-tanne-abies-nordmanniana--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Abies_nordmanniana_female_cone_(Karachay-Cherkessia,_Russia)_2.jpg
   Urheber: Anastasiia Merkulova
   Lizenz: CC BY 4.0
-
-nordmanns-tanne-abies-nordmanniana--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Abies_nordmanniana_apical_buds.jpg
-  Urheber: Юлия Захаренко
-  Lizenz: CC BY 4.0
-
-blaue-atlas-zeder-cedrus-atlantica-glauca--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Cedrus_libani_subsp._atlantica_%27Glauca%27_Cedr_atlaski_siny_2021-10-02_01.jpg
-  Urheber: Agnieszka Kwiecień, Nova
-  Lizenz: CC BY-SA 4.0
-
-blaue-atlas-zeder-cedrus-atlantica-glauca--wiki5-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Cedrus_libani_subsp._atlantica_%27Glauca%27_Cedr_atlaski_siny_2021-10-02_03.jpg
-  Urheber: Agnieszka Kwiecień, Nova
-  Lizenz: CC BY-SA 4.0
 
 lawsons-scheinzypresse-chamaecyparis-lawsoniana--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Cipreskegels_van_een_Chamaecyparis_lawsoniana)._02-09-2025._(actm.)_01.jpg
@@ -3026,25 +2691,10 @@ zwerg-muschel-scheinzypresse-chamaecyparis-obtusa-nana-gracilis--wiki5-840sq.jpg
   Urheber: Agnieszka Kwiecień, Nova
   Lizenz: CC BY-SA 4.0
 
-ginkgo-ginkgo-biloba--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Ginkgo_bonsai_D170311_(bud_and_spider).jpg
-  Urheber: Tangopaso
-  Lizenz: Public domain
-
-chinesischer-wacholder-juniperus-chinensis--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Juniperus_chinensis_%27Shimpku%27_at_Akola1.jpg
-  Urheber: Yogdes
-  Lizenz: CC BY-SA 4.0
-
 chinesischer-wacholder-juniperus-chinensis--wiki5-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Juniperus_chinensis_%27Shimpku%27_at_Akola2.jpg
   Urheber: Yogdes
   Lizenz: CC BY-SA 4.0
-
-irischer-saeulen-wacholder-juniperus-communis-hibernica--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Ars_Natura_X3_-_B%C3%A4ume_der_Zukunft_-_Juniperus_communis_%27Hibernica%27_2020-04-25.JPG
-  Urheber: Baummapper
-  Lizenz: CC BY-SA 3.0 de
 
 irischer-saeulen-wacholder-juniperus-communis-hibernica--wiki5-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:JuniperusCommunisAlpina.jpg
@@ -3054,11 +2704,6 @@ irischer-saeulen-wacholder-juniperus-communis-hibernica--wiki5-840sq.jpg
 europaeische-laerche-larix-decidua--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Bergtocht_van_Peio_Paese_naar_Lago_Covel_in_het_Nationaal_park_Stelvio_(Itali%C3%AB)._Wond_van_een_afgebroken_tak._Europese_larix_(Larix_decidua)_02.jpg
   Urheber: Dominicus Johannes Bergsma
-  Lizenz: CC BY-SA 4.0
-
-europaeische-laerche-larix-decidua--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Larix_decidua_5_Knospe_Geschinen_Februar_2011.jpg
-  Urheber: MurielBendel
   Lizenz: CC BY-SA 4.0
 
 japanische-laerche-larix-kaempferi--wiki4-840sq.jpg
@@ -3076,30 +2721,10 @@ gewoehnliche-fichte-picea-abies--wiki4-840sq.jpg
   Urheber: The original uploader was MPF at English Wikipedia.
   Lizenz: CC BY-SA 3.0
 
-gewoehnliche-fichte-picea-abies--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Picea_abies_shoot_with_buds,_Sogndal,_Norway.jpg
-  Urheber: Bjørn Erik Pedersen
-  Lizenz: CC BY-SA 4.0
-
-serbische-fichte-picea-omorika--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Picea_omorika,_Tara_%D0%9D%D0%9F03_04.jpg
-  Urheber: Original: PANJAVISION; this edit: MPF
-  Lizenz: CC BY-SA 4.0
-
-serbische-fichte-picea-omorika--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Picea_omorika_needles-buds_adaxial_abaxial.jpg
-  Urheber: The original uploader was Gmihail at Serbian Wikipedia.
-  Lizenz: CC BY-SA 3.0 rs
-
 berg-kiefer-pinus-mugo--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Pinus_mugo_Sosna_g%C3%B3rska_2013-08-11_01.jpg
   Urheber: Agnieszka Kwiecień, Nova
   Lizenz: CC BY-SA 4.0
-
-berg-kiefer-pinus-mugo--wiki5-winter-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Pinus_mugo_bud.jpg
-  Urheber: USDA-NRCS PLANTS Database / Herman, D.E. et al. 1996. North Dakota tree handbook. USDA NRCS ND State Soil Conservation Committee; NDSU Extension and Western Area Power Admin., Bismarck, ND.
-  Lizenz: Public domain
 
 oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--wiki1-winter-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Pinus_nigra_buds_Bulgaria.jpg
@@ -3121,25 +2746,10 @@ europaeische-eibe-taxus-baccata--wiki5-840sq.jpg
   Urheber: Michel Langeveld
   Lizenz: CC BY-SA 4.0
 
-gold-garbe-achillea-filipendulina--wiki4-sommer-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:00_3068_Bl%C3%BCtenstand_der_Goldgarbe_(Achillea_filipendulina).jpg
-  Urheber: W. Bulach
-  Lizenz: CC BY-SA 4.0
-
 gold-garbe-achillea-filipendulina--wiki5-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Achillea_filipendulina_-_Botanischer_Garten_Mainz_IMG_5610.JPG
   Urheber: Oceancetaceen - Alice Chodura
   Lizenz: CC BY-SA 3.0
-
-rotlaubiger-kriechender-guensel-ajuga-reptans-atropurpurea--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Ajuga_reptans_%27Atropurpurea%27_D%C4%85br%C3%B3wka_roz%C5%82ogowa_2023-05-05_03.jpg
-  Urheber: Agnieszka Kwiecień, Nova
-  Lizenz: CC BY-SA 4.0
-
-rotlaubiger-kriechender-guensel-ajuga-reptans-atropurpurea--wiki5-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Ajuga_reptans_%27Atropurpurea%27_D%C4%85br%C3%B3wka_roz%C5%82ogowa_2023-05-05_02.jpg
-  Urheber: Agnieszka Kwiecień, Nova
-  Lizenz: CC BY-SA 4.0
 
 weicher-frauenmantel-alchemilla-mollis--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Alchemilla_mollis_kz04.jpg
@@ -3151,35 +2761,15 @@ weicher-frauenmantel-alchemilla-mollis--wiki5-840sq.jpg
   Urheber: Agnieszka Kwiecień, Nova
   Lizenz: CC BY-SA 4.0
 
-gewoehnliche-grasnelke-armeria-maritima--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:2018-05-22_(111)_Armeria_maritima_(white_sea_thrift)_at_Bichlh%C3%A4usl_in_Frankenfels,_Austria.jpg
-  Urheber: GT1976
-  Lizenz: CC BY-SA 4.0
-
 gewoehnliche-grasnelke-armeria-maritima--wiki5-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Armeria_maritima,_Bellhouse_Park.jpg
   Urheber: Arrecife
-  Lizenz: CC BY-SA 4.0
-
-garten-astilbe-astilbe-x-arendsii--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Tawu%C5%82ka_~21nfwvsh~_Astilbe_Arendsa_%27Granat%27.jpg
-  Urheber: Grzegorz W. Tężycki
   Lizenz: CC BY-SA 4.0
 
 garten-astilbe-astilbe-x-arendsii--wiki5-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Astilbe_arendsii_01.JPG
   Urheber: AfroBrazilian
   Lizenz: CC BY-SA 3.0
-
-blaukissen-aubrieta-x-cultorum--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Aubrieta_%C3%97_cultorum_%C5%BBagwin_ogrodowy_2023-04-16_02.jpg
-  Urheber: Agnieszka Kwiecień, Nova
-  Lizenz: CC BY-SA 4.0
-
-blaukissen-aubrieta-x-cultorum--wiki5-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Aubrieta_%C3%97_cultorum_%C5%BBagwin_ogrodowy_2023-04-16_04.jpg
-  Urheber: Agnieszka Kwiecień, Nova
-  Lizenz: CC BY-SA 4.0
 
 altai-herzblatt-bergenie-bergenia-cordifolia--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Bergenia_crassifolia_-_Piazzo_01.jpg
@@ -3228,11 +2818,6 @@ silber-hornkraut-cerastium-biebersteinii--wiki6-840sq.jpg
 
 garten-rittersporn-delphinium-in-sorten--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Delphinium_%27Summer_Skies%27_Ostr%C3%B3%C5%BCka_2022-06-12_02.jpg
-  Urheber: Agnieszka Kwiecień, Nova
-  Lizenz: CC BY-SA 4.0
-
-garten-rittersporn-delphinium-in-sorten--wiki5-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Delphinium_%27Summer_Skies%27_Ostr%C3%B3%C5%BCka_2022-06-12_03.jpg
   Urheber: Agnieszka Kwiecień, Nova
   Lizenz: CC BY-SA 4.0
 
@@ -3306,11 +2891,6 @@ blutroter-storchschnabel-geranium-sanguineum--wiki5-840sq.jpg
   Urheber: Krzysztof Ziarnek, Kenraiz
   Lizenz: CC BY-SA 4.0
 
-funkie-hosta-in-sorten--wiki3-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Ontluikende_bloemknoppen_van_een_Hosta_%27June%27._21-07-2020_(d.j.b.)_01.jpg
-  Urheber: Dominicus Johannes Bergsma
-  Lizenz: CC BY-SA 4.0
-
 funkie-hosta-in-sorten--wiki4-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Hosta_Bressingham_Blue.JPG
   Urheber: 
@@ -3341,19 +2921,9 @@ sibirische-schwertlilie-iris-sibirica--wiki5-sommer-840sq.jpg
   Urheber: W. Bulach
   Lizenz: CC BY-SA 4.0
 
-deutsche-schwertlilie-iris-x-germanica--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:00_1238_Deutsche_Schwertlilie_(Iris_%C3%97_germanica).jpg
-  Urheber: W. Bulach
-  Lizenz: CC BY-SA 4.0
-
 deutsche-schwertlilie-iris-x-germanica--wiki5-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Iris_%C3%97_germanica_kz01.jpg
   Urheber: Krzysztof Ziarnek, Kenraiz
-  Lizenz: CC BY-SA 4.0
-
-fruehlings-nabelnuesschen-omphalodes-verna--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Omphalodes_verna_U%C5%82udka_wiosenna_2021-04-05_02.jpg
-  Urheber: Agnieszka Kwiecień, Nova
   Lizenz: CC BY-SA 4.0
 
 fruehlings-nabelnuesschen-omphalodes-verna--wiki5-840sq.jpg
@@ -3361,30 +2931,15 @@ fruehlings-nabelnuesschen-omphalodes-verna--wiki5-840sq.jpg
   Urheber: Krzysztof Ziarnek, Kenraiz
   Lizenz: CC BY-SA 4.0
 
-chinesische-pfingstrose-paeonia-lactiflora--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Paeonia_lactiflora_%27Le_Jour%27_2019-06-01_05.jpg
-  Urheber: Agnieszka Kwiecień, Nova
-  Lizenz: CC BY-SA 4.0
-
 chinesische-pfingstrose-paeonia-lactiflora--wiki5-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Paeonia_lactiflora_Gold_Standard_2015_01.jpg
   Urheber: Agnieszka Kwiecień, Nova
-  Lizenz: CC BY-SA 4.0
-
-bauerngarten-pfingstrose-paeonia-officinalis--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:PAEONIA_OFFICINALIS_-_MONTSEC_-_IB-200_(Pe%C3%B2nia_de_muntanya).jpg
-  Urheber: Isidre blanc
   Lizenz: CC BY-SA 4.0
 
 bauerngarten-pfingstrose-paeonia-officinalis--wiki5-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Paeonia_officinalis_2_RF.jpg
   Urheber: Robert Flogaus-Faust
   Lizenz: CC BY 4.0
-
-tuerkischer-mohn-papaver-orientale--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Papaver_ori%C3%ABntale._Locatie,_Tuinen_Mien_Ruys_02.jpg
-  Urheber: Dominicus Johannes Bergsma
-  Lizenz: CC BY-SA 4.0
 
 tuerkischer-mohn-papaver-orientale--wiki5-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Oranje_Papaver_orientale_d.j.b_01.jpg
@@ -3506,11 +3061,6 @@ europaeischer-straussenfarn-matteuccia-struthiopteris--wiki6-840sq.jpg
   Urheber: Krzysztof Ziarnek, Kenraiz
   Lizenz: CC BY-SA 4.0
 
-maerzenbecher-leucojum-vernum--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Fr%C3%BChlings-Knotenblume_(Leucojum_vernum)-20230220-RM-161056.jpg
-  Urheber: Ermell
-  Lizenz: CC BY-SA 4.0
-
 maerzenbecher-leucojum-vernum--wiki5-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Leucojum_vernum_4_RF.jpg
   Urheber: Robert Flogaus-Faust
@@ -3534,16 +3084,6 @@ leberbalsam-ageratum-houstonianum--wiki4-840sq.jpg
 leberbalsam-ageratum-houstonianum--wiki5-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Ageratum_houstonianum_kz02.jpg
   Urheber: Krzysztof Ziarnek, Kenraiz
-  Lizenz: CC BY-SA 4.0
-
-fuchsie-fuchsia-in-sorten--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Fuchsia_%27Albertina%27.jpg
-  Urheber: Dominicus Johannes Bergsma
-  Lizenz: CC BY-SA 4.0
-
-fuchsie-fuchsia-in-sorten--wiki5-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Fuchsia_%27Texas_Longhorn%27.jpg
-  Urheber: Dominicus Johannes Bergsma
   Lizenz: CC BY-SA 4.0
 
 haengende-pelargonie-pelargonium-peltatum--wiki1-sommer-840sq.jpg
@@ -3591,16 +3131,6 @@ silber-greiskraut-senecio-cineraria--wiki5-840sq.jpg
   Urheber: Юрий Д.К.
   Lizenz: CC BY 4.0
 
-garten-stiefmuetterchen-viola-x-wittrockiana--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Viola_%C3%97_wittrockiana,_Cles,_Italy_02.jpg
-  Urheber: Syrio
-  Lizenz: CC BY-SA 4.0
-
-garten-stiefmuetterchen-viola-x-wittrockiana--wiki5-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:20240513_Garden_pansy_Fio%C5%82ek_ogrodowy_Bratek_Viola_%C3%97wittrockiana_Piotrowicka_Epione_Katowice_%C5%BC.jpg
-  Urheber: Abraham
-  Lizenz: CC BY 4.0
-
 garten-stiefmuetterchen-viola-x-wittrockiana--wiki6-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:20240513_Garden_pansy_Fio%C5%82ek_ogrodowy_Bratek_Viola_%C3%97wittrockiana_Piotrowicka_Epione_Katowice_PL.jpg
   Urheber: Abraham
@@ -3615,11 +3145,6 @@ gewoehnlicher-giersch-aegopodium-podagraria--wiki5-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Aegopodium_podagraria_117862594.jpg
   Urheber: Daniel Cahen
   Lizenz: CC BY 4.0
-
-spitz-wegerich-plantago-lanceolata--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Plantago_lanceolata-Plantain_lanc%C3%A9ol%C3%A9-20210329.jpg
-  Urheber: Daniel VILLAFRUELA.
-  Lizenz: CC BY-SA 4.0
 
 spitz-wegerich-plantago-lanceolata--wiki5-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Plantago_lanceolata_160983658.jpg
@@ -3646,22 +3171,7 @@ vogelmiere-stellaria-media--wiki5-840sq.jpg
   Urheber: Yurii Basov
   Lizenz: CC0
 
-wiesen-loewenzahn-taraxacum-sect-ruderalia--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Taraxacum_rubicundum_K%C3%A4lberhalde_O.-Altoberndorf_23.04.2019.jpg
-  Urheber: Steffen Hammel
-  Lizenz: CC BY-SA 4.0
-
 wiesen-loewenzahn-taraxacum-sect-ruderalia--wiki5-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:HU-_pitypang,_gyermekl%C3%A1ncf%C5%B1,_LAT-Taraxacum_officinale,_ENG-_Dandelion_JP-_%E3%82%BF%E3%83%B3%E3%83%9D%E3%83%9D.jpg
   Urheber: Bigmanbaloo
-  Lizenz: CC BY-SA 4.0
-
-grosse-brennnessel-urtica-dioica--wiki4-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Urtica_dioica_pokr%C3%B3j2_23.06.2012_p.jpg
-  Urheber: Przykuta
-  Lizenz: CC BY-SA 3.0
-
-grosse-brennnessel-urtica-dioica--wiki5-840sq.jpg
-  Quelle: https://commons.wikimedia.org/wiki/File:Br%C3%A4nn%C3%A4ssla_(Urtica_Dioica).jpg
-  Urheber: Skalle-Per Hedenhös
   Lizenz: CC BY-SA 4.0
