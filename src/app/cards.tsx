@@ -182,6 +182,7 @@ export function NameQuiz({ typeSelect }: { typeSelect: React.ReactNode }) {
         <Prompt c={card} d={d} />
         <p className="mut">{d === "b2d" ? "Deutscher Name?" : "Botanischer Name?"}</p>
         {(hint || ans !== null) && <Merkmal p={c} />}
+        {ans !== null && <Verwendung p={c} />}
       </div>
       {mode === "mc" ? (
         <div className="opts">
