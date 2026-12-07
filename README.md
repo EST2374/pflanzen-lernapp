@@ -3,6 +3,11 @@
 Lernprogramm für die Pflanzenkenntnis der Zwischenprüfung im Garten- und Landschaftsbau
 (Z-Pflanzen der sächsischen Pflanzenliste, Stand 1. Oktober 2017).
 
+> Dieses Projekt habe ich für einen Kollegen gebaut, damit er sich auf seine Prüfung im
+> Garten- und Landschaftsbau vorbereiten kann.
+
+**Online nutzen:** https://est2374.github.io/pflanzen-lernapp/ – ohne Installation, einfach im Browser öffnen.
+
 **Funktionen:** Karteikarten, Quiz (Namen raten, Suchspiel, Namensteile), Zuordnen,
 Extra-Übung mit Aussprache per Mikrofon, Pflanzenliste mit Bildverwaltung,
 Prüfungsmodus Winter/Sommer.
