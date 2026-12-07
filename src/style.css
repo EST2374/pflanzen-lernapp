@@ -222,8 +222,12 @@ mark { background: color-mix(in srgb, var(--ac) 22%, transparent); color: inheri
 .col img { width: 100%; height: 100%; object-fit: cover; display: block; min-height: 0; }
 .col[data-n="2"] { grid-template-columns: 1fr 1fr; }
 .col[data-n="3"] { grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; }
-.col[data-n="3"] img:first-child { grid-row: span 2; }
+.col[data-n="3"] .ci:first-child { grid-row: span 2; }
 .tile .col img { height: 100%; }
+.col .ci { position: relative; min-height: 0; min-width: 0; display: block; }
+.col .ci img { height: 100%; }
+.col .zoom { position: absolute; right: 6px; bottom: 6px; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: rgba(0,0,0,.55); color: #fff; font-size: 16px; cursor: zoom-in; opacity: .85; transition: opacity .15s, transform .15s; }
+.col .zoom:hover, .col .zoom:focus-visible { opacity: 1; transform: scale(1.1); }
 
 /* Zuordnen: Bilder und Namen gleich groß */
 .mt.zu { grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 14px; }
@@ -233,7 +237,7 @@ mark { background: color-mix(in srgb, var(--ac) 22%, transparent); color: inheri
 .mt.zu .tile .col { height: 100%; }
 .mt.zu .col[data-n="2"] { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; }
 .mt.zu .col[data-n="3"] { grid-template-columns: 1fr 1fr; grid-template-rows: 2fr 1fr; }
-.mt.zu .col[data-n="3"] img:first-child { grid-row: auto; grid-column: span 2; }
+.mt.zu .col[data-n="3"] .ci:first-child { grid-row: auto; grid-column: span 2; }
 .mt.zu .tile > span { position: absolute; inset: auto 0 0 0; background: rgba(0, 0, 0, .65); color: #fff; padding: 6px; }
 .mt.zu.names { margin-top: 4px; }
 @media (min-width: 1000px) { .mt.zu { grid-template-columns: repeat(5, 1fr); } }
@@ -372,7 +376,7 @@ mark { background: color-mix(in srgb, var(--ac) 22%, transparent); color: inheri
   .mt.su { grid-template-columns: 1fr 1fr; gap: 8px; }
   .col { height: 46vw; }
   .mt.su .col[data-n="3"] { grid-template-columns: 1fr 1fr; grid-template-rows: 2fr 1fr; }
-  .mt.su .col[data-n="3"] img:first-child { grid-row: auto; grid-column: span 2; }
+  .mt.su .col[data-n="3"] .ci:first-child { grid-row: auto; grid-column: span 2; }
   .mt.su .tile span { font-size: .8rem; padding: 5px; }
 
   /* Zuordnen: Bilder 2 Spalten, Namen als kompakte Liste */

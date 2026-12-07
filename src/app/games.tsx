@@ -6,10 +6,34 @@ import { NoImages, Pics, Tools, Verdict } from "./common";
 import { displayName, levenshtein, mix, rnd, variedImages, withImages } from "../util";
 
 /** Mehrere Ansichten einer Pflanze in einer Kachel (1–3 Bilder). */
-export const Collage = ({ urls, alt }: { urls: string[]; alt: string }) => (
+export const Collage = ({ urls, alt, onZoom }: { urls: string[]; alt: string; onZoom?: (u: string) => void }) => (
   <div className="col" data-n={urls.length}>
     {urls.map((u) => (
-      <img key={u} src={u} alt={alt} loading="lazy" />
+      <span key={u} className="ci">
+        <img src={u} alt={alt} loading="lazy" />
+        {onZoom && (
+          <span
+            role="button"
+            tabIndex={0}
+            className="zoom"
+            aria-label="Bild vergrößern"
+            title="Bild vergrößern"
+            onClick={(e) => {
+              e.stopPropagation();
+              onZoom(u);
+            }}
+            onKeyDown={(e) => {
+              if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                e.stopPropagation();
+                onZoom(u);
+              }
+            }}
+          >
+            🔍
+          </span>
+        )}
+      </span>
     ))}
   </div>
 );
@@ -212,7 +236,7 @@ export function PartsQuiz({ typeSelect }: { typeSelect: React.ReactNode }) {
 /* ───────── Zuordnen ───────── */
 
 export function MatchGame() {
-  const { pool, exam, setMsg } = useApp();
+  const { pool, exam, setMsg, openLightbox } = useApp();
   const make = () => {
     const it = pick5(pool).map((p) => ({ p, us: variedImages(p, exam, 3) }));
     return { it, names: mix(it.map((x) => x.p)) };
@@ -257,7 +281,7 @@ export function MatchGame() {
           const done = ok.has(x.p);
           return (
             <button key={x.p.b} className={`tile ${done ? "ok" : bad === i ? "bad" : ""}`} disabled={done} onClick={() => pick(i)}>
-              <Collage urls={x.us} alt="Pflanze" />
+              <Collage urls={x.us} alt="Pflanze" onZoom={openLightbox} />
               {done && (
                 <span>
                   <i>{x.p.b}</i>
