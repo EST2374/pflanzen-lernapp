@@ -21,6 +21,8 @@ npm run dev
 
 Die Mikrofon-Übung braucht Google Chrome oder Microsoft Edge.
 
+Hallo hier ist Jakob
+
 ## Bilder
 
 - `public/pflanzen-bilder/wiki/` – Bilder von Wikimedia Commons unter freien Lizenzen
@@ -31,3 +33,4 @@ Die Mikrofon-Übung braucht Google Chrome oder Microsoft Edge.
   aber per `.gitignore` **nicht** ins Repository übernommen.
 
 Mehr Details in [`README.txt`](README.txt).
+
