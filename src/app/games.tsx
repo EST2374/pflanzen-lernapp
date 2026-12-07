@@ -3,7 +3,16 @@ import { Plant } from "../data";
 import { imagesForExam, pickImages } from "../features";
 import { useApp } from "./context";
 import { NoImages, Pics, Tools, Verdict } from "./common";
-import { displayName, levenshtein, mix, randomImage, rnd, variedImages, withImages } from "../util";
+import { displayName, levenshtein, mix, rnd, variedImages, withImages } from "../util";
+
+/** Mehrere Ansichten einer Pflanze in einer Kachel (1–3 Bilder). */
+export const Collage = ({ urls, alt }: { urls: string[]; alt: string }) => (
+  <div className="col" data-n={urls.length}>
+    {urls.map((u) => (
+      <img key={u} src={u} alt={alt} loading="lazy" />
+    ))}
+  </div>
+);
 
 /** Fünf zufällige Pflanzen mit Bild aus dem Pool. */
 const pick5 = (pool: Plant[]) => mix(withImages(pool)).slice(0, 5);
@@ -40,11 +49,7 @@ export function SearchGame({ typeSelect }: { typeSelect: React.ReactNode }) {
                 aria-label={`Pflanze ${i + 1}`}
                 onClick={() => setPicked(x.p)}
               >
-                <div className="col" data-n={x.us.length}>
-                  {x.us.map((u) => (
-                    <img key={u} src={u} alt={`Pflanze ${i + 1}`} loading="lazy" />
-                  ))}
-                </div>
+                <Collage urls={x.us} alt={`Pflanze ${i + 1}`} />
                 {picked !== null && (
                   <span>
                     <i>{x.p.b}</i>
@@ -209,7 +214,7 @@ export function PartsQuiz({ typeSelect }: { typeSelect: React.ReactNode }) {
 export function MatchGame() {
   const { pool, exam, setMsg } = useApp();
   const make = () => {
-    const it = pick5(pool).map((p) => ({ p, u: randomImage(p, exam) }));
+    const it = pick5(pool).map((p) => ({ p, us: variedImages(p, exam, 3) }));
     return { it, names: mix(it.map((x) => x.p)) };
   };
   const [round, setRound] = useState(make);
@@ -252,7 +257,7 @@ export function MatchGame() {
           const done = ok.has(x.p);
           return (
             <button key={x.p.b} className={`tile ${done ? "ok" : bad === i ? "bad" : ""}`} disabled={done} onClick={() => pick(i)}>
-              <img src={x.u} alt="" />
+              <Collage urls={x.us} alt="Pflanze" />
               {done && (
                 <span>
                   <i>{x.p.b}</i>

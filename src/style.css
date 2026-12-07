@@ -229,6 +229,7 @@ mark { background: color-mix(in srgb, var(--ac) 22%, transparent); color: inheri
 .mt.zu { grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 14px; }
 .mt.zu .tile { position: relative; height: clamp(200px, 22vw, 260px); }
 .mt.zu .tile img { height: 100%; }
+.mt.zu .tile .col { height: 100%; }
 .mt.zu .tile > span { position: absolute; inset: auto 0 0 0; background: rgba(0, 0, 0, .65); color: #fff; padding: 6px; }
 .mt.zu.names { margin-top: 4px; }
 @media (min-width: 1000px) { .mt.zu { grid-template-columns: repeat(5, 1fr); } }
