@@ -1,7 +1,7 @@
-import { useEffect, useMemo, useRef, useState } from "react";
-import { plants, Plant } from "../data";
+import { useEffect, useMemo, useState } from "react";
+import { plants } from "../data";
 import { EXAM_ICON, EXAM_LABEL, ExamMode, loadExam, saveExam } from "../features";
-import { addUploadedFiles, onImagesChanged } from "../images";
+import { onImagesChanged } from "../images";
 import { poolOf } from "../util";
 import { Ctx, View } from "./context";
 import { Select } from "./common";
@@ -32,8 +32,6 @@ export function App({ initialMsg }: { initialMsg: string }) {
   const [imgVersion, setImgVersion] = useState(0);
   const [done, setDone] = useState(0);
   const [menu, setMenu] = useState(false); // Filtermenü auf dem Handy
-  const fileInput = useRef<HTMLInputElement>(null);
-  const uploadTarget = useRef<Plant | null>(null);
 
   useEffect(() => onImagesChanged(() => setImgVersion((v) => v + 1)), []);
 
@@ -69,10 +67,6 @@ export function App({ initialMsg }: { initialMsg: string }) {
     setView,
     setMsg,
     openLightbox: setLightbox,
-    upload: (t: Plant | null) => {
-      uploadTarget.current = t;
-      fileInput.current?.click();
-    },
     countDone: () => setDone((d) => d + 1),
   };
 
@@ -202,20 +196,6 @@ export function App({ initialMsg }: { initialMsg: string }) {
               <input type="checkbox" checked={onlyImg} onChange={(e) => setOnlyImg(e.target.checked)} /> nur Pflanzen mit
               Bild
             </label>
-            <button type="button" className="ghost" onClick={() => ctx.upload(null)}>
-              ＋ Bilder hinzufügen
-            </button>
-            <input
-              ref={fileInput}
-              type="file"
-              accept="image/*"
-              multiple
-              hidden
-              onChange={(e) => {
-                if (e.target.files) setMsg(addUploadedFiles([...e.target.files], uploadTarget.current));
-                e.target.value = "";
-              }}
-            />
           </section>
 
           <button className="pri mdone" onClick={() => setMenu(false)}>
@@ -224,8 +204,7 @@ export function App({ initialMsg }: { initialMsg: string }) {
 
           <p className="mut foot">
             Z-Pflanzen der sächsischen Pflanzenliste (Stand 1. Oktober 2017). Bilder aus{" "}
-            <code>public/pflanzen-bilder/</code> werden automatisch zugeordnet (z. B. <i>acer-campestre.jpg</i>);
-            hochgeladene Bilder bleiben lokal im Browser.
+            <code>public/pflanzen-bilder/</code> werden automatisch zugeordnet (z. B. <i>acer-campestre.jpg</i>).
           </p>
         </aside>
 

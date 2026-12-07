@@ -16,7 +16,6 @@ export interface AppCtx {
   setMsg: (m: string) => void;
   openLightbox: (url: string) => void;
   /** Datei-Upload für eine bestimmte Pflanze (oder automatisch per Dateiname) öffnen */
-  upload: (target: Plant | null) => void;
   /** Reguläre Karte/Frage abgeschlossen (für das Extra-Übungs-Angebot) */
   countDone: () => void;
 }

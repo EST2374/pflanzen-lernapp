@@ -9,7 +9,7 @@ type Sel = { p: Plant; i: number } | null;
 
 /** Pflanzenliste als Karten, nach Gruppen gegliedert, mit Bildverwaltung. */
 export function PlantList() {
-  const { groups, exam, setMsg, openLightbox, upload } = useApp();
+  const { groups, exam, setMsg, openLightbox } = useApp();
   const [q, setQ] = useState("");
   const [mv, setMv] = useState<Sel>(null);
   const [drag, setDrag] = useState<Sel>(null);
@@ -181,9 +181,6 @@ export function PlantList() {
                         Hierher
                       </button>
                     )}
-                    <button className="ghost" onClick={() => upload(p)}>
-                      ＋ Bild
-                    </button>
                   </div>
                 </div>
               </article>
