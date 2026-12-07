@@ -1,0 +1,14 @@
+{
+  "name": "Pflanzenkenntnis – Lernapp",
+  "short_name": "Pflanzen",
+  "description": "Pflanzenkenntnis für die GaLaBau-Zwischenprüfung lernen",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#141a16",
+  "theme_color": "#2f7a5c",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

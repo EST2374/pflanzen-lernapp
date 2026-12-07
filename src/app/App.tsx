@@ -12,12 +12,12 @@ import { PlantList } from "./list";
 
 type QuizType = "std" | "such" | "teile";
 
-const NAV: [View, string][] = [
-  ["karte", "🗂️ Karteikarten"],
-  ["quiz", "❓ Quiz"],
-  ["zu", "🧩 Zuordnen"],
-  ["extra", "✨ Extra-Übung"],
-  ["liste", "📋 Pflanzenliste"],
+const NAV: [View, string, string, string][] = [
+  ["karte", "🗂️", "Karteikarten", "Karten"],
+  ["quiz", "❓", "Quiz", "Quiz"],
+  ["zu", "🧩", "Zuordnen", "Zuordnen"],
+  ["extra", "✨", "Extra-Übung", "Extra"],
+  ["liste", "📋", "Pflanzenliste", "Liste"],
 ];
 const GROUPS = [...new Set(plants.map((p) => p.c))];
 
@@ -31,6 +31,7 @@ export function App({ initialMsg }: { initialMsg: string }) {
   const [lightbox, setLightbox] = useState<string | null>(null);
   const [imgVersion, setImgVersion] = useState(0);
   const [done, setDone] = useState(0);
+  const [menu, setMenu] = useState(false); // Filtermenü auf dem Handy
   const fileInput = useRef<HTMLInputElement>(null);
   const uploadTarget = useRef<Plant | null>(null);
 
@@ -44,7 +45,10 @@ export function App({ initialMsg }: { initialMsg: string }) {
   // Taste W wechselt Winter/Sommer, Escape schließt die Großansicht
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setLightbox(null);
+      if (e.key === "Escape") {
+        setLightbox(null);
+        setMenu(false);
+      }
       const typing = (e.target as HTMLElement).closest("input, textarea, select");
       if (!typing && (e.key === "w" || e.key === "W") && view !== "liste")
         setExam(exam === "winter" ? "sommer" : "winter");
@@ -113,8 +117,22 @@ export function App({ initialMsg }: { initialMsg: string }) {
 
   return (
     <Ctx.Provider value={ctx}>
+      <header className="mtop">
+        <span className="logo" aria-hidden="true">
+          🌱
+        </span>
+        <b>Pflanzenkenntnis</b>
+        <button className={`mfilter ${exam}`} onClick={() => setMenu(true)} aria-label="Filter öffnen">
+          {EXAM_ICON[exam]} {exam === "alle" ? "Alle" : exam === "winter" ? "Winter" : "Sommer"}
+          {groups.size > 0 && <small> · {groups.size} Gr.</small>} ☰
+        </button>
+      </header>
+      {menu && <div className="backdrop" onClick={() => setMenu(false)} />}
       <div className="shell">
-        <aside className="side">
+        <aside className={`side ${menu ? "open" : ""}`} aria-label="Filter und Navigation">
+          <button className="mclose" onClick={() => setMenu(false)} aria-label="Menü schließen">
+            ✕
+          </button>
           <div className="brand">
             <span className="logo" aria-hidden="true">
               🌱
@@ -125,10 +143,10 @@ export function App({ initialMsg }: { initialMsg: string }) {
             </div>
           </div>
 
-          <nav aria-label="Bereiche">
-            {NAV.map(([k, t]) => (
+          <nav aria-label="Bereiche" className="snav">
+            {NAV.map(([k, i, t]) => (
               <button key={k} className={view === k ? "on" : ""} onClick={() => setView(k)}>
-                {t}
+                {i} {t}
               </button>
             ))}
           </nav>
@@ -200,6 +218,10 @@ export function App({ initialMsg }: { initialMsg: string }) {
             />
           </section>
 
+          <button className="pri mdone" onClick={() => setMenu(false)}>
+            Fertig – {pool.length} Pflanzen
+          </button>
+
           <p className="mut foot">
             Z-Pflanzen der sächsischen Pflanzenliste (Stand 1. Oktober 2017). Bilder aus{" "}
             <code>public/pflanzen-bilder/</code> werden automatisch zugeordnet (z. B. <i>acer-campestre.jpg</i>);
@@ -208,7 +230,7 @@ export function App({ initialMsg }: { initialMsg: string }) {
         </aside>
 
         <main>
-          <div id="msg" role="status">
+          <div id="msg" role="status" className={msg === initialMsg ? "boot" : ""}>
             {msg}
           </div>
           <div id="app">
@@ -231,6 +253,15 @@ export function App({ initialMsg }: { initialMsg: string }) {
           </div>
         </main>
       </div>
+
+      <nav className="bnav" aria-label="Bereiche">
+        {NAV.map(([k, i, , short]) => (
+          <button key={k} className={view === k ? "on" : ""} aria-current={view === k} onClick={() => setView(k)}>
+            <span aria-hidden="true">{i}</span>
+            {short}
+          </button>
+        ))}
+      </nav>
 
       {lightbox && (
         <div id="lb" onClick={() => setLightbox(null)}>
