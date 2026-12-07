@@ -1,0 +1,28 @@
+# Pflanzenkenntnis – Lernapp (GaLaBau)
+
+Lernprogramm für die Pflanzenkenntnis der Zwischenprüfung im Garten- und Landschaftsbau
+(Z-Pflanzen der sächsischen Pflanzenliste, Stand 1. Oktober 2017).
+
+**Funktionen:** Karteikarten, Quiz (Namen raten, Suchspiel, Namensteile), Zuordnen,
+Extra-Übung mit Aussprache per Mikrofon, Pflanzenliste mit Bildverwaltung,
+Prüfungsmodus Winter/Sommer.
+
+## Starten
+
+```bash
+npm install
+npm run dev
+```
+
+Die Mikrofon-Übung braucht Google Chrome oder Microsoft Edge.
+
+## Bilder
+
+- `public/pflanzen-bilder/wiki/` – Bilder von Wikimedia Commons unter freien Lizenzen
+  (CC0, Public Domain, CC BY, CC BY-SA). Urheber, Quelle und Lizenz jedes Bildes stehen in
+  [`QUELLEN.txt`](public/pflanzen-bilder/wiki/QUELLEN.txt). Die Bilder wurden zugeschnitten und verkleinert.
+  Sie stehen **nicht** unter der Lizenz des Codes, sondern unter ihrer jeweiligen Lizenz.
+- Eigene Bilder direkt in `public/pflanzen-bilder/` werden automatisch zugeordnet,
+  aber per `.gitignore` **nicht** ins Repository übernommen.
+
+Mehr Details in [`README.txt`](README.txt).

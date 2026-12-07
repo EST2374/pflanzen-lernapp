@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vite/
+*.log
+.DS_Store
+
+# Bilder direkt in public/pflanzen-bilder/ (z. B. von NaturaDB) sind urheberrechtlich geschützt
+# und werden NICHT veröffentlicht – nur lokal verwenden.
+public/pflanzen-bilder/*.jpg
+public/pflanzen-bilder/*.jpeg
+public/pflanzen-bilder/*.png
+public/pflanzen-bilder/*.webp

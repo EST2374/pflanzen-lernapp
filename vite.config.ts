@@ -1,0 +1,47 @@
+import { defineConfig, Plugin } from "vite";
+import react from "@vitejs/plugin-react";
+import { readdirSync, statSync } from "node:fs";
+import { join, relative, sep, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = dirname(fileURLToPath(import.meta.url));
+const PUBLIC = join(ROOT, "public");
+
+const IMG_DIR = join(PUBLIC, "pflanzen-bilder");
+const VIRTUAL = "virtual:pflanzen-bilder";
+const RESOLVED = "\0" + VIRTUAL;
+const IMG_RE = /\.(jpe?g|png|webp|gif)$/i;
+
+/** Alle Bilddateien unter public/pflanzen-bilder (rekursiv) als URL-Liste. */
+function listImages(dir: string): string[] {
+  let out: string[] = [];
+  for (const name of readdirSync(dir)) {
+    const full = join(dir, name);
+    if (statSync(full).isDirectory()) out = out.concat(listImages(full));
+    else if (IMG_RE.test(name)) out.push("/" + relative(PUBLIC, full).split(sep).join("/"));
+  }
+  return out;
+}
+
+/**
+ * Stellt die Bildliste als ein einziges kleines Modul bereit, statt jedes Bild einzeln zu importieren.
+ * Neue oder gelöschte Bilder werden beim nächsten Neuladen der Seite übernommen.
+ */
+function plantImages(): Plugin {
+  return {
+    name: "pflanzen-bilder",
+    resolveId: (id) => (id === VIRTUAL ? RESOLVED : null),
+    load: (id) => (id === RESOLVED ? `export default ${JSON.stringify(listImages(IMG_DIR))};` : null),
+    configureServer(server) {
+      const reload = (file: string) => {
+        if (!file.includes("pflanzen-bilder") || !IMG_RE.test(file)) return;
+        const mod = server.moduleGraph.getModuleById(RESOLVED);
+        if (mod) server.moduleGraph.invalidateModule(mod);
+      };
+      server.watcher.on("add", reload);
+      server.watcher.on("unlink", reload);
+    },
+  };
+}
+
+export default defineConfig({ plugins: [react(), plantImages()] });

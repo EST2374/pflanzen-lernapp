@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Pflanzenkenntnis – Lernprogramm Garten- und Landschaftsbau</title>
+  <meta name="color-scheme" content="light dark" />
+  <!-- Grundfarben sofort, damit beim Laden nichts weiß aufblitzt -->
+  <style>
+    html { background: #f4f1ea; color: #1f2a22; }
+    @media (prefers-color-scheme: dark) { html { background: #141a16; color: #e7ece6; } }
+      </style>
+  <!-- Stylesheet direkt im Kopf: wird geladen, bevor die Seite angezeigt wird -->
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
