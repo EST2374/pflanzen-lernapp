@@ -1,5 +1,7 @@
 # Bilder verwalten
 
+👉 **Alle Bilder auf einen Blick: [GALERIE.md](GALERIE.md)**
+
 Alles geht direkt hier auf GitHub im Browser. Nach jedem Commit ist die Lern-App nach ca. 2 Minuten aktualisiert:
 https://est2374.github.io/pflanzen-lernapp/
 
