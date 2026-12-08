@@ -6,11 +6,11 @@ import { poolOf } from "../util";
 import { Ctx, View } from "./context";
 import { Select } from "./common";
 import { Flashcards, NameQuiz, usePersistent } from "./cards";
-import { MatchGame, PartsQuiz, SearchGame } from "./games";
+import { GenusGame, MatchGame, PartsQuiz, SearchGame } from "./games";
 import { EXTRA_EVERY, ExtraSpeech } from "./extra";
 import { PlantList } from "./list";
 
-type QuizType = "std" | "such" | "teile";
+type QuizType = "std" | "such" | "gatt" | "teile";
 
 const NAV: [View, string, string, string][] = [
   ["karte", "🗂️", "Karteikarten", "Karten"],
@@ -84,6 +84,7 @@ export function App({ initialMsg }: { initialMsg: string }) {
       options={[
         ["std", "Namen raten"],
         ["such", "Suchspiel mit 5 Pflanzen"],
+        ["gatt", "Arten einer Gattung vergleichen"],
         ["teile", "Namensteile eintragen"],
       ]}
     />
@@ -98,6 +99,8 @@ export function App({ initialMsg }: { initialMsg: string }) {
     content =
       quizType === "such" ? (
         <SearchGame typeSelect={typeSelect} />
+      ) : quizType === "gatt" ? (
+        <GenusGame typeSelect={typeSelect} />
       ) : quizType === "teile" ? (
         <PartsQuiz typeSelect={typeSelect} />
       ) : (

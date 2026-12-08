@@ -105,6 +105,84 @@ export function SearchGame({ typeSelect }: { typeSelect: React.ReactNode }) {
   );
 }
 
+/* ───────── Gattungsvergleich: Arten einer Gattung unterscheiden ───────── */
+
+const genusOf = (p: Plant) => p.b.split(" ")[0];
+
+export function GenusGame({ typeSelect }: { typeSelect: React.ReactNode }) {
+  const { pool, exam, openLightbox } = useApp();
+  const make = () => {
+    const byGenus = new Map<string, Plant[]>();
+    for (const p of withImages(pool)) byGenus.set(genusOf(p), [...(byGenus.get(genusOf(p)) || []), p]);
+    const multi = [...byGenus.values()].filter((l) => l.length >= 2);
+    if (!multi.length) return { it: [], t: null };
+    const group = rnd(multi);
+    const t = rnd(group);
+    const others = mix(group.filter((p) => p !== t)).slice(0, 4);
+    const it = mix([t, ...others]).map((p) => ({ p, us: variedImages(p, exam, 3) }));
+    return { it, t };
+  };
+  const [round, setRound] = useState(make);
+  const [picked, setPicked] = useState<Plant | null>(null);
+  const { it, t } = round;
+
+  return (
+    <>
+      <Tools>{typeSelect}</Tools>
+      {!t ? (
+        <div className="card">
+          <p className="mut">Im aktuellen Filter gibt es keine Gattung mit mindestens zwei Arten mit Bildern.</p>
+        </div>
+      ) : (
+        <>
+          <div className="card">
+            <p className="mut">
+              Gattung <i>{genusOf(t)}</i>: Vergleiche die {it.length} Arten – welche ist die gesuchte?
+            </p>
+            <div className="lat">{t.b}</div>
+            <p>{displayName(t)}</p>
+          </div>
+          <div className="mt su">
+            {it.map((x, i) => (
+              <button
+                key={x.p.b}
+                className={`tile ${picked === null ? "" : x.p === t ? "ok" : x.p === picked ? "bad" : ""}`}
+                disabled={picked !== null}
+                aria-label={`Art ${i + 1}`}
+                onClick={() => setPicked(x.p)}
+              >
+                <Collage urls={x.us} alt={`Art ${i + 1}`} onZoom={openLightbox} />
+                {picked !== null && (
+                  <span>
+                    <i>{x.p.b}</i>
+                    <br />
+                    {x.p.d}
+                  </span>
+                )}
+              </button>
+            ))}
+          </div>
+          {picked !== null && (
+            <>
+              <Verdict ok={picked === t} />
+              <button
+                className="pri"
+                autoFocus
+                onClick={() => {
+                  setPicked(null);
+                  setRound(make());
+                }}
+              >
+                Weiter
+              </button>
+            </>
+          )}
+        </>
+      )}
+    </>
+  );
+}
+
 /* ───────── Quiz: Namensteile eintragen ───────── */
 
 const cleanPart = (s: string): string =>
