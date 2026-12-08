@@ -165,6 +165,28 @@ export function GenusGame({ typeSelect }: { typeSelect: React.ReactNode }) {
           {picked !== null && (
             <>
               <Verdict ok={picked === t} />
+              <table className="cmp">
+                <thead>
+                  <tr>
+                    <th>Art</th>
+                    <th>Merkmale</th>
+                    <th>Verwendung</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {it.map((x) => (
+                    <tr key={x.p.b} className={x.p === t ? "ok" : ""}>
+                      <td>
+                        <i>{x.p.b}</i>
+                        <br />
+                        {x.p.d}
+                      </td>
+                      <td data-l="Merkmale">{x.p.mk || "–"}</td>
+                      <td data-l="Verwendung">{x.p.vw || "–"}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
               <button
                 className="pri"
                 autoFocus
