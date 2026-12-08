@@ -206,7 +206,7 @@ mark { background: color-mix(in srgb, var(--ac) 22%, transparent); color: inheri
 .tile { padding: 0; overflow: hidden; border-width: 3px; text-align: center; border-radius: 12px; }
 .tile:disabled { opacity: 1; }
 .tile img { width: 100%; height: 170px; object-fit: cover; display: block; }
-.tile span { display: block; padding: 6px; font-size: .85rem; }
+.tile > span { display: block; padding: 6px; font-size: .85rem; }
 .tile.ok { border-color: var(--ok); }
 .tile.bad { border-color: var(--bad); }
 
@@ -218,7 +218,7 @@ mark { background: color-mix(in srgb, var(--ac) 22%, transparent); color: inheri
 /* Suchspiel: mehrere Ansichten pro Pflanze */
 .mt.su { grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 16px; }
 .col { display: grid; gap: 3px; height: clamp(260px, 30vw, 380px); background: var(--bd); }
-.mt.su .tile span { padding: 8px; font-size: .95rem; }
+.mt.su .tile > span { padding: 8px; font-size: .95rem; }
 .col img { width: 100%; height: 100%; object-fit: cover; display: block; min-height: 0; }
 .col[data-n="2"] { grid-template-columns: 1fr 1fr; }
 .col[data-n="3"] { grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; }
@@ -377,7 +377,7 @@ mark { background: color-mix(in srgb, var(--ac) 22%, transparent); color: inheri
   .col { height: 46vw; }
   .mt.su .col[data-n="3"] { grid-template-columns: 1fr 1fr; grid-template-rows: 2fr 1fr; }
   .mt.su .col[data-n="3"] .ci:first-child { grid-row: auto; grid-column: span 2; }
-  .mt.su .tile span { font-size: .8rem; padding: 5px; }
+  .mt.su .tile > span { font-size: .8rem; padding: 5px; }
 
   /* Zuordnen: Bilder 2 Spalten, Namen als kompakte Liste */
   .mt.zu { grid-template-columns: 1fr 1fr; gap: 8px; }

@@ -44,7 +44,7 @@ const pick5 = (pool: Plant[]) => mix(withImages(pool)).slice(0, 5);
 /* ───────── Suchspiel mit 5 Pflanzen ───────── */
 
 export function SearchGame({ typeSelect }: { typeSelect: React.ReactNode }) {
-  const { pool, exam } = useApp();
+  const { pool, exam, openLightbox } = useApp();
   const make = () => {
     const it = pick5(pool).map((p) => ({ p, us: variedImages(p, exam, 3) }));
     return { it, t: it.length ? rnd(it).p : null };
@@ -73,7 +73,7 @@ export function SearchGame({ typeSelect }: { typeSelect: React.ReactNode }) {
                 aria-label={`Pflanze ${i + 1}`}
                 onClick={() => setPicked(x.p)}
               >
-                <Collage urls={x.us} alt={`Pflanze ${i + 1}`} />
+                <Collage urls={x.us} alt={`Pflanze ${i + 1}`} onZoom={openLightbox} />
                 {picked !== null && (
                   <span>
                     <i>{x.p.b}</i>
