@@ -1,6 +1,6 @@
 # Bildergalerie
 
-152 Pflanzen · 241 Bilder. Klick auf ein Bild öffnet die Datei – dort kannst du sie über **⋯ → Delete file** löschen oder über den Stift umbenennen. Anleitung: [BILDER.md](BILDER.md).
+391 Pflanzen · 268 Bilder. Klick auf ein Bild öffnet die Datei – dort kannst du sie über **⋯ → Delete file** löschen oder über den Stift umbenennen. Anleitung: [BILDER.md](BILDER.md).
 
 ❄️ = nur Winterprüfung · ☀️ = nur Sommerprüfung · ohne Zeichen = beide · Tipp: mit **Strg+F** nach einer Pflanze suchen.
 
@@ -65,6 +65,14 @@
 <td align="center" valign="top"><a href="gewoehnliche-rosskastanie-aesculus-hippocastanum--foto1-winter-840sq.jpg"><img src="gewoehnliche-rosskastanie-aesculus-hippocastanum--foto1-winter-840sq.jpg" width="150" alt="Gewöhnliche Rosskastanie"></a><br><sub>CC0 ❄️ · eigenes Foto</sub></td>
 </tr></table>
 
+### Rote Rosskastanie – *Aesculus x carnea* (0)
+
+⚠️ noch kein Bild
+
+### Chinesischer Götterbaum – *Ailanthus altissima* (0)
+
+⚠️ noch kein Bild
+
 ### Schwarz-Erle – *Alnus glutinosa* (6)
 
 <table><tr>
@@ -101,6 +109,10 @@
 <table><tr>
 <td align="center" valign="top"><a href="rote-hecken-berberitze-berberis-thunbergii-atropurpurea--cc1-840sq.jpg"><img src="rote-hecken-berberitze-berberis-thunbergii-atropurpurea--cc1-840sq.jpg" width="150" alt="Rote Hecken-Berberitze"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Berberis_thunbergii,_2015-05-02,_Fox_Chapel,_01.jpg">Quelle</a></sub></td>
 </tr></table>
+
+### Warzen-Berberitze – *Berberis verruculosa* (0)
+
+⚠️ noch kein Bild
 
 ### Gewöhnliche Berberitze – *Berberis vulgaris* (2)
 
@@ -146,7 +158,23 @@
 <td align="center" valign="top"><a href="gewoehnliche-hainbuche-carpinus-betulus--cc3-840sq.jpg"><img src="gewoehnliche-hainbuche-carpinus-betulus--cc3-840sq.jpg" width="150" alt="Gewöhnliche Hainbuche"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:20121006Schwetzinger_Hardt12.jpg">Quelle</a></sub></td>
 </tr></table>
 
+### Bartblume – *Caryopteris x clandonensis* (0)
+
+⚠️ noch kein Bild
+
+### Edel-Kastanie – *Castanea sativa* (0)
+
+⚠️ noch kein Bild
+
+### Gewöhnlicher Trompetenbaum – *Catalpa bignonioides* (0)
+
+⚠️ noch kein Bild
+
 ### Scheinquitte – *Chaenomeles x superba* (0)
+
+⚠️ noch kein Bild
+
+### Clematis – *Clematis in Sorten* (0)
 
 ⚠️ noch kein Bild
 
@@ -157,9 +185,24 @@
 <td align="center" valign="top"><a href="gewoehnliche-waldrebe-clematis-vitalba--wiki3-840sq.jpg"><img src="gewoehnliche-waldrebe-clematis-vitalba--wiki3-840sq.jpg" width="150" alt="Gewöhnliche Waldrebe"></a><br><sub>Public domain · <a href="https://commons.wikimedia.org/wiki/File:Old_man%27s_beard_Clematis_vitalba_seeds.jpg">Quelle</a></sub></td>
 </tr></table>
 
+### Sibirischer Hartriegel – *Cornus alba 'Sibirica'* (0)
+
+⚠️ noch kein Bild
+
+### Chinesischer Blumen-Hartriegel – *Cornus kousa var. chinensis* (0)
+
+⚠️ noch kein Bild
+
 ### Kornelkirsche – *Cornus mas* (0)
 
 ⚠️ noch kein Bild
+
+### Blutroter Hartriegel – *Cornus sanguinea* (2)
+
+<table><tr>
+<td align="center" valign="top"><a href="blutroter-hartriegel-cornus-sanguinea--foto1-840sq.jpg"><img src="blutroter-hartriegel-cornus-sanguinea--foto1-840sq.jpg" width="150" alt="Blutroter Hartriegel"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="blutroter-hartriegel-cornus-sanguinea--foto2-840sq.jpg"><img src="blutroter-hartriegel-cornus-sanguinea--foto2-840sq.jpg" width="150" alt="Blutroter Hartriegel"></a><br><sub>CC0 · eigenes Foto</sub></td>
+</tr></table>
 
 ### Gewöhnliche Hasel – *Corylus avellana* (2)
 
@@ -175,6 +218,10 @@
 <td align="center" valign="top"><a href="baum-hasel-corylus-colurna--cc2-840sq.jpg"><img src="baum-hasel-corylus-colurna--cc2-840sq.jpg" width="150" alt="Baum-Hasel"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Corylus_colurna_foliage_oct2026_manu.jpg">Quelle</a></sub></td>
 </tr></table>
 
+### Europäischer Perückenstrauch – *Cotinus coggygria* (0)
+
+⚠️ noch kein Bild
+
 ### Teppich-Zwergmispel – *Cotoneaster dammeri* (3)
 
 <table><tr>
@@ -183,12 +230,24 @@
 <td align="center" valign="top"><a href="teppich-zwergmispel-cotoneaster-dammeri--cc3-840sq.jpg"><img src="teppich-zwergmispel-cotoneaster-dammeri--cc3-840sq.jpg" width="150" alt="Teppich-Zwergmispel"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Groundcover24_6681.JPG">Quelle</a></sub></td>
 </tr></table>
 
+### Immergrüne Teppichmispel – *Cotoneaster dammeri 'Major'* (0)
+
+⚠️ noch kein Bild
+
 ### Fächer-Zwergmispel – *Cotoneaster horizontalis* (2)
 
 <table><tr>
 <td align="center" valign="top"><a href="faecher-zwergmispel-cotoneaster-horizontalis--cc1-840sq.jpg"><img src="faecher-zwergmispel-cotoneaster-horizontalis--cc1-840sq.jpg" width="150" alt="Fächer-Zwergmispel"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Cotoneaster_horizontalis_var._perpusillus_-_UBC_Botanical_Garden_-_Vancouver,_Canada_-_DSC08155.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="faecher-zwergmispel-cotoneaster-horizontalis--cc2-840sq.jpg"><img src="faecher-zwergmispel-cotoneaster-horizontalis--cc2-840sq.jpg" width="150" alt="Fächer-Zwergmispel"></a><br><sub>Public domain · <a href="https://commons.wikimedia.org/wiki/File:Rockspray_Cotoneaster.png">Quelle</a></sub></td>
 </tr></table>
+
+### Immergrüne Strauchmispel – *Cotoneaster salicifolius var. floccosus* (0)
+
+⚠️ noch kein Bild
+
+### Echter Rot-Dorn – *Crataegus laevigata 'Pauls Scarlet'* (0)
+
+⚠️ noch kein Bild
 
 ### Eingriffliger Weißdorn – *Crataegus monogyna* (2)
 
@@ -215,6 +274,14 @@
 <td align="center" valign="top"><a href="zierliche-deutzie-deutzia-gracilis--cc1-840sq.jpg"><img src="zierliche-deutzie-deutzia-gracilis--cc1-840sq.jpg" width="150" alt="Zierliche Deutzie"></a><br><sub>Public domain · <a href="https://commons.wikimedia.org/wiki/File:Deutzia_gracilis.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="zierliche-deutzie-deutzia-gracilis--cc2-840sq.jpg"><img src="zierliche-deutzie-deutzia-gracilis--cc2-840sq.jpg" width="150" alt="Zierliche Deutzie"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Slender_Deutzia_(34921033160).jpg">Quelle</a></sub></td>
 </tr></table>
+
+### Gefüllte Deutzie – *Deutzia scabra 'Plena'* (0)
+
+⚠️ noch kein Bild
+
+### Schmalblättrige Ölweide – *Elaeagnus angustifolia* (0)
+
+⚠️ noch kein Bild
 
 ### Schnee-Heide – *Erica carnea* (2)
 
@@ -243,6 +310,13 @@
 
 ⚠️ noch kein Bild
 
+### Rot-Buche – *Fagus sylvatica* (2)
+
+<table><tr>
+<td align="center" valign="top"><a href="rot-buche-fagus-sylvatica--foto1-840sq.jpg"><img src="rot-buche-fagus-sylvatica--foto1-840sq.jpg" width="150" alt="Rot-Buche"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="rot-buche-fagus-sylvatica--foto2-840sq.jpg"><img src="rot-buche-fagus-sylvatica--foto2-840sq.jpg" width="150" alt="Rot-Buche"></a><br><sub>CC0 · eigenes Foto</sub></td>
+</tr></table>
+
 ### Blut-Buche – *Fagus sylvatica 'Atropunicea'* (0)
 
 ⚠️ noch kein Bild
@@ -270,6 +344,22 @@
 <td align="center" valign="top"><a href="gewoehnliche-esche-fraxinus-excelsior--cc2-winter-840sq.jpg"><img src="gewoehnliche-esche-fraxinus-excelsior--cc2-winter-840sq.jpg" width="150" alt="Gewöhnliche Esche"></a><br><sub>CC0 ❄️ · <a href="https://commons.wikimedia.org/wiki/File:Moscow,_Zapovedny_Lug_park,_Fraxinus_excelsior_fruiting,_Oct_2026_02.jpg">Quelle</a></sub></td>
 </tr></table>
 
+### Gewöhnliche Blumen-Esche – *Fraxinus ornus* (0)
+
+⚠️ noch kein Bild
+
+### Lydischer Ginster – *Genista lydia* (0)
+
+⚠️ noch kein Bild
+
+### Gewöhnlicher Färber-Ginster – *Genista tinctoria* (0)
+
+⚠️ noch kein Bild
+
+### Amerikanische Gleditschie – *Gleditsia triacanthos* (0)
+
+⚠️ noch kein Bild
+
 ### Japanische Zaubernuss – *Hamamelis japonica* (2)
 
 <table><tr>
@@ -289,6 +379,10 @@
 <td align="center" valign="top"><a href="gewoehnlicher-efeu-hedera-helix--cc3-winter-840sq.jpg"><img src="gewoehnlicher-efeu-hedera-helix--cc3-winter-840sq.jpg" width="150" alt="Gewöhnlicher Efeu"></a><br><sub>CC0 ❄️ · <a href="https://commons.wikimedia.org/wiki/File:Playing_with_ice_and_leaves_(hedera_helix).JPG">Quelle</a></sub></td>
 </tr></table>
 
+### Echter Roseneibisch – *Hibiscus syriacus* (0)
+
+⚠️ noch kein Bild
+
 ### Sanddorn – *Hippophae rhamnoides* (4)
 
 <table><tr>
@@ -299,6 +393,10 @@
 </tr></table>
 
 ### Kletter-Hortensie – *Hydrangea anomala subsp. petiolaris* (0)
+
+⚠️ noch kein Bild
+
+### Bauern-Hortensie – *Hydrangea macrophylla* (0)
 
 ⚠️ noch kein Bild
 
@@ -324,12 +422,24 @@
 <td align="center" valign="top"><a href="gelber-winter-jasmin-jasminum-nudiflorum--foto1-840sq.jpg"><img src="gelber-winter-jasmin-jasminum-nudiflorum--foto1-840sq.jpg" width="150" alt="Gelber Winter-Jasmin"></a><br><sub>CC0 ❄️ · eigenes Foto</sub></td>
 </tr></table>
 
+### Walnuss – *Juglans regia* (0)
+
+⚠️ noch kein Bild
+
 ### Ranunkelstrauch – *Kerria japonica* (2)
 
 <table><tr>
 <td align="center" valign="top"><a href="ranunkelstrauch-kerria-japonica--cc1-840sq.jpg"><img src="ranunkelstrauch-kerria-japonica--cc1-840sq.jpg" width="150" alt="Ranunkelstrauch"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:%E3%83%A4%E3%83%9E%E3%83%96%E3%82%AD(%E5%85%AB%E9%87%8D)(%E5%B1%B1%E5%90%B9)(Kerria_japonica)-%E8%8A%B1_(5846525289).jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="ranunkelstrauch-kerria-japonica--cc2-840sq.jpg"><img src="ranunkelstrauch-kerria-japonica--cc2-840sq.jpg" width="150" alt="Ranunkelstrauch"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Kerria_japonica_at_Hulda_Klager_Lilac_Gardens.jpg">Quelle</a></sub></td>
 </tr></table>
+
+### Rispiger Blasenbaum – *Koelreuteria paniculata* (0)
+
+⚠️ noch kein Bild
+
+### Kolkwitzie – *Kolkwitzia amabilis* (0)
+
+⚠️ noch kein Bild
 
 ### Gewöhnlicher Goldregen – *Laburnum anagyroides* (1)
 
@@ -357,6 +467,18 @@
 <td align="center" valign="top"><a href="gewoehnlicher-liguster-ligustrum-vulgare--wiki4-840sq.jpg"><img src="gewoehnlicher-liguster-ligustrum-vulgare--wiki4-840sq.jpg" width="150" alt="Gewöhnlicher Liguster"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:20130528Ligustrum_vulgare2.jpg">Quelle</a></sub></td>
 </tr></table>
 
+### Amerikanischer Amberbaum – *Liquidambar styraciflua* (0)
+
+⚠️ noch kein Bild
+
+### Amerikanischer Tulpenbaum – *Liriodendron tulipifera* (0)
+
+⚠️ noch kein Bild
+
+### Immergrünes Geißblatt – *Lonicera henryi* (0)
+
+⚠️ noch kein Bild
+
 ### Heckenmyrte – *Lonicera nitida 'Elegant'* (2)
 
 <table><tr>
@@ -370,6 +492,18 @@
 <td align="center" valign="top"><a href="tatarische-heckenkirsche-lonicera-tatarica--cc1-840sq.jpg"><img src="tatarische-heckenkirsche-lonicera-tatarica--cc1-840sq.jpg" width="150" alt="Tatarische Heckenkirsche"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:20140406Lonicera_tatarica01.jpg">Quelle</a></sub></td>
 </tr></table>
 
+### Stern-Magnolie – *Magnolia stellata* (0)
+
+⚠️ noch kein Bild
+
+### Tulpen-Magnolie – *Magnolia x soulangeana* (3)
+
+<table><tr>
+<td align="center" valign="top"><a href="tulpen-magnolie-magnolia-x-soulangeana--foto1-840sq.jpg"><img src="tulpen-magnolie-magnolia-x-soulangeana--foto1-840sq.jpg" width="150" alt="Tulpen-Magnolie"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="tulpen-magnolie-magnolia-x-soulangeana--foto2-840sq.jpg"><img src="tulpen-magnolie-magnolia-x-soulangeana--foto2-840sq.jpg" width="150" alt="Tulpen-Magnolie"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="tulpen-magnolie-magnolia-x-soulangeana--foto3-840sq.jpg"><img src="tulpen-magnolie-magnolia-x-soulangeana--foto3-840sq.jpg" width="150" alt="Tulpen-Magnolie"></a><br><sub>CC0 · eigenes Foto</sub></td>
+</tr></table>
+
 ### Gewöhnliche Mahonie – *Mahonia aquifolium* (4)
 
 <table><tr>
@@ -379,11 +513,19 @@
 <td align="center" valign="top"><a href="gewoehnliche-mahonie-mahonia-aquifolium--foto1-840sq.jpg"><img src="gewoehnliche-mahonie-mahonia-aquifolium--foto1-840sq.jpg" width="150" alt="Gewöhnliche Mahonie"></a><br><sub>CC0 · eigenes Foto</sub></td>
 </tr></table>
 
+### Vielblütiger Apfel – *Malus floribunda* (0)
+
+⚠️ noch kein Bild
+
 ### Dickmännchen – *Pachysandra terminalis* (1)
 
 <table><tr>
 <td align="center" valign="top"><a href="dickmaennchen-pachysandra-terminalis--cc1-840sq.jpg"><img src="dickmaennchen-pachysandra-terminalis--cc1-840sq.jpg" width="150" alt="Dickmännchen"></a><br><sub>Public domain · <a href="https://commons.wikimedia.org/wiki/File:Pachysandra_terminalis_5.jpg">Quelle</a></sub></td>
 </tr></table>
+
+### Eisenbaum – *Parrotia persica* (0)
+
+⚠️ noch kein Bild
 
 ### Wilder Wein – *Parthenocissus quinquefolia* (6)
 
@@ -406,6 +548,25 @@
 <td align="center" valign="top"><a href="selbstklimmender-wilder-wein-parthenocissus-tricuspidata-veitchii--foto2-840sq.jpg"><img src="selbstklimmender-wilder-wein-parthenocissus-tricuspidata-veitchii--foto2-840sq.jpg" width="150" alt="Selbstklimmender Wilder Wein"></a><br><sub>CC0 · eigenes Foto</sub></td>
 </tr></table>
 
+### Chinesischer Blauglockenbaum – *Paulownia tomentosa* (0)
+
+⚠️ noch kein Bild
+
+### Gewöhnlicher Pfeifenstrauch – *Philadelphus coronarius* (0)
+
+⚠️ noch kein Bild
+
+### Schneeball-Blasenspiere – *Physocarpus opulifolius* (0)
+
+⚠️ noch kein Bild
+
+### Hängendes Schattenglöckchen – *Pieris japonica* (2)
+
+<table><tr>
+<td align="center" valign="top"><a href="haengendes-schattengloeckchen-pieris-japonica--foto1-840sq.jpg"><img src="haengendes-schattengloeckchen-pieris-japonica--foto1-840sq.jpg" width="150" alt="Hängendes Schattenglöckchen"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="haengendes-schattengloeckchen-pieris-japonica--foto2-840sq.jpg"><img src="haengendes-schattengloeckchen-pieris-japonica--foto2-840sq.jpg" width="150" alt="Hängendes Schattenglöckchen"></a><br><sub>CC0 · eigenes Foto</sub></td>
+</tr></table>
+
 ### Ahornblättrige Platane – *Platanus x hispanica* (3)
 
 <table><tr>
@@ -414,10 +575,26 @@
 <td align="center" valign="top"><a href="ahornblaettrige-platane-platanus-x-hispanica--cc3-840sq.jpg"><img src="ahornblaettrige-platane-platanus-x-hispanica--cc3-840sq.jpg" width="150" alt="Ahornblättrige Platane"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Platanus_hispanica_inflorescences.JPG">Quelle</a></sub></td>
 </tr></table>
 
+### Säulen-Pappel – *Populus nigra 'Italica'* (0)
+
+⚠️ noch kein Bild
+
+### Zitter-Pappel – *Populus tremula* (0)
+
+⚠️ noch kein Bild
+
 ### Fingerstrauch – *Potentilla fruticosa* (1)
 
 <table><tr>
 <td align="center" valign="top"><a href="fingerstrauch-potentilla-fruticosa--wiki2-840sq.jpg"><img src="fingerstrauch-potentilla-fruticosa--wiki2-840sq.jpg" width="150" alt="Fingerstrauch"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Dasiphora_fruticosa(_Potentilla_fruticosa)_%27Primrose_Beauty%27_-_Coastal_Maine_Botanical_Gardens_-_DSC03242.jpg">Quelle</a></sub></td>
+</tr></table>
+
+### Süß-Kirsche – *Prunus avium* (3)
+
+<table><tr>
+<td align="center" valign="top"><a href="suess-kirsche-prunus-avium--foto1-840sq.jpg"><img src="suess-kirsche-prunus-avium--foto1-840sq.jpg" width="150" alt="Süß-Kirsche"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="suess-kirsche-prunus-avium--foto2-840sq.jpg"><img src="suess-kirsche-prunus-avium--foto2-840sq.jpg" width="150" alt="Süß-Kirsche"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="suess-kirsche-prunus-avium--foto3-840sq.jpg"><img src="suess-kirsche-prunus-avium--foto3-840sq.jpg" width="150" alt="Süß-Kirsche"></a><br><sub>CC0 · eigenes Foto</sub></td>
 </tr></table>
 
 ### Blut-Pflaume – *Prunus cerasifera 'Nigra'* (2)
@@ -435,6 +612,14 @@
 <td align="center" valign="top"><a href="kirschlorbeer-prunus-laurocerasus--cc3-840sq.jpg"><img src="kirschlorbeer-prunus-laurocerasus--cc3-840sq.jpg" width="150" alt="Kirschlorbeer"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:6.d%C3%ADl_html_m22cbb2e3.png">Quelle</a></sub></td>
 </tr></table>
 
+### Stein-Weichsel – *Prunus mahaleb* (0)
+
+⚠️ noch kein Bild
+
+### Gewöhnliche Traubenkirsche – *Prunus padus* (0)
+
+⚠️ noch kein Bild
+
 ### Japanische Blüten-Kirsche – *Prunus serrulata* (2)
 
 <table><tr>
@@ -442,12 +627,27 @@
 <td align="center" valign="top"><a href="japanische-blueten-kirsche-prunus-serrulata--cc2-840sq.jpg"><img src="japanische-blueten-kirsche-prunus-serrulata--cc2-840sq.jpg" width="150" alt="Japanische Blüten-Kirsche"></a><br><sub>Public domain · <a href="https://commons.wikimedia.org/wiki/File:Kwanzan_cherry_(Prunus_serrulata_%27Kwanzan%27)_bloom_in_Section_48_of_Arlington_National_Cemetery,_Arlington,_Virginia,_April_16,_2025_-_6.jpg">Quelle</a></sub></td>
 </tr></table>
 
+### Gewöhnliche Schlehe – *Prunus spinosa* (2)
+
+<table><tr>
+<td align="center" valign="top"><a href="gewoehnliche-schlehe-prunus-spinosa--foto1-840sq.jpg"><img src="gewoehnliche-schlehe-prunus-spinosa--foto1-840sq.jpg" width="150" alt="Gewöhnliche Schlehe"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="gewoehnliche-schlehe-prunus-spinosa--foto2-840sq.jpg"><img src="gewoehnliche-schlehe-prunus-spinosa--foto2-840sq.jpg" width="150" alt="Gewöhnliche Schlehe"></a><br><sub>CC0 · eigenes Foto</sub></td>
+</tr></table>
+
+### Mandelbäumchen – *Prunus triloba* (0)
+
+⚠️ noch kein Bild
+
 ### Mittelmeer-Feuerdorn – *Pyracantha coccinea* (2)
 
 <table><tr>
 <td align="center" valign="top"><a href="mittelmeer-feuerdorn-pyracantha-coccinea--cc1-840sq.jpg"><img src="mittelmeer-feuerdorn-pyracantha-coccinea--cc1-840sq.jpg" width="150" alt="Mittelmeer-Feuerdorn"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Pyracantha_coccinea_in_Aisne_A.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="mittelmeer-feuerdorn-pyracantha-coccinea--cc2-840sq.jpg"><img src="mittelmeer-feuerdorn-pyracantha-coccinea--cc2-840sq.jpg" width="150" alt="Mittelmeer-Feuerdorn"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Pyracantha_Pyracantha_coccinea.jpg">Quelle</a></sub></td>
 </tr></table>
+
+### Chinesische Wild-Birne – *Pyrus calleryana 'Chanticleer'* (0)
+
+⚠️ noch kein Bild
 
 ### Trauben-Eiche – *Quercus petraea* (3)
 
@@ -479,6 +679,10 @@
 <td align="center" valign="top"><a href="catawba-rhododendron-rhododendron-catawbiense--cc2-840sq.jpg"><img src="catawba-rhododendron-rhododendron-catawbiense--cc2-840sq.jpg" width="150" alt="Catawba-Rhododendron"></a><br><sub>Public domain · <a href="https://commons.wikimedia.org/wiki/File:Blumen-Alpenrose-Rhododendron.jpg">Quelle</a></sub></td>
 </tr></table>
 
+### Forrests Rhododendron – *Rhododendron forrestii Repens-Grp.* (0)
+
+⚠️ noch kein Bild
+
 ### Japanische Azalee – *Rhododendron molle subsp. japonicum* (1)
 
 <table><tr>
@@ -490,6 +694,10 @@
 <table><tr>
 <td align="center" valign="top"><a href="essigbaum-rhus-typhina--wiki1-840sq.jpg"><img src="essigbaum-rhus-typhina--wiki1-840sq.jpg" width="150" alt="Essigbaum"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Rhus_typhina_213994684.jpg">Quelle</a></sub></td>
 </tr></table>
+
+### Alpen-Johannisbeere – *Ribes alpinum* (0)
+
+⚠️ noch kein Bild
 
 ### Blut-Johannisbeere – *Ribes sanguineum* (3)
 
@@ -546,11 +754,23 @@
 <td align="center" valign="top"><a href="sal-weide-salix-caprea--wiki4-840sq.jpg"><img src="sal-weide-salix-caprea--wiki4-840sq.jpg" width="150" alt="Sal-Weide"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Salix_caprea_223901205.jpg">Quelle</a></sub></td>
 </tr></table>
 
+### Purpur-Weide – *Salix purpurea* (0)
+
+⚠️ noch kein Bild
+
 ### Schwarzer Holunder – *Sambucus nigra* (1)
 
 <table><tr>
 <td align="center" valign="top"><a href="schwarzer-holunder-sambucus-nigra--cc1-840sq.jpg"><img src="schwarzer-holunder-sambucus-nigra--cc1-840sq.jpg" width="150" alt="Schwarzer Holunder"></a><br><sub>Public domain · <a href="https://commons.wikimedia.org/wiki/File:Sambucus_nigra_spp._canadensis,_American_black_elderberry_close-up_2,_Howard_County,_MD,_Helen_Lowe_Metzman_2017-07-25-19.29_(39263712202).jpg">Quelle</a></sub></td>
 </tr></table>
+
+### Japanische Skimmie – *Skimmia japonica* (0)
+
+⚠️ noch kein Bild
+
+### Echte Mehlbeere – *Sorbus aria* (0)
+
+⚠️ noch kein Bild
 
 ### Gewöhnliche Eberesche – *Sorbus aucuparia* (3)
 
@@ -560,7 +780,15 @@
 <td align="center" valign="top"><a href="gewoehnliche-eberesche-sorbus-aucuparia--wiki1-840sq.jpg"><img src="gewoehnliche-eberesche-sorbus-aucuparia--wiki1-840sq.jpg" width="150" alt="Gewöhnliche Eberesche"></a><br><sub>Public domain · <a href="https://commons.wikimedia.org/wiki/File:Sorbus-aucuparia.JPG">Quelle</a></sub></td>
 </tr></table>
 
+### Japanischer Spierstrauch – *Spiraea japonica* (0)
+
+⚠️ noch kein Bild
+
 ### Braut-Spierstrauch – *Spiraea x arguta* (0)
+
+⚠️ noch kein Bild
+
+### Belgischer Spierstrauch – *Spiraea x vanhouttei* (0)
 
 ⚠️ noch kein Bild
 
@@ -571,11 +799,23 @@
 <td align="center" valign="top"><a href="dickichtbildende-schneebeere-symphoricarpos-albus-var-laevigatus--cc2-840sq.jpg"><img src="dickichtbildende-schneebeere-symphoricarpos-albus-var-laevigatus--cc2-840sq.jpg" width="150" alt="Dickichtbildende Schneebeere"></a><br><sub>Public domain · <a href="https://commons.wikimedia.org/wiki/File:File-Symphoricarpos_albus_-_native;-Blooms_June_-_July;_(9352ce2f-155d-4519-3e7c-5033029f6900).jpg">Quelle</a></sub></td>
 </tr></table>
 
+### Niedrige Purpurbeere – *Symphoricarpos x chenaultii 'Hancock'* (0)
+
+⚠️ noch kein Bild
+
 ### Gewöhnlicher Flieder – *Syringa vulgaris* (1)
 
 <table><tr>
 <td align="center" valign="top"><a href="gewoehnlicher-flieder-syringa-vulgaris--wiki3-winter-840sq.jpg"><img src="gewoehnlicher-flieder-syringa-vulgaris--wiki3-winter-840sq.jpg" width="150" alt="Gewöhnlicher Flieder"></a><br><sub>Public domain ❄️ · <a href="https://commons.wikimedia.org/wiki/File:Bud_syringa_vulg.jpg">Quelle</a></sub></td>
 </tr></table>
+
+### Chinesischer Flieder – *Syringa x chinensis* (0)
+
+⚠️ noch kein Bild
+
+### Rosa Frühlings-Tamariske – *Tamarix parviflora* (0)
+
+⚠️ noch kein Bild
 
 ### Winter-Linde – *Tilia cordata* (3)
 
@@ -585,9 +825,40 @@
 <td align="center" valign="top"><a href="winter-linde-tilia-cordata--cc3-winter-840sq.jpg"><img src="winter-linde-tilia-cordata--cc3-winter-840sq.jpg" width="150" alt="Winter-Linde"></a><br><sub>CC0 ❄️ · <a href="https://commons.wikimedia.org/wiki/File:Bur%C3%B3w_pomnik_przyrody_2_Lipa_drobnolistna_Tilia_cordata.jpg">Quelle</a></sub></td>
 </tr></table>
 
+### Sommer-Linde – *Tilia platyphyllos* (0)
+
+⚠️ noch kein Bild
+
+### Silber-Linde – *Tilia tomentosa* (0)
+
+⚠️ noch kein Bild
+
+### Berg-Ulme – *Ulmus glabra* (0)
+
+⚠️ noch kein Bild
+
+### Feld-Ulme – *Ulmus minor* (0)
+
+⚠️ noch kein Bild
+
+### Duftender Schneeball – *Viburnum farreri* (0)
+
+⚠️ noch kein Bild
+
+### Wolliger Schneeball – *Viburnum lantana* (0)
+
+⚠️ noch kein Bild
+
 ### Gefüllter Schneeball – *Viburnum opulus 'Roseum'* (0)
 
 ⚠️ noch kein Bild
+
+### Immergrüner Zungen-Schneeball – *Viburnum rhytidophyllum* (2)
+
+<table><tr>
+<td align="center" valign="top"><a href="immergruener-zungen-schneeball-viburnum-rhytidophyllum--foto1-840sq.jpg"><img src="immergruener-zungen-schneeball-viburnum-rhytidophyllum--foto1-840sq.jpg" width="150" alt="Immergrüner Zungen-Schneeball"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="immergruener-zungen-schneeball-viburnum-rhytidophyllum--foto2-840sq.jpg"><img src="immergruener-zungen-schneeball-viburnum-rhytidophyllum--foto2-840sq.jpg" width="150" alt="Immergrüner Zungen-Schneeball"></a><br><sub>CC0 · eigenes Foto</sub></td>
+</tr></table>
 
 ### Gemeines Großes Immergrün – *Vinca major* (2)
 
@@ -671,6 +942,10 @@
 
 ⚠️ noch kein Bild
 
+### Blauer Kriech-Wacholder – *Juniperus horizontalis 'Glauca'* (0)
+
+⚠️ noch kein Bild
+
 ### Europäische Lärche – *Larix decidua* (3)
 
 <table><tr>
@@ -686,6 +961,10 @@
 <td align="center" valign="top"><a href="japanische-laerche-larix-kaempferi--cc2-840sq.jpg"><img src="japanische-laerche-larix-kaempferi--cc2-840sq.jpg" width="150" alt="Japanische Lärche"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Larix_kaempferi_%27Wolterdingen%27_-_Oregon_Garden_-_Silverton,_Oregon_-_DSC00262.jpg">Quelle</a></sub></td>
 </tr></table>
 
+### Urweltmammutbaum – *Metasequoia glyptostroboides* (0)
+
+⚠️ noch kein Bild
+
 ### Gewöhnliche Fichte – *Picea abies* (2)
 
 <table><tr>
@@ -693,12 +972,22 @@
 <td align="center" valign="top"><a href="gewoehnliche-fichte-picea-abies--foto2-840sq.jpg"><img src="gewoehnliche-fichte-picea-abies--foto2-840sq.jpg" width="150" alt="Gewöhnliche Fichte"></a><br><sub>CC0 · eigenes Foto</sub></td>
 </tr></table>
 
+### Zuckerhut-Fichte – *Picea glauca 'Conica'* (0)
+
+⚠️ noch kein Bild
+
 ### Serbische Fichte – *Picea omorika* (3)
 
 <table><tr>
 <td align="center" valign="top"><a href="serbische-fichte-picea-omorika--cc1-840sq.jpg"><img src="serbische-fichte-picea-omorika--cc1-840sq.jpg" width="150" alt="Serbische Fichte"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Picea_omorika_%27Expansa%27_-_Stanley_M._Rowe_Arboretum_-_DSC03308.JPG">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="serbische-fichte-picea-omorika--cc2-840sq.jpg"><img src="serbische-fichte-picea-omorika--cc2-840sq.jpg" width="150" alt="Serbische Fichte"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Picea_omorika_-_Bartholdi_Park_-_Washington,_DC_-_DSC09456.JPG">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="serbische-fichte-picea-omorika--cc3-840sq.jpg"><img src="serbische-fichte-picea-omorika--cc3-840sq.jpg" width="150" alt="Serbische Fichte"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Picea_omorika_-_Mendocino_Coast_Botanical_Gardens_-_DSC02034.JPG">Quelle</a></sub></td>
+</tr></table>
+
+### Blaue Stech-Fichte – *Picea pungens 'Glauca'* (1)
+
+<table><tr>
+<td align="center" valign="top"><a href="blaue-stech-fichte-picea-pungens-glauca--foto1-840sq.jpg"><img src="blaue-stech-fichte-picea-pungens-glauca--foto1-840sq.jpg" width="150" alt="Blaue Stech-Fichte"></a><br><sub>CC0 · eigenes Foto</sub></td>
 </tr></table>
 
 ### Berg-Kiefer – *Pinus mugo* (3)
@@ -720,11 +1009,27 @@
 <td align="center" valign="top"><a href="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto4-840sq.jpg"><img src="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto4-840sq.jpg" width="150" alt="Österreichische Schwarz-Kiefer"></a><br><sub>CC0 · eigenes Foto</sub></td>
 </tr></table>
 
+### Schirm-Kiefer – *Pinus pinea* (0)
+
+⚠️ noch kein Bild
+
+### Weymouths Kiefer – *Pinus strobus* (0)
+
+⚠️ noch kein Bild
+
 ### Gemeine Kiefer – *Pinus sylvestris* (1)
 
 <table><tr>
 <td align="center" valign="top"><a href="gemeine-kiefer-pinus-sylvestris--cc1-840sq.jpg"><img src="gemeine-kiefer-pinus-sylvestris--cc1-840sq.jpg" width="150" alt="Gemeine Kiefer"></a><br><sub>Public domain · <a href="https://commons.wikimedia.org/wiki/File:Pinus_sylvestris_tree.jpg">Quelle</a></sub></td>
 </tr></table>
+
+### Douglasie – *Pseudotsuga menziesii* (0)
+
+⚠️ noch kein Bild
+
+### Berg-Mammutbaum – *Sequoiadendron giganteum* (0)
+
+⚠️ noch kein Bild
 
 ### Europäische Eibe – *Taxus baccata* (4)
 
@@ -735,7 +1040,79 @@
 <td align="center" valign="top"><a href="europaeische-eibe-taxus-baccata--foto1-840sq.jpg"><img src="europaeische-eibe-taxus-baccata--foto1-840sq.jpg" width="150" alt="Europäische Eibe"></a><br><sub>CC0 · eigenes Foto</sub></td>
 </tr></table>
 
+### Säulen-Eibe – *Taxus baccata 'Fastigiata'* (0)
+
+⚠️ noch kein Bild
+
+### Abendländischer Lebensbaum – *Thuja occidentalis* (0)
+
+⚠️ noch kein Bild
+
+### Riesen-Lebensbaum – *Thuja plicata* (0)
+
+⚠️ noch kein Bild
+
+### Kanadische Hemlocktanne – *Tsuga canadensis* (0)
+
+⚠️ noch kein Bild
+
+## Obstgehölze
+
+### Echte Quitte – *Cydonia oblonga* (0)
+
+⚠️ noch kein Bild
+
+### Kultur-Apfel – *Malus domestica in Sorten* (0)
+
+⚠️ noch kein Bild
+
+### Aprikose – *Prunus armeniaca in Sorten* (0)
+
+⚠️ noch kein Bild
+
+### Sauer-Kirsche – *Prunus cerasus in Sorten* (0)
+
+⚠️ noch kein Bild
+
+### Pflaume – *Prunus domestica in Sorten* (0)
+
+⚠️ noch kein Bild
+
+### Pfirsich – *Prunus persica in Sorten* (0)
+
+⚠️ noch kein Bild
+
+### Birne – *Pyrus communis in Sorten* (0)
+
+⚠️ noch kein Bild
+
+### Schwarze Johannisbeere – *Ribes nigrum* (0)
+
+⚠️ noch kein Bild
+
+### Rote Garten-Johannisbeere – *Ribes rubrum* (0)
+
+⚠️ noch kein Bild
+
+### Kultur-Stachelbeere – *Ribes uva-crispa* (0)
+
+⚠️ noch kein Bild
+
+### Himbeere – *Rubus idaeus* (1)
+
+<table><tr>
+<td align="center" valign="top"><a href="himbeere-rubus-idaeus--foto1-840sq.jpg"><img src="himbeere-rubus-idaeus--foto1-840sq.jpg" width="150" alt="Himbeere"></a><br><sub>CC0 · eigenes Foto</sub></td>
+</tr></table>
+
+### Brombeere – *Rubus laciniatus* (0)
+
+⚠️ noch kein Bild
+
 ## Stauden
+
+### Blaugrünes Stachelnüsschen – *Acaena buchananii* (0)
+
+⚠️ noch kein Bild
 
 ### Gold-Garbe – *Achillea filipendulina* (3)
 
@@ -743,6 +1120,17 @@
 <td align="center" valign="top"><a href="gold-garbe-achillea-filipendulina--cc1-840sq.jpg"><img src="gold-garbe-achillea-filipendulina--cc1-840sq.jpg" width="150" alt="Gold-Garbe"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:GoldgarbeH1a.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="gold-garbe-achillea-filipendulina--cc2-840sq.jpg"><img src="gold-garbe-achillea-filipendulina--cc2-840sq.jpg" width="150" alt="Gold-Garbe"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Flore_et_jardins_au_Fort_la_Latte_(Pl%C3%A9venon,_22)_-_026.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="gold-garbe-achillea-filipendulina--cc3-840sq.jpg"><img src="gold-garbe-achillea-filipendulina--cc3-840sq.jpg" width="150" alt="Gold-Garbe"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Achillea_filipendulina_flower_(18).jpeg">Quelle</a></sub></td>
+</tr></table>
+
+### Gewöhnliche Schafgarbe – *Achillea millefolium* (0)
+
+⚠️ noch kein Bild
+
+### Blauer Eisenhut – *Aconitum napellus* (2)
+
+<table><tr>
+<td align="center" valign="top"><a href="blauer-eisenhut-aconitum-napellus--foto1-840sq.jpg"><img src="blauer-eisenhut-aconitum-napellus--foto1-840sq.jpg" width="150" alt="Blauer Eisenhut"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="blauer-eisenhut-aconitum-napellus--foto2-840sq.jpg"><img src="blauer-eisenhut-aconitum-napellus--foto2-840sq.jpg" width="150" alt="Blauer Eisenhut"></a><br><sub>CC0 · eigenes Foto</sub></td>
 </tr></table>
 
 ### Rotlaubiger Kriechender Günsel – *Ajuga reptans 'Atropurpurea'* (0)
@@ -756,12 +1144,40 @@
 <td align="center" valign="top"><a href="weicher-frauenmantel-alchemilla-mollis--cc2-840sq.jpg"><img src="weicher-frauenmantel-alchemilla-mollis--cc2-840sq.jpg" width="150" alt="Weicher Frauenmantel"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Alchemilla_mollis_-_VanDusen_Botanical_Garden_-_Vancouver,_BC_-_DSC06744.jpg">Quelle</a></sub></td>
 </tr></table>
 
+### Japanische Herbst-Anemone – *Anemone hupehensis var. japonica* (0)
+
+⚠️ noch kein Bild
+
+### Garten-Akelei – *Aquilegia caerulea* (0)
+
+⚠️ noch kein Bild
+
 ### Gewöhnliche Grasnelke – *Armeria maritima* (2)
 
 <table><tr>
 <td align="center" valign="top"><a href="gewoehnliche-grasnelke-armeria-maritima--cc1-840sq.jpg"><img src="gewoehnliche-grasnelke-armeria-maritima--cc1-840sq.jpg" width="150" alt="Gewöhnliche Grasnelke"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:20150731Armeria_maritima2.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="gewoehnliche-grasnelke-armeria-maritima--cc2-840sq.jpg"><img src="gewoehnliche-grasnelke-armeria-maritima--cc2-840sq.jpg" width="150" alt="Gewöhnliche Grasnelke"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Armeria_maritima_Dunnet_Head.jpg">Quelle</a></sub></td>
 </tr></table>
+
+### Wald-Geißbart – *Aruncus dioicus* (0)
+
+⚠️ noch kein Bild
+
+### Kissen-Aster – *Aster dumosus* (0)
+
+⚠️ noch kein Bild
+
+### Raublatt-Aster – *Aster novae-angliae* (0)
+
+⚠️ noch kein Bild
+
+### Glattblatt-Aster – *Aster novi-belgii* (0)
+
+⚠️ noch kein Bild
+
+### Zwerg-Astilbe – *Astilbe chinensis var. pumila* (0)
+
+⚠️ noch kein Bild
 
 ### Garten-Astilbe – *Astilbe x arendsii* (1)
 
@@ -770,6 +1186,10 @@
 </tr></table>
 
 ### Blaukissen – *Aubrieta x cultorum* (0)
+
+⚠️ noch kein Bild
+
+### Felsen-Steinkresse – *Aurinia saxatilis* (0)
 
 ⚠️ noch kein Bild
 
@@ -785,6 +1205,14 @@
 <td align="center" valign="top"><a href="teppich-knoeterich-bistorta-affinis--cc1-840sq.jpg"><img src="teppich-knoeterich-bistorta-affinis--cc1-840sq.jpg" width="150" alt="Teppich-Knöterich"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Polygonum_affine_%27Superba%27_(Persicaria_affinis)_-_VanDusen_Botanical_Garden_-_Vancouver,_BC_-_DSC07144.jpg">Quelle</a></sub></td>
 </tr></table>
 
+### Großblättriges Kaukasus-Vergissmeinnicht – *Brunnera macrophylla* (0)
+
+⚠️ noch kein Bild
+
+### Karpaten-Glockenblume – *Campanula carpatica* (0)
+
+⚠️ noch kein Bild
+
 ### Knäuel-Glockenblume – *Campanula glomerata* (0)
 
 ⚠️ noch kein Bild
@@ -793,7 +1221,23 @@
 
 ⚠️ noch kein Bild
 
+### Garten-Chrysantheme – *Chrysanthemum x grandiflorum* (0)
+
+⚠️ noch kein Bild
+
+### Maiglöckchen – *Convallaria majalis* (0)
+
+⚠️ noch kein Bild
+
+### Netzblattstern – *Coreopsis verticillata* (0)
+
+⚠️ noch kein Bild
+
 ### Garten-Rittersporn – *Delphinium in Sorten* (0)
+
+⚠️ noch kein Bild
+
+### Heide-Nelke – *Dianthus deltoides* (0)
 
 ⚠️ noch kein Bild
 
@@ -813,7 +1257,19 @@
 <td align="center" valign="top"><a href="gaemswurz-doronicum-orientale--wiki4-840sq.jpg"><img src="gaemswurz-doronicum-orientale--wiki4-840sq.jpg" width="150" alt="Gämswurz"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Doronicum_orientale_%D1%86%D0%B2%D0%B5%D1%82.jpg">Quelle</a></sub></td>
 </tr></table>
 
+### Großblütige Elfenblume – *Epimedium grandiflorum* (0)
+
+⚠️ noch kein Bild
+
+### Feinstrahl – *Erigeron in Sorten* (0)
+
+⚠️ noch kein Bild
+
 ### Vielfarbige Wolfsmilch – *Euphorbia epithymoides* (0)
+
+⚠️ noch kein Bild
+
+### Echtes Mädesüß – *Filipendula ulmaria* (0)
 
 ⚠️ noch kein Bild
 
@@ -824,6 +1280,38 @@
 </tr></table>
 
 ### Blutroter Storchschnabel – *Geranium sanguineum* (0)
+
+⚠️ noch kein Bild
+
+### Echte Nelkenwurz – *Geum urbanum* (0)
+
+⚠️ noch kein Bild
+
+### Riesen-Schleierkraut – *Gypsophila paniculata* (0)
+
+⚠️ noch kein Bild
+
+### Kriechendes Schleierkraut – *Gypsophila repens* (0)
+
+⚠️ noch kein Bild
+
+### Sonnenbraut – *Helenium in Sorten* (0)
+
+⚠️ noch kein Bild
+
+### Sonnenröschen – *Helianthemum in Sorten* (0)
+
+⚠️ noch kein Bild
+
+### Christrose – *Helleborus niger* (0)
+
+⚠️ noch kein Bild
+
+### Taglilie – *Hemerocallis in Sorten* (0)
+
+⚠️ noch kein Bild
+
+### Purpurglöckchen – *Heuchera x brizoides* (0)
 
 ⚠️ noch kein Bild
 
@@ -840,6 +1328,46 @@
 ⚠️ noch kein Bild
 
 ### Deutsche Schwertlilie – *Iris x germanica* (0)
+
+⚠️ noch kein Bild
+
+### Gewöhnliche Goldnessel – *Lamium galeobdolon* (0)
+
+⚠️ noch kein Bild
+
+### Garten-Margerite – *Leucanthemum x superbum* (0)
+
+⚠️ noch kein Bild
+
+### Pracht-Scharte – *Liatris spicata* (0)
+
+⚠️ noch kein Bild
+
+### Ausdauernder Lein – *Linum perenne* (0)
+
+⚠️ noch kein Bild
+
+### Vielblättrige Lupine – *Lupinus polyphyllus* (0)
+
+⚠️ noch kein Bild
+
+### Pfennigkraut – *Lysimachia nummularia* (0)
+
+⚠️ noch kein Bild
+
+### Goldfelberich – *Lysimachia punctata* (0)
+
+⚠️ noch kein Bild
+
+### Blut-Weiderich – *Lythrum salicaria* (0)
+
+⚠️ noch kein Bild
+
+### Katzenminze – *Nepeta x faassenii* (0)
+
+⚠️ noch kein Bild
+
+### Missouri-Nachtkerze – *Oenothera macrocarpa* (0)
 
 ⚠️ noch kein Bild
 
@@ -863,7 +1391,19 @@
 
 ⚠️ noch kein Bild
 
+### Garten-Phlox – *Phlox paniculata* (0)
+
+⚠️ noch kein Bild
+
 ### Polster-Phlox – *Phlox subulata* (0)
+
+⚠️ noch kein Bild
+
+### Echter Salomonsiegel – *Polygonatum odoratum* (0)
+
+⚠️ noch kein Bild
+
+### Kugel-Primel – *Primula denticulata* (0)
 
 ⚠️ noch kein Bild
 
@@ -873,7 +1413,59 @@
 <td align="center" valign="top"><a href="kissen-primel-primula-vulgaris--wiki2-840sq.jpg"><img src="kissen-primel-primula-vulgaris--wiki2-840sq.jpg" width="150" alt="Kissen-Primel"></a><br><sub>Public domain · <a href="https://commons.wikimedia.org/wiki/File:Primula_acaulis_Castelltallat.JPG">Quelle</a></sub></td>
 </tr></table>
 
+### Großgeflecktes Lungenkraut – *Pulmonaria saccharata* (0)
+
+⚠️ noch kein Bild
+
+### Gewöhnliche Kuhschelle – *Pulsatilla vulgaris* (0)
+
+⚠️ noch kein Bild
+
+### Kastanienblättriges Schaublatt – *Rodgersia aesculifolia* (0)
+
+⚠️ noch kein Bild
+
+### Gewöhnlicher Sonnenhut – *Rudbeckia fulgida* (3)
+
+<table><tr>
+<td align="center" valign="top"><a href="gewoehnlicher-sonnenhut-rudbeckia-fulgida--foto1-840sq.jpg"><img src="gewoehnlicher-sonnenhut-rudbeckia-fulgida--foto1-840sq.jpg" width="150" alt="Gewöhnlicher Sonnenhut"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="gewoehnlicher-sonnenhut-rudbeckia-fulgida--foto2-840sq.jpg"><img src="gewoehnlicher-sonnenhut-rudbeckia-fulgida--foto2-840sq.jpg" width="150" alt="Gewöhnlicher Sonnenhut"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="gewoehnlicher-sonnenhut-rudbeckia-fulgida--foto3-840sq.jpg"><img src="gewoehnlicher-sonnenhut-rudbeckia-fulgida--foto3-840sq.jpg" width="150" alt="Gewöhnlicher Sonnenhut"></a><br><sub>CC0 · eigenes Foto</sub></td>
+</tr></table>
+
+### Steppen-Salbei – *Salvia nemorosa* (0)
+
+⚠️ noch kein Bild
+
+### Rispen-Steinbrech – *Saxifraga paniculata* (0)
+
+⚠️ noch kein Bild
+
+### Arends-Steinbrech – *Saxifraga x arendsii* (0)
+
+⚠️ noch kein Bild
+
+### Scharfer Mauerpfeffer – *Sedum acre* (0)
+
+⚠️ noch kein Bild
+
+### Teppich-Fetthenne – *Sedum spurium* (0)
+
+⚠️ noch kein Bild
+
 ### Purpur-Fetthenne – *Sedum telephium* (0)
+
+⚠️ noch kein Bild
+
+### Hauswurz – *Sempervivum in Sorten* (0)
+
+⚠️ noch kein Bild
+
+### Goldrute – *Solidago in Sorten* (0)
+
+⚠️ noch kein Bild
+
+### Sand-Thymian – *Thymus serpyllum* (0)
 
 ⚠️ noch kein Bild
 
@@ -883,6 +1475,18 @@
 <td align="center" valign="top"><a href="herzblaettrige-schaumbluete-tiarella-cordifolia--wiki3-sommer-840sq.jpg"><img src="herzblaettrige-schaumbluete-tiarella-cordifolia--wiki3-sommer-840sq.jpg" width="150" alt="Herzblättrige Schaumblüte"></a><br><sub>CC0 ☀️ · <a href="https://commons.wikimedia.org/wiki/File:Tiarella_cordifolia_leaves.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="herzblaettrige-schaumbluete-tiarella-cordifolia--wiki5-840sq.jpg"><img src="herzblaettrige-schaumbluete-tiarella-cordifolia--wiki5-840sq.jpg" width="150" alt="Herzblättrige Schaumblüte"></a><br><sub>Public domain · <a href="https://commons.wikimedia.org/wiki/File:Tiarella_cordifolia_WFNY-088.jpg">Quelle</a></sub></td>
 </tr></table>
+
+### Europäische Trollblume – *Trollius europaeus* (0)
+
+⚠️ noch kein Bild
+
+### Kandelaber-Königskerze – *Verbascum olympicum* (0)
+
+⚠️ noch kein Bild
+
+### Niederliegender Ehrenpreis – *Veronica prostrata* (0)
+
+⚠️ noch kein Bild
 
 ### Dreiblättrige Waldsteinie – *Waldsteinia ternata* (0)
 
@@ -895,11 +1499,80 @@
 <td align="center" valign="top"><a href="palmlilie-yucca-filamentosa--wiki3-840sq.jpg"><img src="palmlilie-yucca-filamentosa--wiki3-840sq.jpg" width="150" alt="Palmlilie"></a><br><sub>Public domain · <a href="https://commons.wikimedia.org/wiki/File:Yucca_filamentosa_(as_Yucca_glauca)_Bot._Mag._53._t._2662._1826.jpg">Quelle</a></sub></td>
 </tr></table>
 
-## Farne, Zwiebeln, Wasser
+## Zwiebel- und Knollenpflanzen
+
+### Gold-Lauch – *Allium moly* (0)
+
+⚠️ noch kein Bild
+
+### Canna – *Canna indica* (0)
+
+⚠️ noch kein Bild
+
+### Herbst-Zeitlose – *Colchicum autumnale* (0)
+
+⚠️ noch kein Bild
+
+### Garten-Krokus – *Crocus vernus* (0)
+
+⚠️ noch kein Bild
+
+### Kleiner Winterling – *Eranthis hyemalis* (0)
+
+⚠️ noch kein Bild
+
+### Kaiserkrone – *Fritillaria imperialis* (0)
+
+⚠️ noch kein Bild
+
+### Kleines Schneeglöckchen – *Galanthus nivalis* (0)
+
+⚠️ noch kein Bild
+
+### Hyazinthe – *Hyacinthus orientalis* (0)
+
+⚠️ noch kein Bild
+
+### Märzenbecher – *Leucojum vernum* (0)
+
+⚠️ noch kein Bild
+
+### Lilie – *Lilium in Sorten* (0)
+
+⚠️ noch kein Bild
+
+### Kleine Traubenhyazinthe – *Muscari botryoides* (0)
+
+⚠️ noch kein Bild
+
+### Dichter-Narzisse – *Narcissus poeticus* (0)
+
+⚠️ noch kein Bild
+
+### Gelbe Narzisse – *Narcissus pseudonarcissus* (0)
+
+⚠️ noch kein Bild
+
+### Sibirischer Blaustern – *Scilla siberica* (0)
+
+⚠️ noch kein Bild
+
+### Tulpe – *Tulipa in Sorten* (0)
+
+⚠️ noch kein Bild
+
+## Farne
 
 ### Hirschzunge – *Asplenium scolopendrium* (0)
 
 ⚠️ noch kein Bild
+
+### Gewöhnlicher Wurmfarn – *Dryopteris filix-mas* (2)
+
+<table><tr>
+<td align="center" valign="top"><a href="gewoehnlicher-wurmfarn-dryopteris-filix-mas--foto1-840sq.jpg"><img src="gewoehnlicher-wurmfarn-dryopteris-filix-mas--foto1-840sq.jpg" width="150" alt="Gewöhnlicher Wurmfarn"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="gewoehnlicher-wurmfarn-dryopteris-filix-mas--foto2-840sq.jpg"><img src="gewoehnlicher-wurmfarn-dryopteris-filix-mas--foto2-840sq.jpg" width="150" alt="Gewöhnlicher Wurmfarn"></a><br><sub>CC0 · eigenes Foto</sub></td>
+</tr></table>
 
 ### Europäischer Straußenfarn – *Matteuccia struthiopteris* (1)
 
@@ -907,11 +1580,98 @@
 <td align="center" valign="top"><a href="europaeischer-straussenfarn-matteuccia-struthiopteris--wiki4-840sq.jpg"><img src="europaeischer-straussenfarn-matteuccia-struthiopteris--wiki4-840sq.jpg" width="150" alt="Europäischer Straußenfarn"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Matteuccia_struthiopteris_9882.jpg">Quelle</a></sub></td>
 </tr></table>
 
-### Märzenbecher – *Leucojum vernum* (0)
+### Königsfarn – *Osmunda regalis* (0)
+
+⚠️ noch kein Bild
+
+## Ziergräser
+
+### Garten-Sandrohr – *Calamagrostis x acutiflora 'Karl Foerster'* (0)
+
+⚠️ noch kein Bild
+
+### Dunkelgrüne Japan-Segge – *Carex morrowii 'Variegata'* (2)
+
+<table><tr>
+<td align="center" valign="top"><a href="dunkelgruene-japan-segge-carex-morrowii-variegata--foto1-840sq.jpg"><img src="dunkelgruene-japan-segge-carex-morrowii-variegata--foto1-840sq.jpg" width="150" alt="Dunkelgrüne Japan-Segge"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="dunkelgruene-japan-segge-carex-morrowii-variegata--foto2-840sq.jpg"><img src="dunkelgruene-japan-segge-carex-morrowii-variegata--foto2-840sq.jpg" width="150" alt="Dunkelgrüne Japan-Segge"></a><br><sub>CC0 · eigenes Foto</sub></td>
+</tr></table>
+
+### Hohes Pampasgras – *Cortaderia selloana* (0)
+
+⚠️ noch kein Bild
+
+### Blau-Schwingel – *Festuca cinerea* (0)
+
+⚠️ noch kein Bild
+
+### Bärenfell-Schwingel – *Festuca gautieri* (0)
+
+⚠️ noch kein Bild
+
+### Wiesen-Blaustrahlhafer – *Helictotrichon sempervirens* (0)
+
+⚠️ noch kein Bild
+
+### Wald-Hainsimse – *Luzula sylvatica* (0)
+
+⚠️ noch kein Bild
+
+### Chinaschilf – *Miscanthus sinensis* (0)
+
+⚠️ noch kein Bild
+
+### Lampenputzergras – *Pennisetum alopecuroides* (0)
+
+⚠️ noch kein Bild
+
+## Sumpf- und Wasserpflanzen
+
+### Gewöhnlicher Froschlöffel – *Alisma plantago-aquatica* (0)
+
+⚠️ noch kein Bild
+
+### Schwanenblume – *Butomus umbellatus* (0)
+
+⚠️ noch kein Bild
+
+### Sumpf-Dotterblume – *Caltha palustris* (0)
+
+⚠️ noch kein Bild
+
+### Gewöhnlicher Tannenwedel – *Hippuris vulgaris* (0)
+
+⚠️ noch kein Bild
+
+### Sumpf-Schwertlilie – *Iris pseudacorus* (0)
+
+⚠️ noch kein Bild
+
+### Flatter-Binse – *Juncus effusus* (0)
+
+⚠️ noch kein Bild
+
+### Seerose – *Nymphaea in Sorten* (0)
+
+⚠️ noch kein Bild
+
+### Gewöhnliches Schilfrohr – *Phragmites australis* (0)
+
+⚠️ noch kein Bild
+
+### Gewöhnliches Pfeilkraut – *Sagittaria sagittifolia* (0)
 
 ⚠️ noch kein Bild
 
 ### Gewöhnliche Teichsimse – *Schoenoplectus lacustris* (0)
+
+⚠️ noch kein Bild
+
+### Schmalblättriger Rohrkolben – *Typha angustifolia* (0)
+
+⚠️ noch kein Bild
+
+### Breitblättriger Rohrkolben – *Typha latifolia* (0)
 
 ⚠️ noch kein Bild
 
@@ -921,7 +1681,51 @@
 
 ⚠️ noch kein Bild
 
+### Garten-Löwenmäulchen – *Antirrhinum majus* (0)
+
+⚠️ noch kein Bild
+
+### Begonie – *Begonia x semperflorens-cultorum* (0)
+
+⚠️ noch kein Bild
+
+### Knollenbegonie – *Begonia x tuberhybrida* (0)
+
+⚠️ noch kein Bild
+
+### Garten-Ringelblume – *Calendula officinalis* (0)
+
+⚠️ noch kein Bild
+
+### Fiederblättrige Schmuckblume – *Cosmos bipinnatus* (0)
+
+⚠️ noch kein Bild
+
+### Dahlie – *Dahlia in Sorten* (0)
+
+⚠️ noch kein Bild
+
 ### Fuchsie – *Fuchsia in Sorten* (0)
+
+⚠️ noch kein Bild
+
+### Gazanie – *Gazania rigens* (0)
+
+⚠️ noch kein Bild
+
+### Gewöhnliche Sonnenblume – *Helianthus annuus* (0)
+
+⚠️ noch kein Bild
+
+### Fleißiges Lieschen – *Impatiens walleriana* (0)
+
+⚠️ noch kein Bild
+
+### Männertreu – *Lobelia erinus* (0)
+
+⚠️ noch kein Bild
+
+### Duftsteinrich – *Lobularia maritima* (0)
 
 ⚠️ noch kein Bild
 
@@ -933,11 +1737,101 @@
 
 ⚠️ noch kein Bild
 
+### Garten-Petunie – *Petunia x atkinsiana* (0)
+
+⚠️ noch kein Bild
+
+### Einjähriger Sonnenhut – *Rudbeckia hirta* (0)
+
+⚠️ noch kein Bild
+
 ### Silber-Greiskraut – *Senecio cineraria* (0)
 
 ⚠️ noch kein Bild
 
+### Hohe Tagetes – *Tagetes erecta* (0)
+
+⚠️ noch kein Bild
+
+### Niedrige Tagetes – *Tagetes patula* (0)
+
+⚠️ noch kein Bild
+
+### Steife Verbene – *Verbena rigida* (0)
+
+⚠️ noch kein Bild
+
 ### Garten-Stiefmütterchen – *Viola x wittrockiana* (0)
+
+⚠️ noch kein Bild
+
+### Zinnie – *Zinnia elegans* (0)
+
+⚠️ noch kein Bild
+
+## Innenraumbegrünung
+
+### Schlafbaum – *Albizia julibrissin* (0)
+
+⚠️ noch kein Bild
+
+### Aukube – *Aucuba japonica* (0)
+
+⚠️ noch kein Bild
+
+### Bougainvillie – *Bougainvillea glabra* (0)
+
+⚠️ noch kein Bild
+
+### Japanische Kamelie – *Camellia japonica* (0)
+
+⚠️ noch kein Bild
+
+### Echte Zitrone – *Citrus limon* (0)
+
+⚠️ noch kein Bild
+
+### Strauchige Dracaene – *Dracaena fragrans* (0)
+
+⚠️ noch kein Bild
+
+### Birken-Feige – *Ficus benjamina* (0)
+
+⚠️ noch kein Bild
+
+### Echte Feige – *Ficus carica* (0)
+
+⚠️ noch kein Bild
+
+### Chinesische Kräuselmyrte – *Lagerstroemia indica* (0)
+
+⚠️ noch kein Bild
+
+### Lorbeer – *Laurus nobilis* (0)
+
+⚠️ noch kein Bild
+
+### Großes Fensterblatt – *Monstera deliciosa* (0)
+
+⚠️ noch kein Bild
+
+### Banane – *Musa acuminata* (0)
+
+⚠️ noch kein Bild
+
+### Oleander – *Nerium oleander* (0)
+
+⚠️ noch kein Bild
+
+### Granatapfel – *Punica granatum* (0)
+
+⚠️ noch kein Bild
+
+### Chinesische Hanfpalme – *Trachycarpus fortunei* (0)
+
+⚠️ noch kein Bild
+
+### Riesen-Palmlilie – *Yucca elephantipes* (0)
 
 ⚠️ noch kein Bild
 
@@ -949,6 +1843,46 @@
 <td align="center" valign="top"><a href="gewoehnlicher-giersch-aegopodium-podagraria--wiki2-840sq.jpg"><img src="gewoehnlicher-giersch-aegopodium-podagraria--wiki2-840sq.jpg" width="150" alt="Gewöhnlicher Giersch"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Aegopodium_podagraria_184360806.jpg">Quelle</a></sub></td>
 </tr></table>
 
+### Beifußblättriges Taubenkraut – *Ambrosia artemisiifolia* (0)
+
+⚠️ noch kein Bild
+
+### Gänseblümchen – *Bellis perennis* (0)
+
+⚠️ noch kein Bild
+
+### Gewöhnliches Hirtentäschel – *Capsella bursa-pastoris* (0)
+
+⚠️ noch kein Bild
+
+### Acker-Kratzdistel – *Cirsium arvense* (0)
+
+⚠️ noch kein Bild
+
+### Kriech-Quecke – *Elymus repens* (0)
+
+⚠️ noch kein Bild
+
+### Kleinblütiges Knopfkraut – *Galinsoga parviflora* (0)
+
+⚠️ noch kein Bild
+
+### Waldmeister – *Galium odoratum* (0)
+
+⚠️ noch kein Bild
+
+### Riesen-Bärenklau – *Heracleum mantegazzianum* (0)
+
+⚠️ noch kein Bild
+
+### Echte Kamille – *Matricaria recutita* (0)
+
+⚠️ noch kein Bild
+
+### Vergissmeinnicht – *Myosotis sylvatica* (0)
+
+⚠️ noch kein Bild
+
 ### Spitz-Wegerich – *Plantago lanceolata* (0)
 
 ⚠️ noch kein Bild
@@ -959,6 +1893,14 @@
 <td align="center" valign="top"><a href="breit-wegerich-plantago-major--wiki2-840sq.jpg"><img src="breit-wegerich-plantago-major--wiki2-840sq.jpg" width="150" alt="Breit-Wegerich"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Plantago_major,_2022-09-01,_Beechview,_01.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="breit-wegerich-plantago-major--wiki5-840sq.jpg"><img src="breit-wegerich-plantago-major--wiki5-840sq.jpg" width="150" alt="Breit-Wegerich"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Plantago_major_153238982.jpg">Quelle</a></sub></td>
 </tr></table>
+
+### Acker-Vogelknöterich – *Polygonum aviculare* (0)
+
+⚠️ noch kein Bild
+
+### Großer Sauerampfer – *Rumex acetosa* (0)
+
+⚠️ noch kein Bild
 
 ### Vogelmiere – *Stellaria media* (2)
 
@@ -973,6 +1915,72 @@
 <td align="center" valign="top"><a href="wiesen-loewenzahn-taraxacum-sect-ruderalia--wiki2-840sq.jpg"><img src="wiesen-loewenzahn-taraxacum-sect-ruderalia--wiki2-840sq.jpg" width="150" alt="Wiesen-Löwenzahn"></a><br><sub>Public domain · <a href="https://commons.wikimedia.org/wiki/File:Taraxacumlaevigatum.jpg">Quelle</a></sub></td>
 </tr></table>
 
+### Rot-Klee – *Trifolium pratense* (0)
+
+⚠️ noch kein Bild
+
+### Weiß-Klee – *Trifolium repens* (0)
+
+⚠️ noch kein Bild
+
+### Huflattich – *Tussilago farfara* (0)
+
+⚠️ noch kein Bild
+
 ### Große Brennnessel – *Urtica dioica* (0)
+
+⚠️ noch kein Bild
+
+### Duftveilchen – *Viola odorata* (0)
+
+⚠️ noch kein Bild
+
+## Geschützte Arten
+
+### Frühlings-Adonisröschen – *Adonis vernalis* (0)
+
+⚠️ noch kein Bild
+
+### Busch-Windröschen – *Anemone nemorosa* (0)
+
+⚠️ noch kein Bild
+
+### Gewöhnliche Akelei – *Aquilegia vulgaris* (0)
+
+⚠️ noch kein Bild
+
+### Berg-Aster – *Aster amellus* (0)
+
+⚠️ noch kein Bild
+
+### Weißer Krokus – *Crocus vernus subsp. albiflorus* (0)
+
+⚠️ noch kein Bild
+
+### Wildes Alpenveilchen – *Cyclamen purpurascens* (0)
+
+⚠️ noch kein Bild
+
+### Gelber Frauenschuh – *Cypripedium calceolus* (0)
+
+⚠️ noch kein Bild
+
+### Rundblättriger Sonnentau – *Drosera rotundifolia* (0)
+
+⚠️ noch kein Bild
+
+### Gewöhnliche Schachblume – *Fritillaria meleagris* (0)
+
+⚠️ noch kein Bild
+
+### Gewöhnliches Leberblümchen – *Hepatica nobilis* (0)
+
+⚠️ noch kein Bild
+
+### Echte Schlüsselblume – *Primula veris* (0)
+
+⚠️ noch kein Bild
+
+### Wilde Tulpe – *Tulipa sylvestris* (0)
 
 ⚠️ noch kein Bild
