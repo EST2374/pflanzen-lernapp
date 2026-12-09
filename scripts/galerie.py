@@ -11,7 +11,7 @@ W = ROOT / "public/pflanzen-bilder/wiki"
 meta = {
     f: (q, l)
     for f, q, _u, l in re.findall(
-        r"^(\S+\.jpg)\n  Quelle: (\S+)\n  Urheber: (.*)\n  Lizenz: (.*)$", (W / "QUELLEN.txt").read_text(), re.M
+        r"^(\S+\.jpg)\n  Quelle: (.*)\n  Urheber: (.*)\n  Lizenz: (.*)$", (W / "QUELLEN.txt").read_text(), re.M
     )
 }
 
@@ -60,7 +60,7 @@ for grp, b, d, key in plants:
     for f in files:
         mark = " ❄️" if "-winter" in f else " ☀️" if "-sommer" in f else ""
         q, l = meta.get(f, ("", ""))
-        link = f' · <a href="{q}">Quelle</a>' if q else ""
+        link = f' · <a href="{q}">Quelle</a>' if q.startswith("http") else (" · eigenes Foto" if q else "")
         out.append(
             f'<td align="center" valign="top"><a href="{f}"><img src="{f}" width="150" alt="{d}"></a>'
             f"<br><sub>{l}{mark}{link}</sub></td>"

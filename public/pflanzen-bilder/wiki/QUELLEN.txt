@@ -1,4 +1,5 @@
 Bilder von Wikimedia Commons (https://commons.wikimedia.org), ausschließlich gemeinfrei (CC0 oder Public Domain).
+Zusätzlich eigene Fotos des Projektinhabers (Dateien mit --foto, Quelle: eigenes Foto).
 Bearbeitung: alle Bilder wurden quadratisch zugeschnitten, auf 840x840 px verkleinert und Metadaten entfernt.
 Die Bilder stehen nicht unter der Lizenz des Programmcodes. Andere Lizenzen (CC BY, CC BY-SA, CC BY-NC, ohne Angabe) werden nicht verwendet.
 
@@ -951,3 +952,258 @@ zwerg-muschel-scheinzypresse-chamaecyparis-obtusa-nana-gracilis--cc1-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Chamaecyparis_obtusa_%27Kamaeni_Hiba%27_-_Stanley_M._Rowe_Arboretum_-_DSC03505.JPG
   Urheber: Daderot
   Lizenz: CC0
+
+faecher-ahorn-acer-palmatum--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+faecher-ahorn-acer-palmatum--foto2-winter-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+gewoehnliche-rosskastanie-aesculus-hippocastanum--foto1-winter-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+schwarz-erle-alnus-glutinosa--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+schwarz-erle-alnus-glutinosa--foto2-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+schwarz-erle-alnus-glutinosa--foto3-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+schwarz-erle-alnus-glutinosa--foto4-winter-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+heidekraut-calluna-vulgaris--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+heidekraut-calluna-vulgaris--foto2-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+lawsons-scheinzypresse-chamaecyparis-lawsoniana--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+lawsons-scheinzypresse-chamaecyparis-lawsoniana--foto2-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+gewoehnliche-hasel-corylus-avellana--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+gewoehnliche-hasel-corylus-avellana--foto2-winter-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+gewoehnliches-pfaffenhuetchen-euonymus-europaeus--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+gewoehnliches-pfaffenhuetchen-euonymus-europaeus--foto2-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+forsythie-forsythia-x-intermedia--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+forsythie-forsythia-x-intermedia--foto2-winter-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+sanddorn-hippophae-rhamnoides--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+sanddorn-hippophae-rhamnoides--foto2-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+gelber-winter-jasmin-jasminum-nudiflorum--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+europaeische-laerche-larix-decidua--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+europaeische-laerche-larix-decidua--foto2-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+gewoehnliche-mahonie-mahonia-aquifolium--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+wilder-wein-parthenocissus-quinquefolia--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+wilder-wein-parthenocissus-quinquefolia--foto2-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+wilder-wein-parthenocissus-quinquefolia--foto3-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+selbstklimmender-wilder-wein-parthenocissus-tricuspidata-veitchii--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+selbstklimmender-wilder-wein-parthenocissus-tricuspidata-veitchii--foto2-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+gewoehnliche-fichte-picea-abies--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+gewoehnliche-fichte-picea-abies--foto2-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+berg-kiefer-pinus-mugo--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+berg-kiefer-pinus-mugo--foto2-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto2-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto3-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto4-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+blut-pflaume-prunus-cerasifera-nigra--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+trauben-eiche-quercus-petraea--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+trauben-eiche-quercus-petraea--foto2-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+stiel-eiche-quercus-robur--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+stiel-eiche-quercus-robur--foto2-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+hunds-rose-rosa-canina--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+hunds-rose-rosa-canina--foto2-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+hunds-rose-rosa-canina--foto3-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+trauer-weide-salix-alba-tristis--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+trauer-weide-salix-alba-tristis--foto2-winter-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+gewoehnliche-eberesche-sorbus-aucuparia--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+gewoehnliche-eberesche-sorbus-aucuparia--foto2-winter-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+europaeische-eibe-taxus-baccata--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+liebliche-weigelie-weigela-florida--foto1-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
+
+liebliche-weigelie-weigela-florida--foto2-840sq.jpg
+  Quelle: eigenes Foto
+  Urheber: EST2374 (Projektinhaber)
+  Lizenz: eigenes Foto
