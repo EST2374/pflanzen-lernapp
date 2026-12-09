@@ -31,8 +31,9 @@ interface Card {
 }
 
 /** Zieht Karten aus dem Pool – nie zweimal dieselbe Pflanze hintereinander, 1–5 wechselnde Bilder. */
-function useDeck(dir: Direction) {
-  const { pool, exam } = useApp();
+function useDeck(dir: Direction, filter?: (p: Plant) => boolean) {
+  const { pool: all, exam } = useApp();
+  const pool = filter ? all.filter(filter) : all;
   const last = useRef<Plant | null>(null);
   const draw = useCallback((): Card | null => {
     let list = pool;
@@ -45,7 +46,8 @@ function useDeck(dir: Direction) {
     const p = rnd(rest.length ? rest : list);
     last.current = p;
     return { p, pics: pickImages(p, imagesForExam(p, exam)), opts: mix([p, ...distractorsFor(p, 3)]) };
-  }, [pool, exam, dir]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pool.map((p) => p.b).join("|"), exam, dir]);
   const [card, setCard] = useState<Card | null>(draw);
   return { card, next: () => setCard(draw()) };
 }
@@ -62,10 +64,108 @@ const Empty = () => <p>Keine Pflanzen im Filter. Wähle eine andere Gruppe oder 
 
 /* ───────── Karteikarten ───────── */
 
+type Status = "k" | "n";
+
+/** Lernstand je Pflanze (botanischer Name → k = kann ich, n = kann ich nicht), im Browser gespeichert. */
+function useStatus() {
+  const [st, setSt] = useState<Record<string, Status>>(() => {
+    try {
+      return JSON.parse(localStorage.getItem("pl-known") || "{}");
+    } catch {
+      return {};
+    }
+  });
+  const set = (keys: string[], v: Status | null) =>
+    setSt((old) => {
+      const n = { ...old };
+      for (const k of keys) {
+        if (v) n[k] = v;
+        else delete n[k];
+      }
+      localStorage.setItem("pl-known", JSON.stringify(n));
+      return n;
+    });
+  return [st, set] as const;
+}
+
+function Stack({
+  title,
+  items,
+  other,
+  onMove,
+  onRepeat,
+  onReset,
+}: {
+  title: string;
+  items: Plant[];
+  other: string;
+  onMove: (k: string[]) => void;
+  onRepeat: (k: string[]) => void;
+  onReset: (k: string[]) => void;
+}) {
+  const [sel, setSel] = useState<Set<string>>(new Set());
+  const keys = items.map((p) => p.b);
+  const chosen = keys.filter((k) => sel.has(k));
+  const target = chosen.length ? chosen : keys;
+  const toggle = (k: string) => {
+    const n = new Set(sel);
+    if (n.has(k)) n.delete(k);
+    else n.add(k);
+    setSel(n);
+  };
+  const act = (f: (k: string[]) => void) => () => {
+    f(target);
+    setSel(new Set());
+  };
+  return (
+    <section className="stack">
+      <h3>
+        {title} ({items.length})
+        {items.length > 0 && (
+          <label className="check">
+            <input
+              type="checkbox"
+              checked={chosen.length === keys.length}
+              onChange={() => setSel(chosen.length === keys.length ? new Set() : new Set(keys))}
+            />
+            alle
+          </label>
+        )}
+      </h3>
+      {items.length === 0 ? (
+        <p className="mut">Noch keine Karten.</p>
+      ) : (
+        <>
+          <ul>
+            {items.map((p) => (
+              <li key={p.b}>
+                <label>
+                  <input type="checkbox" checked={sel.has(p.b)} onChange={() => toggle(p.b)} />
+                  <span>
+                    <i>{p.b}</i> – {displayName(p)}
+                  </span>
+                </label>
+              </li>
+            ))}
+          </ul>
+          <div className="acts">
+            <button onClick={act(onRepeat)}>{chosen.length ? `${chosen.length} wiederholen` : "Alle wiederholen"}</button>
+            <button onClick={act(onMove)}>→ {other}</button>
+            <button onClick={act(onReset)}>Zurück in Stapel</button>
+          </div>
+        </>
+      )}
+    </section>
+  );
+}
+
 export function Flashcards() {
-  const { countDone } = useApp();
+  const { countDone, pool } = useApp();
   const [dir, setDir] = usePersistent<Direction>("pl-dir", "img");
-  const { card, next } = useDeck(dir);
+  const [st, setSt] = useStatus();
+  const [focus, setFocus] = useState<Set<string> | null>(null);
+  const filter = focus ? (p: Plant) => focus.has(p.b) : (p: Plant) => st[p.b] !== "k";
+  const { card, next } = useDeck(dir, filter);
   const [back, setBack] = useState(false);
   const [hint, setHint] = useState(false);
 
@@ -75,14 +175,65 @@ export function Flashcards() {
     setHint(false);
     next();
   };
+  // Nach Statuswechsel neue Karte ziehen, damit „Kann ich“-Karten sofort verschwinden.
+  const [tick, setTick] = useState(0);
+  useEffect(() => {
+    if (tick) go();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [tick]);
+  const rate = (v: Status) => {
+    if (!card) return;
+    setSt([card.p.b], v);
+    if (focus && v === "k") {
+      const n = new Set(focus);
+      n.delete(card.p.b);
+      setFocus(n.size ? n : null);
+    }
+    setTick((t) => t + 1);
+  };
+  const repeat = (keys: string[]) => {
+    setFocus(new Set(keys));
+    setTick((t) => t + 1);
+  };
+  const reset = (keys: string[]) => {
+    setSt(keys, null);
+    setTick((t) => t + 1);
+  };
+
+  const known = pool.filter((p) => st[p.b] === "k");
+  const unknown = pool.filter((p) => st[p.b] === "n");
+  const active = pool.filter((p) => st[p.b] !== "k").length;
 
   return (
     <>
       <Tools>
         <Select label="Richtung" value={dir} onChange={setDir} options={DIRS} />
+        <span className="mut focus-note">
+          {focus ? (
+            <>
+              Wiederholung: {focus.size} Karten
+              <button
+                onClick={() => {
+                  setFocus(null);
+                  setTick((t) => t + 1);
+                }}
+              >
+                Beenden
+              </button>
+            </>
+          ) : (
+            <>Lernstapel: {active} Karten</>
+          )}
+        </span>
       </Tools>
       {!card ? (
-        <Empty />
+        pool.length && !focus ? (
+          <p>
+            <b style={{ color: "var(--ok)" }}>Alle Karten im Filter kannst du schon!</b> Hole unten Karten zurück in den Stapel.
+          </p>
+        ) : (
+          <Empty />
+        )
       ) : (
         <>
           <div className="card">
@@ -104,9 +255,15 @@ export function Flashcards() {
           </div>
           <div className="bar">
             {back ? (
-              <button className="pri" onClick={go} autoFocus>
-                Nächste Karte
-              </button>
+              <>
+                <button className="known" onClick={() => rate("k")} autoFocus>
+                  Kann ich
+                </button>
+                <button className="unknown" onClick={() => rate("n")}>
+                  Kann ich nicht
+                </button>
+                <button onClick={go}>Überspringen</button>
+              </>
             ) : (
               <>
                 <button className="pri" onClick={() => setBack(true)} autoFocus>
@@ -118,6 +275,27 @@ export function Flashcards() {
           </div>
         </>
       )}
+      <div className="stacks">
+        <Stack
+          title="Kann ich"
+          items={known}
+          other="Kann ich nicht"
+          onMove={(k) => setSt(k, "n")}
+          onRepeat={repeat}
+          onReset={reset}
+        />
+        <Stack
+          title="Kann ich nicht"
+          items={unknown}
+          other="Kann ich"
+          onMove={(k) => {
+            setSt(k, "k");
+            setTick((t) => t + 1);
+          }}
+          onRepeat={repeat}
+          onReset={reset}
+        />
+      </div>
     </>
   );
 }
@@ -130,6 +308,7 @@ export function NameQuiz({ typeSelect }: { typeSelect: React.ReactNode }) {
   const [mode, setMode] = usePersistent<AnswerMode>("pl-mode", "mc");
   const { card, next } = useDeck(dir);
   const [ans, setAns] = useState<boolean | null>(null);
+  const [chosen, setChosen] = useState<Plant | null>(null);
   const [hint, setHint] = useState(false);
   const [text, setText] = useState("");
   const input = useRef<HTMLInputElement>(null);
@@ -141,6 +320,7 @@ export function NameQuiz({ typeSelect }: { typeSelect: React.ReactNode }) {
   const go = () => {
     countDone();
     setAns(null);
+    setChosen(null);
     setHint(false);
     setText("");
     next();
@@ -189,9 +369,12 @@ export function NameQuiz({ typeSelect }: { typeSelect: React.ReactNode }) {
           {card.opts.map((o) => (
             <button
               key={o.b}
-              className={ans === null ? "" : o === c ? "ok" : "bad"}
+              className={ans === null ? "" : o === c ? "ok" : o === chosen ? "wrong" : "bad"}
               disabled={ans !== null}
-              onClick={() => setAns(o === c)}
+              onClick={() => {
+                setChosen(o);
+                setAns(o === c);
+              }}
             >
               {label(o)}
             </button>
@@ -210,6 +393,7 @@ export function NameQuiz({ typeSelect }: { typeSelect: React.ReactNode }) {
             type="text"
             autoComplete="off"
             aria-label="Antwort"
+            className={ans === null ? "" : ans ? "ok" : "wrong"}
             value={text}
             disabled={ans !== null}
             onChange={(e) => setText(e.target.value)}

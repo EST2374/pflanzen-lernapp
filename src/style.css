@@ -430,3 +430,23 @@ mark { background: color-mix(in srgb, var(--ac) 22%, transparent); color: inheri
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Falsche Antwort (Namen raten) */
+.opts .wrong { background: var(--bad); color: var(--on); border-color: var(--bad); }
+form.bar input.wrong { border: 2px solid var(--bad); color: var(--bad); }
+form.bar input.ok { border: 2px solid var(--ok); }
+.mt.zu .tile > span .deu-n { display: block; font-style: normal; font-size: .85em; opacity: .9; }
+
+/* Karteikarten: Kann ich / Kann ich nicht */
+.bar .known { background: var(--ok); color: var(--on); border-color: var(--ok); }
+.bar .unknown { background: var(--bad); color: var(--on); border-color: var(--bad); }
+.stacks { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 22px; }
+.stack { border: 1px solid var(--bd); border-radius: 12px; padding: 10px 12px; background: var(--card); min-width: 0; }
+.stack > h3 { margin: 0 0 6px; font-size: 1rem; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.stack > ul { list-style: none; margin: 0; padding: 0; max-height: 260px; overflow: auto; }
+.stack > ul > li > label { display: flex; align-items: center; gap: 8px; min-height: 34px; cursor: pointer; }
+.stack > ul > li > label > input { width: 18px; height: 18px; flex: none; accent-color: var(--ac); }
+.stack > .acts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.stack > .acts > button { font-size: .85rem; padding: 6px 10px; min-height: 34px; }
+.focus-note { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+@media (max-width: 860px) { .stacks { grid-template-columns: 1fr; } }

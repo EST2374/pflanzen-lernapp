@@ -385,6 +385,7 @@ export function MatchGame() {
               {done && (
                 <span>
                   <i>{x.p.b}</i>
+                  {finished && <small className="deu-n">{displayName(x.p)}</small>}
                 </span>
               )}
             </button>

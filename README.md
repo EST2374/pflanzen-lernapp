@@ -8,7 +8,7 @@ Lernprogramm für die Pflanzenkenntnis der Zwischenprüfung im Garten- und Lands
 
 **Online nutzen:** https://est2374.github.io/pflanzen-lernapp/ – ohne Installation, einfach im Browser öffnen.
 
-**Funktionen:** Karteikarten, Quiz (Namen raten, Suchspiel, Arten einer Gattung vergleichen, Namensteile), Zuordnen,
+**Funktionen:** Karteikarten mit „Kann ich“-/„Kann ich nicht“-Stapeln, Quiz (Namen raten, Suchspiel, Arten einer Gattung vergleichen, Namensteile), Zuordnen,
 Extra-Übung mit Aussprache per Mikrofon, Pflanzenliste mit Bildverwaltung,
 Prüfungsmodus Winter/Sommer.
 
