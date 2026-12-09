@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { plants } from "../data";
 import { EXAM_ICON, EXAM_LABEL, ExamMode, loadExam, saveExam } from "../features";
 import { onImagesChanged } from "../images";
-import { poolOf } from "../util";
+import { inZ, poolOf, Z_LABEL, Z_MODES, ZMode } from "../util";
 import { Ctx, View } from "./context";
 import { Select } from "./common";
 import { Flashcards, NameQuiz, usePersistent } from "./cards";
@@ -25,6 +25,7 @@ export function App({ initialMsg }: { initialMsg: string }) {
   const [view, setView] = usePersistent<View>("pl-view", "karte", NAV.map(([v]) => v));
   const [quizType, setQuizType] = usePersistent<QuizType>("pl-qt", "std", ["std", "such", "gatt", "teile"]);
   const [exam, setExamState] = useState<ExamMode>(loadExam);
+  const [zmode, setZmode] = usePersistent<ZMode>("pl-z", "alle", Z_MODES);
   const [groups, setGroups] = useState<Set<string>>(new Set());
   const [onlyImg, setOnlyImg] = useState(false);
   const [msg, setMsg] = useState(initialMsg);
@@ -56,11 +57,13 @@ export function App({ initialMsg }: { initialMsg: string }) {
   }, [exam, view]);
 
   // Pool nur bei Filteränderung neu berechnen (nicht bei jeder Bildänderung – sonst springen laufende Übungen)
-  const pool = useMemo(() => poolOf({ groups, onlyImg, exam }), [groups, onlyImg, exam]);
+  const pool = useMemo(() => poolOf({ groups, onlyImg, exam, z: zmode }), [groups, onlyImg, exam, zmode]);
+  const zPlants = plants.filter((p) => inZ(p, zmode));
 
   const ctx = {
     exam,
     groups,
+    zmode,
     onlyImg,
     pool,
     imgVersion,
@@ -91,7 +94,7 @@ export function App({ initialMsg }: { initialMsg: string }) {
   );
 
   // Übungen bei Filterwechsel neu starten
-  const resetKey = `${view}|${quizType}|${exam}|${[...groups].join(",")}|${onlyImg}`;
+  const resetKey = `${view}|${quizType}|${exam}|${zmode}|${[...groups].join(",")}|${onlyImg}`;
 
   let content;
   if (view === "karte") content = <Flashcards />;
@@ -121,6 +124,7 @@ export function App({ initialMsg }: { initialMsg: string }) {
         <b>Pflanzenkenntnis</b>
         <button className={`mfilter ${exam}`} onClick={() => setMenu(true)} aria-label="Filter öffnen">
           {EXAM_ICON[exam]} {exam === "alle" ? "Alle" : exam === "winter" ? "Winter" : "Sommer"}
+          {zmode !== "alle" && <small> · {Z_LABEL[zmode]}</small>}
           {groups.size > 0 && <small> · {groups.size} Gr.</small>} ☰
         </button>
       </header>
@@ -136,7 +140,7 @@ export function App({ initialMsg }: { initialMsg: string }) {
             </span>
             <div>
               <h1>Pflanzenkenntnis</h1>
-              <p className="sub">GaLaBau · Zwischenprüfung</p>
+              <p className="sub">GaLaBau · Sächsische Pflanzenliste</p>
             </div>
           </div>
 
@@ -179,16 +183,34 @@ export function App({ initialMsg }: { initialMsg: string }) {
           </section>
 
           <section className="panel">
+            <h2>Pflanzenliste</h2>
+            <div className="seg" role="group" aria-label="Zwischenprüfung">
+              {Z_MODES.map((k) => (
+                <button key={k} className={zmode === k ? "on" : ""} aria-pressed={zmode === k} onClick={() => setZmode(k)}>
+                  {Z_LABEL[k]} <small>{plants.filter((p) => inZ(p, k)).length}</small>
+                </button>
+              ))}
+            </div>
+            <p className="mut">
+              {zmode === "z"
+                ? "Nur Z-Pflanzen – Stoff der Zwischenprüfung."
+                : zmode === "nz"
+                ? "Nur Pflanzen ohne Z – kommen erst zur Abschlussprüfung dazu."
+                : "Alle Pflanzen der Liste. Z = schon Stoff der Zwischenprüfung."}
+            </p>
+          </section>
+
+          <section className="panel">
             <h2>Gruppen</h2>
             <div id="grp" role="group" aria-label="Gruppen">
               <button className={groups.size ? "" : "on"} onClick={() => setGroups(new Set())}>
                 <span>Alle</span>
-                <small>{plants.length}</small>
+                <small>{zPlants.length}</small>
               </button>
               {GROUPS.map((g) => (
                 <button key={g} className={groups.has(g) ? "on" : ""} aria-pressed={groups.has(g)} onClick={() => toggleGroup(g)}>
                   <span>{g}</span>
-                  <small>{plants.filter((p) => p.c === g).length}</small>
+                  <small>{zPlants.filter((p) => p.c === g).length}</small>
                 </button>
               ))}
             </div>
@@ -206,7 +228,7 @@ export function App({ initialMsg }: { initialMsg: string }) {
           </button>
 
           <p className="mut foot">
-            Z-Pflanzen der sächsischen Pflanzenliste (Stand 1. Oktober 2017). Bilder aus{" "}
+            Sächsische Pflanzenliste GaLaBau (Stand 1. Oktober 2017), Z = Zwischenprüfung. Bilder aus{" "}
             <code>public/pflanzen-bilder/</code> werden automatisch zugeordnet (z. B. <i>acer-campestre.jpg</i>).
           </p>
         </aside>

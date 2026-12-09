@@ -1,12 +1,15 @@
 import { createContext, useContext } from "react";
 import { Plant } from "../data";
 import { ExamMode } from "../features";
+import { ZMode } from "../util";
 
 export type View = "karte" | "quiz" | "zu" | "extra" | "liste";
 
 export interface AppCtx {
   exam: ExamMode;
   groups: Set<string>;
+  /** Filter Zwischenprüfung (Z) / ohne Z */
+  zmode: ZMode;
   onlyImg: boolean;
   /** Pflanzen passend zu Gruppen, Prüfung und Bildfilter */
   pool: Plant[];

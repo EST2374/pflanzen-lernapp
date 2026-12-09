@@ -36,8 +36,9 @@ test("distractorsFor: bevorzugt dieselbe Gruppe", () => {
   const p = plants.find((x) => x.c === "Laubgehölze")!;
   for (let i = 0; i < 20; i++) assert.ok(distractorsFor(p, 3).every((q) => q.c === p.c));
   const farn = plants.find((x) => x.c === "Farne")!;
-  const d = distractorsFor(farn, 3);
-  assert.equal(d.filter((q) => q.c === "Farne").length, 1, "der andere Farn muss dabei sein");
+  const d = distractorsFor(farn, 5);
+  assert.equal(d.filter((q) => q.c === "Farne").length, 3, "die anderen Farne müssen dabei sein");
+  assert.equal(new Set(d).size, 5, "kleine Gruppe wird mit anderen Pflanzen aufgefüllt");
   assert.deepEqual(distractorsFor(p, 0), []);
 });
 
@@ -64,7 +65,7 @@ test("poolOf filtert nach Gruppe, Prüfung und Bild", () => {
   const all = poolOf({ groups: new Set(), onlyImg: false, exam: "alle" });
   assert.equal(all.length, plants.length);
   const nadelSommer = poolOf({ groups: new Set(["Nadelgehölze"]), onlyImg: false, exam: "sommer" });
-  assert.deepEqual(nadelSommer.map((p) => p.b).sort(), ["Ginkgo biloba", "Larix decidua", "Larix kaempferi"]);
+  assert.deepEqual(nadelSommer.map((p) => p.b).sort(), ["Ginkgo biloba", "Larix decidua", "Larix kaempferi", "Metasequoia glyptostroboides"]);
   assert.deepEqual(poolOf({ groups: new Set(["gibt es nicht"]), onlyImg: false, exam: "alle" }), []);
 });
 
@@ -109,4 +110,14 @@ test("loadKnown: kaputte oder fremde Daten werden ignoriert", () => {
   assert.deepEqual(loadKnown(), { a: "k" });
   installStorage({ broken: true });
   assert.deepEqual(loadKnown(), {});
+});
+
+test("poolOf filtert nach Zwischenprüfung (Z) / ohne Z", () => {
+  const f = { groups: new Set<string>(), onlyImg: false, exam: "alle" as const };
+  const z = poolOf({ ...f, z: "z" });
+  const nz = poolOf({ ...f, z: "nz" });
+  assert.ok(z.length > 0 && nz.length > 0);
+  assert.ok(z.every((p) => p.z) && nz.every((p) => !p.z));
+  assert.equal(z.length + nz.length, plants.length);
+  assert.equal(poolOf({ ...f, z: "alle" }).length, plants.length);
 });

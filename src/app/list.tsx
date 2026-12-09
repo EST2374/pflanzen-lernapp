@@ -2,17 +2,18 @@ import { useState } from "react";
 import { normalizeKey, plants, Plant } from "../data";
 import { EXAM_ICON, EXAM_LABEL, plantInExam, seasonalMerkmal } from "../features";
 import { useApp } from "./context";
-import { displayName, inGroup } from "../util";
+import { displayName, inGroup, inZ } from "../util";
 
 /** Pflanzenliste als Karten, nach Gruppen gegliedert. */
 export function PlantList() {
-  const { groups, exam, openLightbox } = useApp();
+  const { groups, zmode, exam, openLightbox } = useApp();
   const [q, setQ] = useState("");
 
   const nq = normalizeKey(q);
   const filtered = plants.filter(
     (p) =>
       inGroup(p, groups) &&
+      inZ(p, zmode) &&
       plantInExam(p, exam) &&
       (!nq || p.k.includes(nq) || p.al.some((x) => normalizeKey(x).includes(nq)))
   );
@@ -64,6 +65,11 @@ export function PlantList() {
                   </div>
                   <div className="dname">{displayName(p)}</div>
                   <div className="tags">
+                    {p.z && (
+                      <span className="tag z" title="Zwischenprüfungspflanze">
+                        Z
+                      </span>
+                    )}
                     {p.seasons.map((s) => (
                       <span key={s} className={`tag ${s}`}>
                         {s === "winter" ? "❄️ Winter" : "☀️ Sommer"}

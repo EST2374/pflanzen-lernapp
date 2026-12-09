@@ -132,6 +132,8 @@ nav button.on { background: var(--ac-soft); color: var(--ac); }
 .pill { display: inline-flex; align-items: center; gap: 4px; padding: 5px 12px; border-radius: 999px; font-size: .85rem; font-weight: 600; }
 .pill.winter, .tag.winter { background: var(--win); color: var(--win-fg); }
 .pill.sommer, .tag.sommer { background: var(--sum); color: var(--sum-fg); }
+.tag.z { background: var(--fg); color: var(--card); font-weight: 700; }
+.seg button > small { opacity: .6; font-size: .75rem; }
 
 #msg { min-height: 1.4em; color: var(--mut); font-size: .88rem; margin: 0 auto 8px; max-width: 1100px; }
 

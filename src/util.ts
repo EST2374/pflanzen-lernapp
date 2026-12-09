@@ -13,17 +13,27 @@ export const rnd = <T,>(arr: T[]): T => arr[(Math.random() * arr.length) | 0];
 
 export const displayName = (p: Plant): string => p.al.join(" / ");
 
+/** Prüfungsliste: alle Pflanzen, nur Zwischenprüfung (Z) oder nur Pflanzen ohne Z (Abschlussprüfung). */
+export type ZMode = "alle" | "z" | "nz";
+export const Z_MODES: readonly ZMode[] = ["alle", "z", "nz"];
+export const Z_LABEL: Record<ZMode, string> = { alle: "Alle", z: "Z", nz: "ohne Z" };
+
 export interface Filter {
   groups: Set<string>;
   onlyImg: boolean;
   exam: ExamMode;
+  /** Standard: "alle" */
+  z?: ZMode;
 }
 
 export const inGroup = (p: Plant, groups: Set<string>) => !groups.size || groups.has(p.c);
+export const inZ = (p: Plant, z: ZMode = "alle") => z === "alle" || p.z === (z === "z");
 
 /** Alle Pflanzen, die zu den aktuellen Filtern passen. */
 export const poolOf = (f: Filter): Plant[] =>
-  plants.filter((p) => inGroup(p, f.groups) && plantInExam(p, f.exam) && (!f.onlyImg || p.images.length > 0));
+  plants.filter(
+    (p) => inGroup(p, f.groups) && inZ(p, f.z) && plantInExam(p, f.exam) && (!f.onlyImg || p.images.length > 0)
+  );
 
 export const withImages = (pool: Plant[]) => pool.filter((p) => p.images.length > 0);
 

@@ -1,6 +1,6 @@
 # Pflanzen-Lernapp – Hinweise für Claude
 
-Lern-App für die Pflanzenkenntnis (GaLaBau-Zwischenprüfung, sächsische Pflanzenliste).
+Lern-App für die Pflanzenkenntnis (GaLaBau, komplette sächsische Pflanzenliste; Z-Pflanzen = Zwischenprüfung, Filter Z/ohne Z).
 React 19 + TypeScript + Vite, keine weiteren Abhängigkeiten, kein Backend.
 Live: https://est2374.github.io/pflanzen-lernapp/ (GitHub Pages, deployt automatisch bei Push auf `main`).
 
@@ -20,7 +20,7 @@ Tests: `tests/*.test.ts` mit dem eingebauten `node:test` (keine Extra-Abhängigk
 
 ## Struktur
 
-- `src/data.ts` – **Pflanzendaten** als kompakte Strings je Gruppe: `D` (botanisch=deutsch, `;`-getrennt), `X` (Alternativnamen), `M` (Merkmale), `V` (Verwendung) – `M`/`V` sind **positionsgleich** zu `D` (Index!). `G` verschiebt einzelne Pflanzen in andere Gruppen.
+- `src/data.ts` – **Pflanzendaten** als kompakte Strings je Gruppe: `D` (botanisch=deutsch, `;`-getrennt), `X` (Alternativnamen), `M` (Merkmale), `V` (Verwendung) – `M`/`V` sind **positionsgleich** zu `D` (Index!). Zwischenprüfungspflanzen tragen in `D` das Suffix `=Z` (`Acer campestre=Feld-Ahorn=Z`).
 - `src/features.ts` – Prüfungsmodus Winter/Sommer, Saison-Ableitung, `SEASON_OVERRIDE`.
 - `src/images.ts` – Bildzuordnung über Dateinamen, Uploads in IndexedDB.
 - `src/util.ts` – Hilfen (`mix`, `rnd`, `withImages`, `variedImages`, `distractorsFor`, `loadChoice`/`loadKnown`, …).

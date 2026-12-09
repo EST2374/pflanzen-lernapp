@@ -24,7 +24,7 @@ export const SUMMER_HINTS = /blatt|blätter|blüte|blüh|frucht|früchte|beere|h
  */
 export const SEASON_OVERRIDE: Record<string, Season[]> = {};
 
-const WINTER_GROUPS = new Set(["Laubgehölze", "Nadelgehölze"]);
+const WINTER_GROUPS = new Set(["Laubgehölze", "Nadelgehölze", "Obstgehölze"]);
 
 /**
  * Leitet ab, in welcher Prüfung eine Pflanze vorkommt:

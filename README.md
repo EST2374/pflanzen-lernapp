@@ -1,7 +1,7 @@
 # Pflanzenkenntnis – Lernapp (GaLaBau)
 
-Lernprogramm für die Pflanzenkenntnis der Zwischenprüfung im Garten- und Landschaftsbau
-(Z-Pflanzen der sächsischen Pflanzenliste, Stand 1. Oktober 2017).
+Lernprogramm für die Pflanzenkenntnis im Garten- und Landschaftsbau
+(alle 391 Pflanzen der sächsischen Pflanzenliste, Stand 1. Oktober 2017; die 152 Z-Pflanzen sind Stoff der Zwischenprüfung).
 
 > Dieses Projekt habe ich für einen Kollegen gebaut, damit er sich auf seine Prüfung im
 > Garten- und Landschaftsbau vorbereiten kann.
@@ -10,7 +10,7 @@ Lernprogramm für die Pflanzenkenntnis der Zwischenprüfung im Garten- und Lands
 
 **Funktionen:** Karteikarten mit „Kann ich“-/„Kann ich nicht“-Stapeln, Quiz (Namen raten, Suchspiel, Arten einer Gattung vergleichen, Namensteile), Zuordnen,
 Extra-Übung mit Aussprache per Mikrofon, Pflanzenliste mit Bildverwaltung,
-Prüfungsmodus Winter/Sommer.
+Prüfungsmodus Winter/Sommer, Filter Z-Pflanzen (Zwischenprüfung) / ohne Z (Abschlussprüfung).
 
 ## Starten
 

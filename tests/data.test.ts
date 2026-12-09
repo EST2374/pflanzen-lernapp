@@ -65,3 +65,11 @@ test("tokenizeWords ignoriert Zusätze wie x, subsp., in Sorten", () => {
   assert.deepEqual(tokenizeWords("Gewöhnliche Hasel"), ["gewoehnliche", "hasel"]);
   assert.deepEqual(tokenizeWords(""), []);
 });
+
+test("Z-Markierung (Zwischenprüfung) laut sächsischer Liste", () => {
+  assert.equal(plants.filter((p) => p.z).length, 152);
+  const P = (b: string) => plants.find((p) => p.b === b)!;
+  assert.equal(P("Acer campestre").z, true);
+  assert.equal(P("Aesculus x carnea").z, false);
+  assert.equal(P("Tulipa sylvestris").c, "Geschützte Arten");
+});

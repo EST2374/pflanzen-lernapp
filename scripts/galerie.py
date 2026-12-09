@@ -26,7 +26,7 @@ D = re.search(r"const D: Record<string, string> = \{(.*?)\n\};", (ROOT / "src/da
 plants = []
 for grp, body in re.findall(r'"([^"]+)": `([^`]*)`', D):
     for item in body.split(";"):
-        b, d = (x.strip() for x in item.split("=", 1))
+        b, d = (x.strip() for x in item.split("=")[:2])
         plants.append((grp, b, d, f"{slug(d)}-{slug(b)}"))
 
 files_by_key = defaultdict(list)
