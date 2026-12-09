@@ -64,14 +64,18 @@ export function findPlantByFilename(filename: string): Plant | null {
   return best.length === 1 ? best[0] : null;
 }
 
+/** Öffentliche URL eines Ordnerbildes; jeder Pfadteil wird kodiert (auch #, ?, %). */
+export const staticImageUrl = (path: string, base: string = import.meta.env.BASE_URL): string =>
+  base + path.replace(/^\//, "").split("/").map(encodeURIComponent).join("/");
+
 /** Bilder aus public/pflanzen-bilder (inkl. Unterordner) zuordnen. Gibt die Anzahl zurück. */
 export function loadStaticImages(): number {
   let count = 0;
   for (const url of imageUrls) {
-    const fileName = decodeURIComponent(url.split("/").pop() || "");
+    const fileName = url.split("/").pop() || "";
     const plant = findPlantByFilename(fileName);
     if (plant) {
-      plant.images.push({ url: encodeURI(import.meta.env.BASE_URL + url.slice(1)), isStatic: true, season: seasonFromFilename(fileName) });
+      plant.images.push({ url: staticImageUrl(url), isStatic: true, season: seasonFromFilename(fileName) });
       count++;
     }
   }

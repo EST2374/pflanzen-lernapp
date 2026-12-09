@@ -26,13 +26,15 @@ export interface Plant {
   seasons: Season[];
 }
 
-export const normalizeKey = (s: string): string =>
-  s.toLowerCase().replace(/[^a-zäöüß]/g, "");
+/** Umlaute vereinheitlichen, damit „Fächer-Ahorn“, „Faecher-Ahorn“ und faecher-ahorn.jpg gleich behandelt werden. */
+const foldUmlauts = (s: string): string =>
+  s.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss");
+
+export const normalizeKey = (s: string): string => foldUmlauts(s).replace(/[^a-z]/g, "");
 
 export const tokenizeWords = (s: string): string[] =>
-  s
-    .toLowerCase()
-    .split(/[^a-zäöüß]+/)
+  foldUmlauts(s)
+    .split(/[^a-z]+/)
     .filter((w) => w && !["x", "subsp", "var", "sect", "in", "sorten"].includes(w));
 
 const D: Record<string, string> = {
@@ -59,7 +61,7 @@ const X: Record<string, string> = Object.fromEntries(
 
 const M: Record<string, string> = {
   "Laubgehölze": `kleine 5-lappige Blätter, stumpfe Lappen, Korkleisten an Zweigen|gefiederte Blätter (3–7), grünliche bereifte Triebe|5–9 tief geteilte, schmale Lappen, zierlicher Wuchs|spitze Lappen, Milchsaft im Blattstiel, gelbe Herbstfarbe|5 grob gezähnte Lappen, plattig abschuppende Rinde|tief geschlitzte Blätter, Unterseite silbrig-weiß|dreilappig, leuchtend rote Herbstfärbung|gefingerte Blätter, klebrige Knospen, weiße Blütenkerzen|rundlich-verkehrt eiförmige Blätter, kleine Zapfen, Nassstandorte|kupferroter Austrieb, weiße Blüten, blauschwarze Beeren|immergrün, dornig, derbe schmale Blätter|grüne Blätter, einfache Dornen, rote Beeren|rotbraunes Laub, einfache Dornen|dreiteilige Dornen, gelbe Blütentrauben, rote Beeren|weiße Rinde mit schwarzen Rissen, hängende Zweige|unterseits filzig, violette Rispen Juli–Oktober|immergrün, kleine ovale gegenständige Blätter|schuppenförmige Blätter, Blüte August–Oktober|gefiederte Blätter, gelbe Schmetterlingsblüten, Hülsen|gefaltete, doppelt gesägte Blätter, gedrehter Stamm|dornig, rote Blüten im Frühjahr, gelbe Früchte|Kletterer mit gefiederten Blättern, bärtige Fruchtstände|gelbe Blüten vor dem Laub, rote essbare Früchte|rundlich-herzförmige Blätter, Kätzchen im Februar|baumförmig, korkige Rinde, stachelige Fruchthülle|immergrün, kriechend, rote Beeren|fischgrätenartig verzweigt, rote Herbstfärbung|3–7-lappige Blätter, Dornen, rote Früchte mit einem Kern|grüne kantige Triebe, gelbe Blüten im Mai|giftig, rosa Duftblüten vor dem Laub, rote Beeren|Sternhaare, weiße Blüten Mai–Juni, abblätternde Rinde|blüht Dezember–April, nadelförmige Blätter in Quirlen|Korkleisten an den Zweigen, rote Herbstfärbung|vierkantige grüne Zweige, rosa Früchte mit orangem Samenmantel|immergrün, Haftwurzeln, Bodendecker oder Kletterer|dunkelrotes Laub, glatte graue Rinde|starkwüchsiger Schlinger, weiße Rispen im Spätsommer|gelbe Blüten vor dem Laub, gefächertes Mark|gefiederte Blätter, schwarze Knospen, gegenständig|gelbe kräuselige Winterblüten, rundliche Blätter|stark duftende Winterblüten, große Blätter, unterseits filzig|gelappte Blätter, Haftwurzeln, immergrün|schmale silbrige Blätter, Dornen, orange Beeren|Haftwurzeln, weiße Schirmblüten, abblätternde Rinde|große gelbe Blüten mit vielen Staubblättern, halbimmergrün|glänzende dornig gezähnte Blätter, rote Beeren|grüne Zweige, gelbe Blüten Dezember–März|grüne Zweige, goldgelbe Blüten, doppelt gesägte Blätter|dreizählige Blätter, gelbe Blütentrauben, sehr giftig|graugrün, schmal, violette Blüten, aromatischer Duft|halbimmergrün, glänzende ovale Blätter|lanzettliche Blätter, weiße Rispen, schwarze Beeren|winzige immergrüne Blätter, sehr dicht|rosa Blüten im Mai, paarige rote Beeren|immergrün, gefiedert, dornig, gelbe Blüten, blaue Beeren|immergrüner Bodendecker, Blätter in Quirlen, weiße Ähren|fünfzählige Blätter, Ranken ohne Haftscheiben|dreilappige Blätter, Ranken mit Haftscheiben|plattig abschuppende Rinde, Fruchtkugeln, ahornähnliche Blätter|gefiederte Blätter, gelbe Blüten Juni–Oktober|rotes Laub, rosa Blüten im Frühjahr|immergrün, ledrig glänzend, weiße Blütenkerzen|rosa Blüten, Rinde mit waagerechten Bändern|immergrün, dornig, rote bis orange Beeren|Blätter lang gestielt, Früchte ungestielt|Blätter fast ungestielt, Früchte langgestielt|spitze Lappen, rote Herbstfärbung|immergrün, große ledrige Blätter, lila Blüten|sommergrün, orange-gelbe Blüten|gefiederte Blätter, samtige Triebe, rote Fruchtkolben|rosa-rote Blütentrauben im April, dreilappige Blätter|gefiederte Blätter, Nebenblattdornen, weiße Blütentrauben|überhängend, hakige Stacheln, rosa Blüten, Hagebutten|kleine weiße Blütenrispen, fransige Nebenblätter|kleine glänzende Fiederblätter, rosa Blüten, rote Herbstfarbe|runzliges Laub, dicht bestachelt, große rote Hagebutten|hängende Zweige, gelbliche Rinde|breite eiförmige Blätter, gelbe Kätzchen im März|gefiederte Blätter, weißes Mark, weiße Schirmrispen|gefiedert, weiße Doldenrispen, orangerote Beeren|überhängende Zweige, weiße Blütenfülle April–Mai|weiße Beeren, kleine rosa Glocken|herzförmige Blätter, duftende Rispen im Mai|herzförmig, rostbraune Haarbüschel in den Nervenwinkeln|dreilappige Blätter, kugelige gefüllte Blüten ohne Früchte|große Blätter, Rand bewimpert, blaue Blüten|kleine glänzende Blätter, blaue Blüten, Bodendecker|trichterförmige rosa Blüten Mai–Juni, gegenständige Blätter|Linkswinder, gefiederte Blätter, blaue Blütentrauben`,
-  "Nadelgehölze": `lange blaugrüne Nadeln, Zitrusduft|dunkle glänzende Nadeln, unten weiße Streifen, Zapfen aufrecht|blaue Nadelbüschel, ausladender Wuchs|überhängende Triebspitzen, flache Zweige|zwergig, muschelförmig gewellte Zweige|fächerförmige Blätter, sommergrün|Schuppen- und Nadelblätter, viele Sorten|schlank säulenförmig, blaugrüne Nadeln|sommergrün, weiche Nadelbüschel|bläuliche Nadeln, Zapfenschuppen zurückgebogen|einzelne spitze vierkantige Nadeln, hängende Zapfen|schmale Krone, flache Nadeln mit weißen Streifen|paarige Nadeln, niederliegender Wuchs|lange paarige Nadeln, dunkle Rinde|gedrehte blaugrüne Paarnadeln, orange Rinde oben|weiche flache Nadeln, rote Samenmäntel, giftig`,
+  "Nadelgehölze": `lange blaugrüne Nadeln, Zitrusduft|dunkle glänzende Nadeln, unten weiße Streifen, Zapfen aufrecht|blaue Nadelbüschel, ausladender Wuchs|überhängende Triebspitzen, flache Zweige|zwergig, muschelförmig gewellte Zweige|fächerförmige Blätter, sommergrün|Schuppen- und Nadelblätter, viele Sorten|schlank säulenförmig, blaugrüne Nadeln|sommergrün, weiche Nadelbüschel|sommergrün, bläuliche Nadeln, Zapfenschuppen zurückgebogen|einzelne spitze vierkantige Nadeln, hängende Zapfen|schmale Krone, flache Nadeln mit weißen Streifen|paarige Nadeln, niederliegender Wuchs|lange paarige Nadeln, dunkle Rinde|gedrehte blaugrüne Paarnadeln, orange Rinde oben|weiche flache Nadeln, rote Samenmäntel, giftig`,
   "Stauden": `flache goldgelbe Schirme, gefiederte Blätter|rotbraunes Laub, Ausläufer, blaue Kerzen|weiche behaarte Blätter, gelbgrüne Blüten|grasartige Polster, rosa Kugelblüten|gefiederte Blätter, Blütenwedel im Sommer|Polster, blauviolette Blüten April–Mai|immergrün, ledrig, rosa Blüten im Frühjahr|Teppich, rosa Kerzen, Herbstfärbung|Blüten in Knäueln, violett|grau behaart, weiße Blüten, Polster|hohe Blütenkerzen, handförmig geteilte Blätter|hängende rosa Herzblüten|zweijährig, purpurne Glocken, giftig|gelbe Korbblüten im April, herzförmige Blätter|gelbgrüne Hochblätter, Milchsaft, Polster|aromatisch duftend, Rhizom, rosa Blüten|tiefrote Blüten, tief geteilte Blätter|breite Blattschmuckstaude, Schatten|immergrün, weiße Blüten, Polster|schmale Blätter, kleine blau-violette Blüten|Schwertblätter, große Blüten, Rhizom oberirdisch|Ausläufer, blaue Vergissmeinnicht-Blüten|gefüllte duftende Blüten, glatte Blätter|tiefrote Blüten, breit gelappte Blätter|große rote Blüten, borstig behaart|Polster, nadelartige Blätter, Blütenmeer|hellgelbe Einzelblüten, runzelige Rosette|dickfleischig, rosa Doldenblüten|herzförmige gelappte Blätter, weiße Blütenähren|dreizählig, gelbe Blüten, Bodendecker|schwertförmige Blätter mit Fäden, weiße Glocken`,
   "Farne, Zwiebeln, Wasser": `ungeteilte zungenförmige Wedel|trichterförmige Wedelrosette|weiße Glocken mit grünem Fleck|runde grüne Halme am Teichufer`,
   "Beet- und Balkonpflanzen": `blauviolette Pölsterchen, pinselartige Blüten|hängende zweifarbige Blüten|efeuartig hängend, glatte Blätter|aufrecht, Blätter mit dunkler Zone|silbrig filzig, gelappt|Gesichtsmuster, große Blüten`,
@@ -106,80 +108,3 @@ for (const [c0, s] of Object.entries(D)) {
     });
   });
 }
-
-export function resolveStaticPlantImageUrl(rawUrl: string): string {
-  const trimmed = rawUrl.trim();
-  if (!trimmed) return "";
-  if (/^(https?:|data:|blob:)/i.test(trimmed)) return trimmed;
-  const withoutPublic = trimmed
-    .replace(/^(\.\.?\/)*public\//, "/")
-    .replace(/^\/public\//, "/");
-  return withoutPublic.startsWith("/") ? withoutPublic : `/${withoutPublic}`;
-}
-
-export function matchImageToPlant(imagePathOrUrl: string, plant: Plant): boolean {
-  const normPath = normalizeKey(imagePathOrUrl);
-  if (!normPath) return false;
-
-  const slugKey = normalizeKey(plant.slug);
-  const botKey = normalizeKey(plant.b);
-  const nameKey = normalizeKey(plant.d);
-
-  if (slugKey && normPath.includes(slugKey)) return true;
-  if (botKey && normPath.includes(botKey)) return true;
-  if (nameKey && normPath.includes(nameKey)) return true;
-
-  const pathTokens = imagePathOrUrl
-    .toLowerCase()
-    .split(/[^a-zäöüß]+/)
-    .filter(Boolean);
-
-  const significantTokens = [...plant.w, ...plant.wg].filter((t) => t.length >= 4);
-  if (significantTokens.length >= 2) {
-    const hits = significantTokens.filter((tok) => pathTokens.includes(tok));
-    if (hits.length >= 2) return true;
-  }
-
-  return false;
-}
-
-export function attachImageUrlsToPlants(urls: string[], targetPlants: Plant[] = plants): void {
-  const normalizedUrls = urls
-    .map(resolveStaticPlantImageUrl)
-    .filter((u, idx, arr) => Boolean(u) && arr.indexOf(u) === idx);
-
-  for (const plant of targetPlants) {
-    const existingUrls = new Set(plant.images.map((img) => resolveStaticPlantImageUrl(img.url)));
-    for (const url of normalizedUrls) {
-      if (matchImageToPlant(url, plant) && !existingUrls.has(url)) {
-        existingUrls.add(url);
-        plant.images.push({
-          url,
-          isStatic: true,
-        });
-      }
-    }
-  }
-}
-
-const viteMeta = import.meta as unknown as {
-  glob?: <T = string>(
-    pattern: string | string[],
-    options?: { eager?: boolean; query?: string; import?: string }
-  ) => Record<string, T>;
-};
-
-if (typeof viteMeta.glob === "function") {
-  const found = viteMeta.glob<string>(
-    [
-      "/pflanzen-bilder/**/*.{jpg,jpeg,png,webp,avif,JPG,JPEG,PNG,WEBP,AVIF}",
-      "../public/pflanzen-bilder/**/*.{jpg,jpeg,png,webp,avif,JPG,JPEG,PNG,WEBP,AVIF}",
-    ],
-    { eager: true, query: "?url", import: "default" }
-  );
-  const discoveredUrls = Object.entries(found).map(([key, val]) =>
-    typeof val === "string" && val ? val : key
-  );
-  attachImageUrlsToPlants(discoveredUrls, plants);
-}
-

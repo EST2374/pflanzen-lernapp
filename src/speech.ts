@@ -1,4 +1,5 @@
 /* Aussprache-Check per Mikrofon (Web Speech API, Deutsch). */
+import { levenshtein as lev } from "./util";
 
 export type SpeechVerdict = "hit" | "close" | "miss";
 
@@ -8,7 +9,9 @@ export function phoneticKey(s: string): string {
     .toLowerCase()
     .replace(/'[^']*'/g, " ")
     .replace(/\b(subsp|ssp|var|sect|in sorten)\b\.?/g, " ")
+    .replace(/\sx\s/g, " ") // Hybrid-x wird nicht gesprochen
     .replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss")
+    .replace(/x/g, "ks") // vor der s→z-Regel, damit "Buxus" und "Bucksus" gleich klingen
     .replace(/c(?=[eiy])/g, "z").replace(/s(?=[aeiou])/g, "z")
     .replace(/(?:er|ah|ar)\b/g, "a") // deutsche Endung: "Acer" klingt wie "Aza"
     .replace(/[^a-z]/g, "")
@@ -16,25 +19,11 @@ export function phoneticKey(s: string): string {
     .replace(/ph/g, "f").replace(/th/g, "t").replace(/rh/g, "r")
     .replace(/sch/g, "s").replace(/ch/g, "k").replace(/ck/g, "k").replace(/qu/g, "kw")
     .replace(/c(?=[eiy])/g, "z").replace(/c/g, "k")
-    .replace(/tz/g, "z").replace(/ts/g, "z").replace(/x/g, "ks")
+    .replace(/tz/g, "z").replace(/ts/g, "z")
     .replace(/y/g, "i").replace(/v/g, "f").replace(/w/g, "f").replace(/dt/g, "t").replace(/d$/, "t")
     .replace(/h/g, "")
     .replace(/(.)\1+/g, "$1");
 }
-
-const lev = (a: string, b: string): number => {
-  const d = [...Array(b.length + 1).keys()];
-  for (let i = 1; i <= a.length; i++) {
-    let prev = d[0];
-    d[0] = i;
-    for (let j = 1; j <= b.length; j++) {
-      const tmp = d[j];
-      d[j] = Math.min(d[j] + 1, d[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1));
-      prev = tmp;
-    }
-  }
-  return d[b.length];
-};
 
 /** Ähnlichkeit 0–1 zweier Begriffe nach Lautangleichung. */
 export function similarity(a: string, b: string): number {

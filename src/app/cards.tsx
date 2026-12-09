@@ -1,18 +1,19 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { normalizeKey, Plant } from "../data";
+import { Plant } from "../data";
+import { checkTyped } from "../names";
 import { imagesForExam, pickImages } from "../features";
 import { useApp } from "./context";
 import { Merkmal, Pics, Select, Tools, Verdict, Verwendung } from "./common";
-import { displayName, distractorsFor, mix, rnd } from "../util";
+import { displayName, distractorsFor, KnownStatus, loadChoice, loadKnown, mix, rnd, saveChoice } from "../util";
 
 export type Direction = "img" | "d2b" | "b2d";
 type AnswerMode = "mc" | "tx";
 
 /** Wert, der im Browser gespeichert bleibt. */
-export function usePersistent<T extends string>(key: string, initial: T) {
-  const [v, setV] = useState<T>(() => (localStorage.getItem(key) as T) || initial);
+export function usePersistent<T extends string>(key: string, initial: T, allowed?: readonly T[]) {
+  const [v, setV] = useState<T>(() => loadChoice(key, initial, allowed));
   const set = (x: T) => {
-    localStorage.setItem(key, x);
+    saveChoice(key, x);
     setV(x);
   };
   return [v, set] as const;
@@ -23,6 +24,7 @@ const DIRS: [Direction, string][] = [
   ["d2b", "Deutsch → Botanisch"],
   ["b2d", "Botanisch → Deutsch"],
 ];
+const DIR_KEYS = DIRS.map(([k]) => k);
 
 interface Card {
   p: Plant;
@@ -64,17 +66,11 @@ const Empty = () => <p>Keine Pflanzen im Filter. Wähle eine andere Gruppe oder 
 
 /* ───────── Karteikarten ───────── */
 
-type Status = "k" | "n";
+type Status = KnownStatus;
 
 /** Lernstand je Pflanze (botanischer Name → k = kann ich, n = kann ich nicht), im Browser gespeichert. */
 function useStatus() {
-  const [st, setSt] = useState<Record<string, Status>>(() => {
-    try {
-      return JSON.parse(localStorage.getItem("pl-known") || "{}");
-    } catch {
-      return {};
-    }
-  });
+  const [st, setSt] = useState<Record<string, Status>>(() => loadKnown());
   const set = (keys: string[], v: Status | null) =>
     setSt((old) => {
       const n = { ...old };
@@ -82,7 +78,7 @@ function useStatus() {
         if (v) n[k] = v;
         else delete n[k];
       }
-      localStorage.setItem("pl-known", JSON.stringify(n));
+      saveChoice("pl-known", JSON.stringify(n));
       return n;
     });
   return [st, set] as const;
@@ -161,7 +157,7 @@ function Stack({
 
 export function Flashcards() {
   const { countDone, pool } = useApp();
-  const [dir, setDir] = usePersistent<Direction>("pl-dir", "img");
+  const [dir, setDir] = usePersistent<Direction>("pl-dir", "img", DIR_KEYS);
   const [st, setSt] = useStatus();
   const [focus, setFocus] = useState<Set<string> | null>(null);
   const filter = focus ? (p: Plant) => focus.has(p.b) : (p: Plant) => st[p.b] !== "k";
@@ -304,8 +300,8 @@ export function Flashcards() {
 
 export function NameQuiz({ typeSelect }: { typeSelect: React.ReactNode }) {
   const { countDone } = useApp();
-  const [dir, setDir] = usePersistent<Direction>("pl-dir", "img");
-  const [mode, setMode] = usePersistent<AnswerMode>("pl-mode", "mc");
+  const [dir, setDir] = usePersistent<Direction>("pl-dir", "img", DIR_KEYS);
+  const [mode, setMode] = usePersistent<AnswerMode>("pl-mode", "mc", ["mc", "tx"]);
   const { card, next } = useDeck(dir);
   const [ans, setAns] = useState<boolean | null>(null);
   const [chosen, setChosen] = useState<Plant | null>(null);
@@ -338,9 +334,7 @@ export function NameQuiz({ typeSelect }: { typeSelect: React.ReactNode }) {
   const label = (o: Plant) => (d === "b2d" ? displayName(o) : <i>{o.b}</i>);
 
   const check = () => {
-    const v = normalizeKey(text);
-    const short = normalizeKey(c.b.split(" ").slice(0, 2).join(" "));
-    setAns(!!v && (d === "b2d" ? c.al.some((x) => normalizeKey(x) === v) : v === normalizeKey(c.b) || v === short));
+    setAns(checkTyped(c, text, d === "b2d"));
   };
 
   return (

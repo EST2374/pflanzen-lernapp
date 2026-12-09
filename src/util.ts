@@ -48,9 +48,40 @@ export function variedImages(p: Plant, ex: ExamMode, max: number): string[] {
   return out;
 }
 
-/** Ablenker aus derselben Gruppe. */
-export const distractorsFor = (p: Plant, n: number): Plant[] =>
-  mix(plants.filter((q) => q !== p && q.c === p.c)).slice(0, n);
+/** Ablenker bevorzugt aus derselben Gruppe; kleine Gruppen (z. B. Farne) werden mit anderen Pflanzen aufgefüllt. */
+export const distractorsFor = (p: Plant, n: number): Plant[] => {
+  const same = mix(plants.filter((q) => q !== p && q.c === p.c));
+  if (same.length >= n) return same.slice(0, n);
+  return [...same, ...mix(plants.filter((q) => q !== p && q.c !== p.c))].slice(0, n);
+};
+
+/** Gespeicherte Auswahl lesen – nur erlaubte Werte, sonst `initial` (auch ohne Zugriff auf localStorage). */
+export function loadChoice<T extends string>(key: string, initial: T, allowed?: readonly T[]): T {
+  try {
+    const v = localStorage.getItem(key) as T | null;
+    if (v && (!allowed || allowed.includes(v))) return v;
+  } catch {}
+  return initial;
+}
+
+export function saveChoice(key: string, v: string): void {
+  try {
+    localStorage.setItem(key, v);
+  } catch {}
+}
+
+export type KnownStatus = "k" | "n";
+
+/** Lernstand (botanischer Name → k/n) lesen; kaputte oder fremde Daten werden ignoriert. */
+export function loadKnown(key = "pl-known"): Record<string, KnownStatus> {
+  const out: Record<string, KnownStatus> = {};
+  try {
+    const raw: unknown = JSON.parse(localStorage.getItem(key) || "{}");
+    if (raw && typeof raw === "object" && !Array.isArray(raw))
+      for (const [k, v] of Object.entries(raw)) if (v === "k" || v === "n") out[k] = v;
+  } catch {}
+  return out;
+}
 
 const lev = (a: string, b: string): number => {
   const d = [...Array(b.length + 1).keys()];

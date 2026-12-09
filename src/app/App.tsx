@@ -22,8 +22,8 @@ const NAV: [View, string, string, string][] = [
 const GROUPS = [...new Set(plants.map((p) => p.c))];
 
 export function App({ initialMsg }: { initialMsg: string }) {
-  const [view, setView] = usePersistent<View>("pl-view", "karte");
-  const [quizType, setQuizType] = usePersistent<QuizType>("pl-qt", "std");
+  const [view, setView] = usePersistent<View>("pl-view", "karte", NAV.map(([v]) => v));
+  const [quizType, setQuizType] = usePersistent<QuizType>("pl-qt", "std", ["std", "such", "gatt", "teile"]);
   const [exam, setExamState] = useState<ExamMode>(loadExam);
   const [groups, setGroups] = useState<Set<string>>(new Set());
   const [onlyImg, setOnlyImg] = useState(false);

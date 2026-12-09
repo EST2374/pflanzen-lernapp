@@ -3,7 +3,7 @@ name: pruefen
 description: Änderung an der Pflanzen-Lernapp prüfen – Build, und bei UI-Änderungen Sichtprüfung im Browser auf Desktop und Handy-Breite. Nach jeder Code-Änderung vor dem Commit verwenden.
 ---
 
-1. `npm run build` – muss fehlerfrei durchlaufen (entspricht der CI für GitHub Pages).
+1. `npm test` und `npm run build` – müssen fehlerfrei durchlaufen (entspricht der CI für GitHub Pages). Bei neuer/geänderter Logik in `src/*.ts` passende Tests in `tests/` ergänzen.
 2. Nur bei UI-/CSS-Änderungen:
    - Dev-Server über Konfiguration `dev` aus `.claude/launch.json` starten (Port 5173).
    - Betroffene Ansicht öffnen (Navigation: Karten, Quiz, Zuordnen, Liste; Quiz-Art über „Quiz-Art“-Auswahl).

@@ -4,6 +4,7 @@ import { imagesForExam, pickImages } from "../features";
 import { useApp } from "./context";
 import { NoImages, Pics, Tools, Verdict } from "./common";
 import { displayName, levenshtein, mix, rnd, variedImages, withImages } from "../util";
+import { cleanPart, parseBotanicalParts } from "../names";
 
 /** Mehrere Ansichten einer Pflanze in einer Kachel (1–3 Bilder). */
 export const Collage = ({ urls, alt, onZoom }: { urls: string[]; alt: string; onZoom?: (u: string) => void }) => (
@@ -206,25 +207,6 @@ export function GenusGame({ typeSelect }: { typeSelect: React.ReactNode }) {
 }
 
 /* ───────── Quiz: Namensteile eintragen ───────── */
-
-const cleanPart = (s: string): string =>
-  s
-    .toLowerCase()
-    .replace(/[×'’‘"„“”]/g, "")
-    .replace(/\b(subsp|ssp|var|sect)(\.\s*|\s+)/g, "")
-    .replace(/^x\s+/, "")
-    .replace(/\s+/g, " ")
-    .trim();
-
-function parseBotanicalParts(b: string) {
-  let s = b.replace(/ in Sorten$/, "");
-  const so = (s.match(/'([^']+)'/) || [])[1] || "";
-  s = s.replace(/\s*'[^']+'/, "");
-  const m = s.match(/\s(subsp\.|var\.|sect\.)\s(\S+)/);
-  s = s.replace(/\s(subsp\.|var\.|sect\.)\s\S+/, "");
-  const w = s.split(" ");
-  return { g: w[0], a: w.slice(1).join(" "), ex: m ? [m[1], m[2]] : null, so };
-}
 
 const EX_LABEL: Record<string, string> = {
   "subsp.": "Unterart (subsp.)",

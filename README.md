@@ -21,6 +21,9 @@ npm run dev
 
 Die Mikrofon-Übung braucht Google Chrome oder Microsoft Edge.
 
+Tests (Pflanzendaten, Antwort- und Namenslogik, Bildzuordnung) laufen ohne Zusatzpakete mit `npm test`
+(Node ≥ 22.15) und automatisch vor jedem Deploy.
+
 Hallo hier ist Jakob
 
 ## Bilder

@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Plant } from "../data";
 import { imagesForExam, pickImages } from "../features";
-import { bestMatch, listen, similarity, speechSupported, SpeechVerdict, stopListening, verdictOf } from "../speech";
+import { listen, speechSupported, SpeechVerdict, stopListening } from "../speech";
+import { judgeSpeech } from "../names";
 import { useApp } from "./context";
 import { Merkmal, Pics, Tools } from "./common";
 import { displayName, rnd } from "../util";
@@ -10,28 +11,6 @@ import { displayName, rnd } from "../util";
 export const EXTRA_EVERY = 10;
 
 type Result = { heard: string; verdict: SpeechVerdict; note: string } | { err: string } | null;
-
-const genusOf = (p: Plant) => p.b.split(/\s+/)[0];
-/** Botanischer Name ohne Sorte/Zusätze, z. B. "Acer tataricum" */
-const shortBot = (p: Plant) =>
-  p.b.replace(/'[^']*'/g, "").replace(/\s+(subsp\.|var\.|sect\.|in Sorten).*$/, "").replace(/\sx\s/, " ").trim();
-
-/** Wertet die erkannten Alternativen für eine Pflanze aus. */
-function judge(alts: string[], p: Plant): { heard: string; verdict: SpeechVerdict; note: string } {
-  const m = bestMatch(alts, [p.b, shortBot(p), ...p.al]);
-  let verdict = verdictOf(m.score);
-  let note = "";
-  if (verdict !== "hit") {
-    const g = bestMatch(alts, [genusOf(p)]);
-    if (verdictOf(g.score) === "hit" && alts.some((a) => a.trim().split(/\s+/).length === 1)) {
-      verdict = "close";
-      note = "Gattung stimmt – jetzt noch die Art dazu.";
-    }
-  } else if (similarity(m.heard, shortBot(p)) < 0.85 && similarity(m.heard, p.b) < 0.85) {
-    note = `Deutscher Name erkannt – botanisch: ${shortBot(p)}.`;
-  }
-  return { heard: m.heard, verdict, note };
-}
 
 const score = { ok: 0, n: 0 }; // bleibt beim Wechsel zwischen Ansichten erhalten
 
@@ -84,7 +63,7 @@ export function ExtraSpeech() {
       (alts) => {
         if (taskRef.current !== t) return;
         gotResult = true;
-        const r = judge(alts, t.p);
+        const r = judgeSpeech(alts, t.p);
         setResult(r);
         if (r.verdict === "hit") {
           score.ok++;
