@@ -28,8 +28,8 @@
 <td align="center" valign="top"><a href="faecher-ahorn-acer-palmatum--cc1-840sq.jpg"><img src="faecher-ahorn-acer-palmatum--cc1-840sq.jpg" width="150" alt="Fächer-Ahorn"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:20130425Acer_palmatum1.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="faecher-ahorn-acer-palmatum--cc2-840sq.jpg"><img src="faecher-ahorn-acer-palmatum--cc2-840sq.jpg" width="150" alt="Fächer-Ahorn"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Acer_palmatum_tree.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="faecher-ahorn-acer-palmatum--cc3-840sq.jpg"><img src="faecher-ahorn-acer-palmatum--cc3-840sq.jpg" width="150" alt="Fächer-Ahorn"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Acer_palmatum_%27Kashima_Yatsubusa%27_-_Asticou_Azalea_Garden_-_Northeast_Harbor,_Maine_-_DSC03516.jpg">Quelle</a></sub></td>
-<td align="center" valign="top"><a href="faecher-ahorn-acer-palmatum--foto1-840sq.jpg"><img src="faecher-ahorn-acer-palmatum--foto1-840sq.jpg" width="150" alt="Fächer-Ahorn"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="faecher-ahorn-acer-palmatum--foto2-winter-840sq.jpg"><img src="faecher-ahorn-acer-palmatum--foto2-winter-840sq.jpg" width="150" alt="Fächer-Ahorn"></a><br><sub>eigenes Foto ❄️ · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="faecher-ahorn-acer-palmatum--foto1-840sq.jpg"><img src="faecher-ahorn-acer-palmatum--foto1-840sq.jpg" width="150" alt="Fächer-Ahorn"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="faecher-ahorn-acer-palmatum--foto2-winter-840sq.jpg"><img src="faecher-ahorn-acer-palmatum--foto2-winter-840sq.jpg" width="150" alt="Fächer-Ahorn"></a><br><sub>CC0 ❄️ · eigenes Foto</sub></td>
 </tr></table>
 
 ### Spitz-Ahorn – *Acer platanoides* (0)
@@ -62,7 +62,7 @@
 <table><tr>
 <td align="center" valign="top"><a href="gewoehnliche-rosskastanie-aesculus-hippocastanum--cc1-840sq.jpg"><img src="gewoehnliche-rosskastanie-aesculus-hippocastanum--cc1-840sq.jpg" width="150" alt="Gewöhnliche Rosskastanie"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Aesculus_hippocastanum_Paris_3.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="gewoehnliche-rosskastanie-aesculus-hippocastanum--cc2-840sq.jpg"><img src="gewoehnliche-rosskastanie-aesculus-hippocastanum--cc2-840sq.jpg" width="150" alt="Gewöhnliche Rosskastanie"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%88%D1%82%D0%B0%D0%BD_%D0%BA%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D1%86%D0%B2%D0%B5%D1%82%D0%B8%D0%B5_%D0%A1%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D0%B2.jpg">Quelle</a></sub></td>
-<td align="center" valign="top"><a href="gewoehnliche-rosskastanie-aesculus-hippocastanum--foto1-winter-840sq.jpg"><img src="gewoehnliche-rosskastanie-aesculus-hippocastanum--foto1-winter-840sq.jpg" width="150" alt="Gewöhnliche Rosskastanie"></a><br><sub>eigenes Foto ❄️ · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="gewoehnliche-rosskastanie-aesculus-hippocastanum--foto1-winter-840sq.jpg"><img src="gewoehnliche-rosskastanie-aesculus-hippocastanum--foto1-winter-840sq.jpg" width="150" alt="Gewöhnliche Rosskastanie"></a><br><sub>CC0 ❄️ · eigenes Foto</sub></td>
 </tr></table>
 
 ### Schwarz-Erle – *Alnus glutinosa* (6)
@@ -70,10 +70,10 @@
 <table><tr>
 <td align="center" valign="top"><a href="schwarz-erle-alnus-glutinosa--cc1-840sq.jpg"><img src="schwarz-erle-alnus-glutinosa--cc1-840sq.jpg" width="150" alt="Schwarz-Erle"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:20171015Alnus_glutinosa1.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="schwarz-erle-alnus-glutinosa--cc2-winter-840sq.jpg"><img src="schwarz-erle-alnus-glutinosa--cc2-winter-840sq.jpg" width="150" alt="Schwarz-Erle"></a><br><sub>CC0 ❄️ · <a href="https://commons.wikimedia.org/wiki/File:Common_alder_by_the_shore_in_Norrkila.jpg">Quelle</a></sub></td>
-<td align="center" valign="top"><a href="schwarz-erle-alnus-glutinosa--foto1-840sq.jpg"><img src="schwarz-erle-alnus-glutinosa--foto1-840sq.jpg" width="150" alt="Schwarz-Erle"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="schwarz-erle-alnus-glutinosa--foto2-840sq.jpg"><img src="schwarz-erle-alnus-glutinosa--foto2-840sq.jpg" width="150" alt="Schwarz-Erle"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="schwarz-erle-alnus-glutinosa--foto3-840sq.jpg"><img src="schwarz-erle-alnus-glutinosa--foto3-840sq.jpg" width="150" alt="Schwarz-Erle"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="schwarz-erle-alnus-glutinosa--foto4-winter-840sq.jpg"><img src="schwarz-erle-alnus-glutinosa--foto4-winter-840sq.jpg" width="150" alt="Schwarz-Erle"></a><br><sub>eigenes Foto ❄️ · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="schwarz-erle-alnus-glutinosa--foto1-840sq.jpg"><img src="schwarz-erle-alnus-glutinosa--foto1-840sq.jpg" width="150" alt="Schwarz-Erle"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="schwarz-erle-alnus-glutinosa--foto2-840sq.jpg"><img src="schwarz-erle-alnus-glutinosa--foto2-840sq.jpg" width="150" alt="Schwarz-Erle"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="schwarz-erle-alnus-glutinosa--foto3-840sq.jpg"><img src="schwarz-erle-alnus-glutinosa--foto3-840sq.jpg" width="150" alt="Schwarz-Erle"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="schwarz-erle-alnus-glutinosa--foto4-winter-840sq.jpg"><img src="schwarz-erle-alnus-glutinosa--foto4-winter-840sq.jpg" width="150" alt="Schwarz-Erle"></a><br><sub>CC0 ❄️ · eigenes Foto</sub></td>
 </tr></table>
 
 ### Kupfer-Felsenbirne – *Amelanchier lamarckii* (2)
@@ -127,8 +127,8 @@
 ### Heidekraut – *Calluna vulgaris* (3)
 
 <table><tr>
-<td align="center" valign="top"><a href="heidekraut-calluna-vulgaris--foto1-840sq.jpg"><img src="heidekraut-calluna-vulgaris--foto1-840sq.jpg" width="150" alt="Heidekraut"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="heidekraut-calluna-vulgaris--foto2-840sq.jpg"><img src="heidekraut-calluna-vulgaris--foto2-840sq.jpg" width="150" alt="Heidekraut"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="heidekraut-calluna-vulgaris--foto1-840sq.jpg"><img src="heidekraut-calluna-vulgaris--foto1-840sq.jpg" width="150" alt="Heidekraut"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="heidekraut-calluna-vulgaris--foto2-840sq.jpg"><img src="heidekraut-calluna-vulgaris--foto2-840sq.jpg" width="150" alt="Heidekraut"></a><br><sub>CC0 · eigenes Foto</sub></td>
 <td align="center" valign="top"><a href="heidekraut-calluna-vulgaris--wiki5-840sq.jpg"><img src="heidekraut-calluna-vulgaris--wiki5-840sq.jpg" width="150" alt="Heidekraut"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Calluna_vulgaris_107991844.jpg">Quelle</a></sub></td>
 </tr></table>
 
@@ -164,8 +164,8 @@
 ### Gewöhnliche Hasel – *Corylus avellana* (2)
 
 <table><tr>
-<td align="center" valign="top"><a href="gewoehnliche-hasel-corylus-avellana--foto1-840sq.jpg"><img src="gewoehnliche-hasel-corylus-avellana--foto1-840sq.jpg" width="150" alt="Gewöhnliche Hasel"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="gewoehnliche-hasel-corylus-avellana--foto2-winter-840sq.jpg"><img src="gewoehnliche-hasel-corylus-avellana--foto2-winter-840sq.jpg" width="150" alt="Gewöhnliche Hasel"></a><br><sub>eigenes Foto ❄️ · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="gewoehnliche-hasel-corylus-avellana--foto1-840sq.jpg"><img src="gewoehnliche-hasel-corylus-avellana--foto1-840sq.jpg" width="150" alt="Gewöhnliche Hasel"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="gewoehnliche-hasel-corylus-avellana--foto2-winter-840sq.jpg"><img src="gewoehnliche-hasel-corylus-avellana--foto2-winter-840sq.jpg" width="150" alt="Gewöhnliche Hasel"></a><br><sub>CC0 ❄️ · eigenes Foto</sub></td>
 </tr></table>
 
 ### Baum-Hasel – *Corylus colurna* (2)
@@ -234,8 +234,8 @@
 ### Gewöhnliches Pfaffenhütchen – *Euonymus europaeus* (3)
 
 <table><tr>
-<td align="center" valign="top"><a href="gewoehnliches-pfaffenhuetchen-euonymus-europaeus--foto1-840sq.jpg"><img src="gewoehnliches-pfaffenhuetchen-euonymus-europaeus--foto1-840sq.jpg" width="150" alt="Gewöhnliches Pfaffenhütchen"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="gewoehnliches-pfaffenhuetchen-euonymus-europaeus--foto2-840sq.jpg"><img src="gewoehnliches-pfaffenhuetchen-euonymus-europaeus--foto2-840sq.jpg" width="150" alt="Gewöhnliches Pfaffenhütchen"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="gewoehnliches-pfaffenhuetchen-euonymus-europaeus--foto1-840sq.jpg"><img src="gewoehnliches-pfaffenhuetchen-euonymus-europaeus--foto1-840sq.jpg" width="150" alt="Gewöhnliches Pfaffenhütchen"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="gewoehnliches-pfaffenhuetchen-euonymus-europaeus--foto2-840sq.jpg"><img src="gewoehnliches-pfaffenhuetchen-euonymus-europaeus--foto2-840sq.jpg" width="150" alt="Gewöhnliches Pfaffenhütchen"></a><br><sub>CC0 · eigenes Foto</sub></td>
 <td align="center" valign="top"><a href="gewoehnliches-pfaffenhuetchen-euonymus-europaeus--wiki1-840sq.jpg"><img src="gewoehnliches-pfaffenhuetchen-euonymus-europaeus--wiki1-840sq.jpg" width="150" alt="Gewöhnliches Pfaffenhütchen"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:20131018Euonymus_europaeus4.jpg">Quelle</a></sub></td>
 </tr></table>
 
@@ -257,8 +257,8 @@
 ### Forsythie – *Forsythia x intermedia* (4)
 
 <table><tr>
-<td align="center" valign="top"><a href="forsythie-forsythia-x-intermedia--foto1-840sq.jpg"><img src="forsythie-forsythia-x-intermedia--foto1-840sq.jpg" width="150" alt="Forsythie"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="forsythie-forsythia-x-intermedia--foto2-winter-840sq.jpg"><img src="forsythie-forsythia-x-intermedia--foto2-winter-840sq.jpg" width="150" alt="Forsythie"></a><br><sub>eigenes Foto ❄️ · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="forsythie-forsythia-x-intermedia--foto1-840sq.jpg"><img src="forsythie-forsythia-x-intermedia--foto1-840sq.jpg" width="150" alt="Forsythie"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="forsythie-forsythia-x-intermedia--foto2-winter-840sq.jpg"><img src="forsythie-forsythia-x-intermedia--foto2-winter-840sq.jpg" width="150" alt="Forsythie"></a><br><sub>CC0 ❄️ · eigenes Foto</sub></td>
 <td align="center" valign="top"><a href="forsythie-forsythia-x-intermedia--wiki2-840sq.jpg"><img src="forsythie-forsythia-x-intermedia--wiki2-840sq.jpg" width="150" alt="Forsythie"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Forsythia_%C3%97_intermedia,_Mount_Lebanon,_2015-04-14,_02.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="forsythie-forsythia-x-intermedia--wiki3-840sq.jpg"><img src="forsythie-forsythia-x-intermedia--wiki3-840sq.jpg" width="150" alt="Forsythie"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Forsythia,_2020-11-29,_Banksville.jpg">Quelle</a></sub></td>
 </tr></table>
@@ -292,8 +292,8 @@
 ### Sanddorn – *Hippophae rhamnoides* (4)
 
 <table><tr>
-<td align="center" valign="top"><a href="sanddorn-hippophae-rhamnoides--foto1-840sq.jpg"><img src="sanddorn-hippophae-rhamnoides--foto1-840sq.jpg" width="150" alt="Sanddorn"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="sanddorn-hippophae-rhamnoides--foto2-840sq.jpg"><img src="sanddorn-hippophae-rhamnoides--foto2-840sq.jpg" width="150" alt="Sanddorn"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="sanddorn-hippophae-rhamnoides--foto1-840sq.jpg"><img src="sanddorn-hippophae-rhamnoides--foto1-840sq.jpg" width="150" alt="Sanddorn"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="sanddorn-hippophae-rhamnoides--foto2-840sq.jpg"><img src="sanddorn-hippophae-rhamnoides--foto2-840sq.jpg" width="150" alt="Sanddorn"></a><br><sub>CC0 · eigenes Foto</sub></td>
 <td align="center" valign="top"><a href="sanddorn-hippophae-rhamnoides--wiki4-840sq.jpg"><img src="sanddorn-hippophae-rhamnoides--wiki4-840sq.jpg" width="150" alt="Sanddorn"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:20150627Hippophae_rhamnoides2.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="sanddorn-hippophae-rhamnoides--wiki5-840sq.jpg"><img src="sanddorn-hippophae-rhamnoides--wiki5-840sq.jpg" width="150" alt="Sanddorn"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:20150628Hippophae_rhamnoides.jpg">Quelle</a></sub></td>
 </tr></table>
@@ -321,7 +321,7 @@
 <td align="center" valign="top"><a href="gelber-winter-jasmin-jasminum-nudiflorum--cc1-840sq.jpg"><img src="gelber-winter-jasmin-jasminum-nudiflorum--cc1-840sq.jpg" width="150" alt="Gelber Winter-Jasmin"></a><br><sub>CC0 ❄️ · <a href="https://commons.wikimedia.org/wiki/File:20140109Jasminum_nudiflorum_Hockenheim1.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="gelber-winter-jasmin-jasminum-nudiflorum--cc2-840sq.jpg"><img src="gelber-winter-jasmin-jasminum-nudiflorum--cc2-840sq.jpg" width="150" alt="Gelber Winter-Jasmin"></a><br><sub>CC0 ❄️ · <a href="https://commons.wikimedia.org/wiki/File:20141228Jasminum_nudiflorum.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="gelber-winter-jasmin-jasminum-nudiflorum--cc3-840sq.jpg"><img src="gelber-winter-jasmin-jasminum-nudiflorum--cc3-840sq.jpg" width="150" alt="Gelber Winter-Jasmin"></a><br><sub>CC0 ❄️ · <a href="https://commons.wikimedia.org/wiki/File:20151126Jasminum_nudiflorum_x_intermedia1.jpg">Quelle</a></sub></td>
-<td align="center" valign="top"><a href="gelber-winter-jasmin-jasminum-nudiflorum--foto1-840sq.jpg"><img src="gelber-winter-jasmin-jasminum-nudiflorum--foto1-840sq.jpg" width="150" alt="Gelber Winter-Jasmin"></a><br><sub>eigenes Foto ❄️ · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="gelber-winter-jasmin-jasminum-nudiflorum--foto1-840sq.jpg"><img src="gelber-winter-jasmin-jasminum-nudiflorum--foto1-840sq.jpg" width="150" alt="Gelber Winter-Jasmin"></a><br><sub>CC0 ❄️ · eigenes Foto</sub></td>
 </tr></table>
 
 ### Ranunkelstrauch – *Kerria japonica* (2)
@@ -376,7 +376,7 @@
 <td align="center" valign="top"><a href="gewoehnliche-mahonie-mahonia-aquifolium--cc1-840sq.jpg"><img src="gewoehnliche-mahonie-mahonia-aquifolium--cc1-840sq.jpg" width="150" alt="Gewöhnliche Mahonie"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Mahonia_aquifolium_Berlin.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="gewoehnliche-mahonie-mahonia-aquifolium--cc2-840sq.jpg"><img src="gewoehnliche-mahonie-mahonia-aquifolium--cc2-840sq.jpg" width="150" alt="Gewöhnliche Mahonie"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%B3%D0%BE%D0%BD%D0%B8%D1%8F_%D1%8F%D0%B3%D0%BE%D0%B4%D1%8B_30_07_2024_%D0%A1%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D0%B2.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="gewoehnliche-mahonie-mahonia-aquifolium--cc3-winter-840sq.jpg"><img src="gewoehnliche-mahonie-mahonia-aquifolium--cc3-winter-840sq.jpg" width="150" alt="Gewöhnliche Mahonie"></a><br><sub>CC0 ❄️ · <a href="https://commons.wikimedia.org/wiki/File:Mahonie_2015-12-31_2.JPG">Quelle</a></sub></td>
-<td align="center" valign="top"><a href="gewoehnliche-mahonie-mahonia-aquifolium--foto1-840sq.jpg"><img src="gewoehnliche-mahonie-mahonia-aquifolium--foto1-840sq.jpg" width="150" alt="Gewöhnliche Mahonie"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="gewoehnliche-mahonie-mahonia-aquifolium--foto1-840sq.jpg"><img src="gewoehnliche-mahonie-mahonia-aquifolium--foto1-840sq.jpg" width="150" alt="Gewöhnliche Mahonie"></a><br><sub>CC0 · eigenes Foto</sub></td>
 </tr></table>
 
 ### Dickmännchen – *Pachysandra terminalis* (1)
@@ -391,9 +391,9 @@
 <td align="center" valign="top"><a href="wilder-wein-parthenocissus-quinquefolia--cc1-840sq.jpg"><img src="wilder-wein-parthenocissus-quinquefolia--cc1-840sq.jpg" width="150" alt="Wilder Wein"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Parthenocissus_quinquefolia_M2.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="wilder-wein-parthenocissus-quinquefolia--cc2-840sq.jpg"><img src="wilder-wein-parthenocissus-quinquefolia--cc2-840sq.jpg" width="150" alt="Wilder Wein"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Deadwood_With_Virginia_Creeper.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="wilder-wein-parthenocissus-quinquefolia--cc3-840sq.jpg"><img src="wilder-wein-parthenocissus-quinquefolia--cc3-840sq.jpg" width="150" alt="Wilder Wein"></a><br><sub>Public domain · <a href="https://commons.wikimedia.org/wiki/File:Virginia_Creeper_(Parthenocissus_quinquefolia)_(558f1cc0-155d-451f-676d-fa4b835ec38a).jpg">Quelle</a></sub></td>
-<td align="center" valign="top"><a href="wilder-wein-parthenocissus-quinquefolia--foto1-840sq.jpg"><img src="wilder-wein-parthenocissus-quinquefolia--foto1-840sq.jpg" width="150" alt="Wilder Wein"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="wilder-wein-parthenocissus-quinquefolia--foto2-840sq.jpg"><img src="wilder-wein-parthenocissus-quinquefolia--foto2-840sq.jpg" width="150" alt="Wilder Wein"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="wilder-wein-parthenocissus-quinquefolia--foto3-840sq.jpg"><img src="wilder-wein-parthenocissus-quinquefolia--foto3-840sq.jpg" width="150" alt="Wilder Wein"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="wilder-wein-parthenocissus-quinquefolia--foto1-840sq.jpg"><img src="wilder-wein-parthenocissus-quinquefolia--foto1-840sq.jpg" width="150" alt="Wilder Wein"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="wilder-wein-parthenocissus-quinquefolia--foto2-840sq.jpg"><img src="wilder-wein-parthenocissus-quinquefolia--foto2-840sq.jpg" width="150" alt="Wilder Wein"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="wilder-wein-parthenocissus-quinquefolia--foto3-840sq.jpg"><img src="wilder-wein-parthenocissus-quinquefolia--foto3-840sq.jpg" width="150" alt="Wilder Wein"></a><br><sub>CC0 · eigenes Foto</sub></td>
 </tr></table>
 
 ### Selbstklimmender Wilder Wein – *Parthenocissus tricuspidata 'Veitchii'* (5)
@@ -402,8 +402,8 @@
 <td align="center" valign="top"><a href="selbstklimmender-wilder-wein-parthenocissus-tricuspidata-veitchii--cc1-840sq.jpg"><img src="selbstklimmender-wilder-wein-parthenocissus-tricuspidata-veitchii--cc1-840sq.jpg" width="150" alt="Selbstklimmender Wilder Wein"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Parthenocissus_tricuspidata,_2021-09-25,_South_Side,_02.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="selbstklimmender-wilder-wein-parthenocissus-tricuspidata-veitchii--cc2-840sq.jpg"><img src="selbstklimmender-wilder-wein-parthenocissus-tricuspidata-veitchii--cc2-840sq.jpg" width="150" alt="Selbstklimmender Wilder Wein"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Vigne_sur_un_mur.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="selbstklimmender-wilder-wein-parthenocissus-tricuspidata-veitchii--cc3-840sq.jpg"><img src="selbstklimmender-wilder-wein-parthenocissus-tricuspidata-veitchii--cc3-840sq.jpg" width="150" alt="Selbstklimmender Wilder Wein"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Wilder_Wein_-_Parthenocissus_tricuspidata_1.jpg">Quelle</a></sub></td>
-<td align="center" valign="top"><a href="selbstklimmender-wilder-wein-parthenocissus-tricuspidata-veitchii--foto1-840sq.jpg"><img src="selbstklimmender-wilder-wein-parthenocissus-tricuspidata-veitchii--foto1-840sq.jpg" width="150" alt="Selbstklimmender Wilder Wein"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="selbstklimmender-wilder-wein-parthenocissus-tricuspidata-veitchii--foto2-840sq.jpg"><img src="selbstklimmender-wilder-wein-parthenocissus-tricuspidata-veitchii--foto2-840sq.jpg" width="150" alt="Selbstklimmender Wilder Wein"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="selbstklimmender-wilder-wein-parthenocissus-tricuspidata-veitchii--foto1-840sq.jpg"><img src="selbstklimmender-wilder-wein-parthenocissus-tricuspidata-veitchii--foto1-840sq.jpg" width="150" alt="Selbstklimmender Wilder Wein"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="selbstklimmender-wilder-wein-parthenocissus-tricuspidata-veitchii--foto2-840sq.jpg"><img src="selbstklimmender-wilder-wein-parthenocissus-tricuspidata-veitchii--foto2-840sq.jpg" width="150" alt="Selbstklimmender Wilder Wein"></a><br><sub>CC0 · eigenes Foto</sub></td>
 </tr></table>
 
 ### Ahornblättrige Platane – *Platanus x hispanica* (3)
@@ -423,7 +423,7 @@
 ### Blut-Pflaume – *Prunus cerasifera 'Nigra'* (2)
 
 <table><tr>
-<td align="center" valign="top"><a href="blut-pflaume-prunus-cerasifera-nigra--foto1-840sq.jpg"><img src="blut-pflaume-prunus-cerasifera-nigra--foto1-840sq.jpg" width="150" alt="Blut-Pflaume"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="blut-pflaume-prunus-cerasifera-nigra--foto1-840sq.jpg"><img src="blut-pflaume-prunus-cerasifera-nigra--foto1-840sq.jpg" width="150" alt="Blut-Pflaume"></a><br><sub>CC0 · eigenes Foto</sub></td>
 <td align="center" valign="top"><a href="blut-pflaume-prunus-cerasifera-nigra--wiki4-840sq.jpg"><img src="blut-pflaume-prunus-cerasifera-nigra--wiki4-840sq.jpg" width="150" alt="Blut-Pflaume"></a><br><sub>Public domain · <a href="https://commons.wikimedia.org/wiki/File:Prunus_cerasifera_C.jpg">Quelle</a></sub></td>
 </tr></table>
 
@@ -453,15 +453,15 @@
 
 <table><tr>
 <td align="center" valign="top"><a href="trauben-eiche-quercus-petraea--cc1-winter-840sq.jpg"><img src="trauben-eiche-quercus-petraea--cc1-winter-840sq.jpg" width="150" alt="Trauben-Eiche"></a><br><sub>CC0 ❄️ · <a href="https://commons.wikimedia.org/wiki/File:20140211Quercus_petraea1.jpg">Quelle</a></sub></td>
-<td align="center" valign="top"><a href="trauben-eiche-quercus-petraea--foto1-840sq.jpg"><img src="trauben-eiche-quercus-petraea--foto1-840sq.jpg" width="150" alt="Trauben-Eiche"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="trauben-eiche-quercus-petraea--foto2-840sq.jpg"><img src="trauben-eiche-quercus-petraea--foto2-840sq.jpg" width="150" alt="Trauben-Eiche"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="trauben-eiche-quercus-petraea--foto1-840sq.jpg"><img src="trauben-eiche-quercus-petraea--foto1-840sq.jpg" width="150" alt="Trauben-Eiche"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="trauben-eiche-quercus-petraea--foto2-840sq.jpg"><img src="trauben-eiche-quercus-petraea--foto2-840sq.jpg" width="150" alt="Trauben-Eiche"></a><br><sub>CC0 · eigenes Foto</sub></td>
 </tr></table>
 
 ### Stiel-Eiche – *Quercus robur* (2)
 
 <table><tr>
-<td align="center" valign="top"><a href="stiel-eiche-quercus-robur--foto1-840sq.jpg"><img src="stiel-eiche-quercus-robur--foto1-840sq.jpg" width="150" alt="Stiel-Eiche"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="stiel-eiche-quercus-robur--foto2-840sq.jpg"><img src="stiel-eiche-quercus-robur--foto2-840sq.jpg" width="150" alt="Stiel-Eiche"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="stiel-eiche-quercus-robur--foto1-840sq.jpg"><img src="stiel-eiche-quercus-robur--foto1-840sq.jpg" width="150" alt="Stiel-Eiche"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="stiel-eiche-quercus-robur--foto2-840sq.jpg"><img src="stiel-eiche-quercus-robur--foto2-840sq.jpg" width="150" alt="Stiel-Eiche"></a><br><sub>CC0 · eigenes Foto</sub></td>
 </tr></table>
 
 ### Amerikanische Rot-Eiche – *Quercus rubra* (3)
@@ -508,9 +508,9 @@
 <table><tr>
 <td align="center" valign="top"><a href="hunds-rose-rosa-canina--cc1-840sq.jpg"><img src="hunds-rose-rosa-canina--cc1-840sq.jpg" width="150" alt="Hunds-Rose"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:20130528Rosa_canina06.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="hunds-rose-rosa-canina--cc2-winter-840sq.jpg"><img src="hunds-rose-rosa-canina--cc2-winter-840sq.jpg" width="150" alt="Hunds-Rose"></a><br><sub>CC0 ❄️ · <a href="https://commons.wikimedia.org/wiki/File:Rosa_canina_%D0%A8%D0%B8%D0%BF%D0%BA%D0%B0.jpg">Quelle</a></sub></td>
-<td align="center" valign="top"><a href="hunds-rose-rosa-canina--foto1-840sq.jpg"><img src="hunds-rose-rosa-canina--foto1-840sq.jpg" width="150" alt="Hunds-Rose"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="hunds-rose-rosa-canina--foto2-840sq.jpg"><img src="hunds-rose-rosa-canina--foto2-840sq.jpg" width="150" alt="Hunds-Rose"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="hunds-rose-rosa-canina--foto3-840sq.jpg"><img src="hunds-rose-rosa-canina--foto3-840sq.jpg" width="150" alt="Hunds-Rose"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="hunds-rose-rosa-canina--foto1-840sq.jpg"><img src="hunds-rose-rosa-canina--foto1-840sq.jpg" width="150" alt="Hunds-Rose"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="hunds-rose-rosa-canina--foto2-840sq.jpg"><img src="hunds-rose-rosa-canina--foto2-840sq.jpg" width="150" alt="Hunds-Rose"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="hunds-rose-rosa-canina--foto3-840sq.jpg"><img src="hunds-rose-rosa-canina--foto3-840sq.jpg" width="150" alt="Hunds-Rose"></a><br><sub>CC0 · eigenes Foto</sub></td>
 </tr></table>
 
 ### Vielblütige Rose – *Rosa multiflora* (2)
@@ -536,8 +536,8 @@
 ### Trauer-Weide – *Salix alba 'Tristis'* (2)
 
 <table><tr>
-<td align="center" valign="top"><a href="trauer-weide-salix-alba-tristis--foto1-840sq.jpg"><img src="trauer-weide-salix-alba-tristis--foto1-840sq.jpg" width="150" alt="Trauer-Weide"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="trauer-weide-salix-alba-tristis--foto2-winter-840sq.jpg"><img src="trauer-weide-salix-alba-tristis--foto2-winter-840sq.jpg" width="150" alt="Trauer-Weide"></a><br><sub>eigenes Foto ❄️ · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="trauer-weide-salix-alba-tristis--foto1-840sq.jpg"><img src="trauer-weide-salix-alba-tristis--foto1-840sq.jpg" width="150" alt="Trauer-Weide"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="trauer-weide-salix-alba-tristis--foto2-winter-840sq.jpg"><img src="trauer-weide-salix-alba-tristis--foto2-winter-840sq.jpg" width="150" alt="Trauer-Weide"></a><br><sub>CC0 ❄️ · eigenes Foto</sub></td>
 </tr></table>
 
 ### Sal-Weide – *Salix caprea* (1)
@@ -555,8 +555,8 @@
 ### Gewöhnliche Eberesche – *Sorbus aucuparia* (3)
 
 <table><tr>
-<td align="center" valign="top"><a href="gewoehnliche-eberesche-sorbus-aucuparia--foto1-840sq.jpg"><img src="gewoehnliche-eberesche-sorbus-aucuparia--foto1-840sq.jpg" width="150" alt="Gewöhnliche Eberesche"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="gewoehnliche-eberesche-sorbus-aucuparia--foto2-winter-840sq.jpg"><img src="gewoehnliche-eberesche-sorbus-aucuparia--foto2-winter-840sq.jpg" width="150" alt="Gewöhnliche Eberesche"></a><br><sub>eigenes Foto ❄️ · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="gewoehnliche-eberesche-sorbus-aucuparia--foto1-840sq.jpg"><img src="gewoehnliche-eberesche-sorbus-aucuparia--foto1-840sq.jpg" width="150" alt="Gewöhnliche Eberesche"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="gewoehnliche-eberesche-sorbus-aucuparia--foto2-winter-840sq.jpg"><img src="gewoehnliche-eberesche-sorbus-aucuparia--foto2-winter-840sq.jpg" width="150" alt="Gewöhnliche Eberesche"></a><br><sub>CC0 ❄️ · eigenes Foto</sub></td>
 <td align="center" valign="top"><a href="gewoehnliche-eberesche-sorbus-aucuparia--wiki1-840sq.jpg"><img src="gewoehnliche-eberesche-sorbus-aucuparia--wiki1-840sq.jpg" width="150" alt="Gewöhnliche Eberesche"></a><br><sub>Public domain · <a href="https://commons.wikimedia.org/wiki/File:Sorbus-aucuparia.JPG">Quelle</a></sub></td>
 </tr></table>
 
@@ -606,8 +606,8 @@
 ### Liebliche Weigelie – *Weigela florida* (5)
 
 <table><tr>
-<td align="center" valign="top"><a href="liebliche-weigelie-weigela-florida--foto1-840sq.jpg"><img src="liebliche-weigelie-weigela-florida--foto1-840sq.jpg" width="150" alt="Liebliche Weigelie"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="liebliche-weigelie-weigela-florida--foto2-840sq.jpg"><img src="liebliche-weigelie-weigela-florida--foto2-840sq.jpg" width="150" alt="Liebliche Weigelie"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="liebliche-weigelie-weigela-florida--foto1-840sq.jpg"><img src="liebliche-weigelie-weigela-florida--foto1-840sq.jpg" width="150" alt="Liebliche Weigelie"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="liebliche-weigelie-weigela-florida--foto2-840sq.jpg"><img src="liebliche-weigelie-weigela-florida--foto2-840sq.jpg" width="150" alt="Liebliche Weigelie"></a><br><sub>CC0 · eigenes Foto</sub></td>
 <td align="center" valign="top"><a href="liebliche-weigelie-weigela-florida--wiki1-winter-840sq.jpg"><img src="liebliche-weigelie-weigela-florida--wiki1-winter-840sq.jpg" width="150" alt="Liebliche Weigelie"></a><br><sub>CC0 ❄️ · <a href="https://commons.wikimedia.org/wiki/File:Weigela_florida,_red,_buds_01.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="liebliche-weigelie-weigela-florida--wiki2-840sq.jpg"><img src="liebliche-weigelie-weigela-florida--wiki2-840sq.jpg" width="150" alt="Liebliche Weigelie"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Weigela_florida,_red,_with_minimal_branch_cutting_or_grooming,_4_years_old.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="liebliche-weigelie-weigela-florida--wiki4-sommer-840sq.jpg"><img src="liebliche-weigelie-weigela-florida--wiki4-sommer-840sq.jpg" width="150" alt="Liebliche Weigelie"></a><br><sub>CC0 ☀️ · <a href="https://commons.wikimedia.org/wiki/File:Weigela_florida,_red,_flowers_and_stems.jpg">Quelle</a></sub></td>
@@ -644,8 +644,8 @@
 <td align="center" valign="top"><a href="lawsons-scheinzypresse-chamaecyparis-lawsoniana--cc1-840sq.jpg"><img src="lawsons-scheinzypresse-chamaecyparis-lawsoniana--cc1-840sq.jpg" width="150" alt="Lawsons Scheinzypresse"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Chamaecyparis_lawsoniana_%27Depkenii%27_-_Hillier_Gardens_-_Romsey,_Hampshire,_England_-_DSC04395.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="lawsons-scheinzypresse-chamaecyparis-lawsoniana--cc2-840sq.jpg"><img src="lawsons-scheinzypresse-chamaecyparis-lawsoniana--cc2-840sq.jpg" width="150" alt="Lawsons Scheinzypresse"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Zapfen_einer_Scheinzypresse.JPG">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="lawsons-scheinzypresse-chamaecyparis-lawsoniana--cc3-840sq.jpg"><img src="lawsons-scheinzypresse-chamaecyparis-lawsoniana--cc3-840sq.jpg" width="150" alt="Lawsons Scheinzypresse"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Green_conifer_branch_in_macro_(Unsplash).png">Quelle</a></sub></td>
-<td align="center" valign="top"><a href="lawsons-scheinzypresse-chamaecyparis-lawsoniana--foto1-840sq.jpg"><img src="lawsons-scheinzypresse-chamaecyparis-lawsoniana--foto1-840sq.jpg" width="150" alt="Lawsons Scheinzypresse"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="lawsons-scheinzypresse-chamaecyparis-lawsoniana--foto2-840sq.jpg"><img src="lawsons-scheinzypresse-chamaecyparis-lawsoniana--foto2-840sq.jpg" width="150" alt="Lawsons Scheinzypresse"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="lawsons-scheinzypresse-chamaecyparis-lawsoniana--foto1-840sq.jpg"><img src="lawsons-scheinzypresse-chamaecyparis-lawsoniana--foto1-840sq.jpg" width="150" alt="Lawsons Scheinzypresse"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="lawsons-scheinzypresse-chamaecyparis-lawsoniana--foto2-840sq.jpg"><img src="lawsons-scheinzypresse-chamaecyparis-lawsoniana--foto2-840sq.jpg" width="150" alt="Lawsons Scheinzypresse"></a><br><sub>CC0 · eigenes Foto</sub></td>
 </tr></table>
 
 ### Zwerg-Muschel-Scheinzypresse – *Chamaecyparis obtusa 'Nana Gracilis'* (1)
@@ -675,8 +675,8 @@
 
 <table><tr>
 <td align="center" valign="top"><a href="europaeische-laerche-larix-decidua--cc1-winter-840sq.jpg"><img src="europaeische-laerche-larix-decidua--cc1-winter-840sq.jpg" width="150" alt="Europäische Lärche"></a><br><sub>CC0 ❄️ · <a href="https://commons.wikimedia.org/wiki/File:20140105Larix_decidua.jpg">Quelle</a></sub></td>
-<td align="center" valign="top"><a href="europaeische-laerche-larix-decidua--foto1-840sq.jpg"><img src="europaeische-laerche-larix-decidua--foto1-840sq.jpg" width="150" alt="Europäische Lärche"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="europaeische-laerche-larix-decidua--foto2-840sq.jpg"><img src="europaeische-laerche-larix-decidua--foto2-840sq.jpg" width="150" alt="Europäische Lärche"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="europaeische-laerche-larix-decidua--foto1-840sq.jpg"><img src="europaeische-laerche-larix-decidua--foto1-840sq.jpg" width="150" alt="Europäische Lärche"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="europaeische-laerche-larix-decidua--foto2-840sq.jpg"><img src="europaeische-laerche-larix-decidua--foto2-840sq.jpg" width="150" alt="Europäische Lärche"></a><br><sub>CC0 · eigenes Foto</sub></td>
 </tr></table>
 
 ### Japanische Lärche – *Larix kaempferi* (2)
@@ -689,8 +689,8 @@
 ### Gewöhnliche Fichte – *Picea abies* (2)
 
 <table><tr>
-<td align="center" valign="top"><a href="gewoehnliche-fichte-picea-abies--foto1-840sq.jpg"><img src="gewoehnliche-fichte-picea-abies--foto1-840sq.jpg" width="150" alt="Gewöhnliche Fichte"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="gewoehnliche-fichte-picea-abies--foto2-840sq.jpg"><img src="gewoehnliche-fichte-picea-abies--foto2-840sq.jpg" width="150" alt="Gewöhnliche Fichte"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="gewoehnliche-fichte-picea-abies--foto1-840sq.jpg"><img src="gewoehnliche-fichte-picea-abies--foto1-840sq.jpg" width="150" alt="Gewöhnliche Fichte"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="gewoehnliche-fichte-picea-abies--foto2-840sq.jpg"><img src="gewoehnliche-fichte-picea-abies--foto2-840sq.jpg" width="150" alt="Gewöhnliche Fichte"></a><br><sub>CC0 · eigenes Foto</sub></td>
 </tr></table>
 
 ### Serbische Fichte – *Picea omorika* (3)
@@ -704,8 +704,8 @@
 ### Berg-Kiefer – *Pinus mugo* (3)
 
 <table><tr>
-<td align="center" valign="top"><a href="berg-kiefer-pinus-mugo--foto1-840sq.jpg"><img src="berg-kiefer-pinus-mugo--foto1-840sq.jpg" width="150" alt="Berg-Kiefer"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="berg-kiefer-pinus-mugo--foto2-840sq.jpg"><img src="berg-kiefer-pinus-mugo--foto2-840sq.jpg" width="150" alt="Berg-Kiefer"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="berg-kiefer-pinus-mugo--foto1-840sq.jpg"><img src="berg-kiefer-pinus-mugo--foto1-840sq.jpg" width="150" alt="Berg-Kiefer"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="berg-kiefer-pinus-mugo--foto2-840sq.jpg"><img src="berg-kiefer-pinus-mugo--foto2-840sq.jpg" width="150" alt="Berg-Kiefer"></a><br><sub>CC0 · eigenes Foto</sub></td>
 <td align="center" valign="top"><a href="berg-kiefer-pinus-mugo--wiki3-winter-840sq.jpg"><img src="berg-kiefer-pinus-mugo--wiki3-winter-840sq.jpg" width="150" alt="Berg-Kiefer"></a><br><sub>Public domain ❄️ · <a href="https://commons.wikimedia.org/wiki/File:Pinus_mugo_bud.jpg">Quelle</a></sub></td>
 </tr></table>
 
@@ -714,10 +714,10 @@
 <table><tr>
 <td align="center" valign="top"><a href="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--cc1-840sq.jpg"><img src="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--cc1-840sq.jpg" width="150" alt="Österreichische Schwarz-Kiefer"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Pinus_nigra_R0010082.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--cc2-840sq.jpg"><img src="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--cc2-840sq.jpg" width="150" alt="Österreichische Schwarz-Kiefer"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:20101213Pinus_nigra3.jpg">Quelle</a></sub></td>
-<td align="center" valign="top"><a href="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto1-840sq.jpg"><img src="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto1-840sq.jpg" width="150" alt="Österreichische Schwarz-Kiefer"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto2-840sq.jpg"><img src="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto2-840sq.jpg" width="150" alt="Österreichische Schwarz-Kiefer"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto3-840sq.jpg"><img src="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto3-840sq.jpg" width="150" alt="Österreichische Schwarz-Kiefer"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto4-840sq.jpg"><img src="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto4-840sq.jpg" width="150" alt="Österreichische Schwarz-Kiefer"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto1-840sq.jpg"><img src="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto1-840sq.jpg" width="150" alt="Österreichische Schwarz-Kiefer"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto2-840sq.jpg"><img src="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto2-840sq.jpg" width="150" alt="Österreichische Schwarz-Kiefer"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto3-840sq.jpg"><img src="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto3-840sq.jpg" width="150" alt="Österreichische Schwarz-Kiefer"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto4-840sq.jpg"><img src="oesterreichische-schwarz-kiefer-pinus-nigra-subsp-nigra--foto4-840sq.jpg" width="150" alt="Österreichische Schwarz-Kiefer"></a><br><sub>CC0 · eigenes Foto</sub></td>
 </tr></table>
 
 ### Gemeine Kiefer – *Pinus sylvestris* (1)
@@ -732,7 +732,7 @@
 <td align="center" valign="top"><a href="europaeische-eibe-taxus-baccata--cc1-840sq.jpg"><img src="europaeische-eibe-taxus-baccata--cc1-840sq.jpg" width="150" alt="Europäische Eibe"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:2011.09.25.154701_Eibe_Fr%C3%BCchte_Handschuhsheim_Heidelberg.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="europaeische-eibe-taxus-baccata--cc2-840sq.jpg"><img src="europaeische-eibe-taxus-baccata--cc2-840sq.jpg" width="150" alt="Europäische Eibe"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:20130903Taxus_baccata4.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="europaeische-eibe-taxus-baccata--cc3-840sq.jpg"><img src="europaeische-eibe-taxus-baccata--cc3-840sq.jpg" width="150" alt="Europäische Eibe"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Taxus_baccata_%27Semperaurea%27_-_Christchurch_Botanic_Gardens_-_Christchurch,_NZ_-_DSC02909.jpg">Quelle</a></sub></td>
-<td align="center" valign="top"><a href="europaeische-eibe-taxus-baccata--foto1-840sq.jpg"><img src="europaeische-eibe-taxus-baccata--foto1-840sq.jpg" width="150" alt="Europäische Eibe"></a><br><sub>eigenes Foto · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="europaeische-eibe-taxus-baccata--foto1-840sq.jpg"><img src="europaeische-eibe-taxus-baccata--foto1-840sq.jpg" width="150" alt="Europäische Eibe"></a><br><sub>CC0 · eigenes Foto</sub></td>
 </tr></table>
 
 ## Stauden
