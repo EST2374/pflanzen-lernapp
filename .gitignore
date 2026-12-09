@@ -10,3 +10,6 @@ public/pflanzen-bilder/*.jpg
 public/pflanzen-bilder/*.jpeg
 public/pflanzen-bilder/*.png
 public/pflanzen-bilder/*.webp
+
+# Lokale Bilder ohne Lizenzangabe (aus public/pflanzen-bilder/ entfernt)
+lokal-bilder-ohne-lizenz/

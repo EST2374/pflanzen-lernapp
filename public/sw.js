@@ -1,8 +1,16 @@
 // Service Worker: macht die App installierbar und hält gesehene Pflanzenbilder offline bereit.
-const IMG_CACHE = "pflanzen-bilder-v1";
+const IMG_CACHE = "pflanzen-bilder-v2";
 
 self.addEventListener("install", () => self.skipWaiting());
-self.addEventListener("activate", (e) => e.waitUntil(self.clients.claim()));
+// alte Bild-Caches (z. B. mit inzwischen entfernten Bildern) löschen
+self.addEventListener("activate", (e) =>
+  e.waitUntil(
+    caches
+      .keys()
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith("pflanzen-bilder-") && k !== IMG_CACHE).map((k) => caches.delete(k))))
+      .then(() => self.clients.claim())
+  )
+);
 
 self.addEventListener("fetch", (e) => {
   const url = new URL(e.request.url);
