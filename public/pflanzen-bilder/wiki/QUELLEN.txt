@@ -1,5 +1,6 @@
 Bilder von Wikimedia Commons (https://commons.wikimedia.org), ausschließlich gemeinfrei (CC0 oder Public Domain).
 Zusätzlich eigene Fotos des Projektinhabers (Dateien mit --foto, Quelle: eigenes Foto), vom Urheber unter CC0 freigegeben.
+Zusätzlich Fotos von iNaturalist (https://www.inaturalist.org, Dateien mit --inat), nur solche, die der Urheber unter CC0 freigegeben hat.
 Bearbeitung: alle Bilder wurden quadratisch zugeschnitten, auf 840x840 px verkleinert und Metadaten entfernt.
 Die Bilder stehen nicht unter der Lizenz des Programmcodes. Andere Lizenzen (CC BY, CC BY-SA, CC BY-NC, ohne Angabe) werden nicht verwendet.
 
@@ -1341,4 +1342,949 @@ dunkelgruene-japan-segge-carex-morrowii-variegata--foto1-840sq.jpg
 dunkelgruene-japan-segge-carex-morrowii-variegata--foto2-840sq.jpg
   Quelle: eigenes Foto
   Urheber: EST2374 (Projektinhaber)
+  Lizenz: CC0
+
+europaeischer-buchsbaum-buxus-sempervirens--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Adi_%C5%9Fim%C5%9Fir.JPG
+  Urheber: Karduelis
+  Lizenz: Public domain
+
+spitz-ahorn-acer-platanoides--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20151214Acer_platanoides2.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+haenge-birke-betula-pendula--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:A_birche_in_a_grove_in_the_peat_F%C3%B6chtelo%C3%ABrveen,_North-Netherlands,_spring_2012..jpg
+  Urheber: Fons Heijnsbroek
+  Lizenz: CC0
+
+haenge-birke-betula-pendula--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:A_close-up_view_of_a_grove_of_small_birches_trees_on_the_peat_soil_of_F%C3%B6chtelo%C3%ABrveen;_The_North-Netherlands.jpg
+  Urheber: Fons Heijnsbroek
+  Lizenz: CC0
+
+rote-rosskastanie-aesculus-x-carnea--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Aesculus_hippocastanum_Paris_Pink_1.jpg
+  Urheber: Awinch1001
+  Lizenz: CC0
+
+rote-rosskastanie-aesculus-x-carnea--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20200505Aesculus_%C3%97_carnea1.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+chinesischer-goetterbaum-ailanthus-altissima--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20180921Ailanthus_altissima.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+bartblume-caryopteris-x-clandonensis--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Caryopterisclandonensis.jpg
+  Urheber: Stickpen
+  Lizenz: Public domain
+
+bartblume-caryopteris-x-clandonensis--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Caryopteris_clandonensis.jpg
+  Urheber: Simone
+  Lizenz: Public domain
+
+gewoehnlicher-trompetenbaum-catalpa-bignonioides--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Catalpa_bignonioides_-_VanDusen_Botanical_Garden_-_Vancouver,_BC_-_DSC06835.jpg
+  Urheber: Daderot
+  Lizenz: CC0
+
+gewoehnlicher-trompetenbaum-catalpa-bignonioides--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Catalpa_bignonioides_Walt_Stockholm_Karlaplan_2006-07-19.jpg
+  Urheber: Abbi
+  Lizenz: Public domain
+
+edel-kastanie-castanea-sativa--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Castanea_sativa_-_Sheffield_Park_and_Garden_-_East_Sussex,_England_-_DSC05552.jpg
+  Urheber: Daderot
+  Lizenz: CC0
+
+clematis-clematis-in-sorten--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Clematis_(46422196185).jpg
+  Urheber: Cindy Gustafson
+  Lizenz: Public domain
+
+sibirischer-hartriegel-cornus-alba-sibirica--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20150814Cornus_alba.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+sibirischer-hartriegel-cornus-alba-sibirica--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20151225Cornus_alba1.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+chinesischer-blumen-hartriegel-cornus-kousa-var-chinensis--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Cornus_kousa_chinensis_A.jpg
+  Urheber: Wouter Hagens
+  Lizenz: Public domain
+
+kornelkirsche-cornus-mas--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20181117Cornus_mas4.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+echter-rot-dorn-crataegus-laevigata-pauls-scarlet--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Aub%C3%A9pine_Fruits_20.jpg
+  Urheber: René Hourdry
+  Lizenz: CC0
+
+kriechender-spindelstrauch-euonymus-fortunei-var-radicans--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Euonymus_fortunei_4.JPG
+  Urheber: Qwert1234
+  Lizenz: Public domain
+
+schmalblaettrige-oelweide-elaeagnus-angustifolia--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20200918Elaeagnus_angustifolia2.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+europaeischer-perueckenstrauch-cotinus-coggygria--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/405801252
+  Urheber: Llydia
+  Lizenz: CC0
+
+gefuellte-deutzie-deutzia-scabra-plena--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/162977189
+  Urheber: Ben Sims
+  Lizenz: CC0
+
+scheinquitte-chaenomeles-x-superba--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/117768997
+  Urheber: Liubov Ilminska
+  Lizenz: CC0
+
+scheinquitte-chaenomeles-x-superba--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/25327015
+  Urheber: Rachel Webster
+  Lizenz: CC0
+
+gewoehnliche-blumen-esche-fraxinus-ornus--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/339074789
+  Urheber: Mirko Ubović
+  Lizenz: CC0
+
+chinesische-zaubernuss-hamamelis-mollis--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:An_image_of_witch_hazel_flowers._(54e3b44f-8c42-47d8-8d2e-64dfe8de218f).jpg
+  Urheber: NPS
+  Lizenz: Public domain
+
+chinesische-zaubernuss-hamamelis-mollis--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Witch_hazel_blossom_in_winter.jpg
+  Urheber: DoristheExplorist
+  Lizenz: CC0
+
+rispiger-blasenbaum-koelreuteria-paniculata--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Koelreuteria_paniculata_vruchten.jpg
+  Urheber: Homoarborea
+  Lizenz: CC0
+
+rispiger-blasenbaum-koelreuteria-paniculata--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Koelreuteria_paniculata_(2).jpg
+  Urheber: Homoarborea
+  Lizenz: CC0
+
+kolkwitzie-kolkwitzia-amabilis--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Bad_Homburg,_Kurpark,_Kolkwitzia_amabilis.JPG
+  Urheber: Karsten Ratzke
+  Lizenz: CC0
+
+amerikanischer-amberbaum-liquidambar-styraciflua--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:HomeGrownSweetGumTree.JPG
+  Urheber: unbekannt
+  Lizenz: CC0
+
+amerikanischer-tulpenbaum-liriodendron-tulipifera--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Liriodendron_tulipifera_%27Integrifolium%27_(2).jpg
+  Urheber: Homoarborea
+  Lizenz: CC0
+
+bauern-hortensie-hydrangea-macrophylla--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/166544776
+  Urheber: Daniel Das
+  Lizenz: CC0
+
+bauern-hortensie-hydrangea-macrophylla--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/31603434
+  Urheber: sm12345
+  Lizenz: CC0
+
+gewoehnlicher-pfeifenstrauch-philadelphus-coronarius--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Philadelphus_coronarius.jpg
+  Urheber: No machine-readable author provided. Rainer Bielefeld assumed (based on copyright claims).
+  Lizenz: Public domain
+
+schneeball-blasenspiere-physocarpus-opulifolius--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20190616Physocarpus_opulifolius1.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+saeulen-pappel-populus-nigra-italica--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Golden_poplars_at_Otematata_Wetlands,_Lake_Aviemore.jpg
+  Urheber: Pseudopanax at English Wikipedia
+  Lizenz: Public domain
+
+eisenbaum-parrotia-persica--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/169896299
+  Urheber: anneleen_kool
+  Lizenz: CC0
+
+zitter-pappel-populus-tremula--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20150309Populus_tremula01.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+gewoehnliche-traubenkirsche-prunus-padus--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B2%D1%96%D1%82_%D1%87%D0%B5%D1%80%D0%B5%D0%BC%D1%88%D0%B8%D0%BD%D0%B8_%D0%BD%D0%B0_%D1%82%D0%BB%D1%96_%D1%86%D0%B5%D0%B3%D0%BB%D1%8F%D0%BD%D0%BE%D1%97_%D1%81%D1%82%D1%96%D0%BD%D0%B8.jpg
+  Urheber: Роман Рябенко
+  Lizenz: CC0
+
+immergruenes-geissblatt-lonicera-henryi--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/130742826
+  Urheber: 古淑玲
+  Lizenz: CC0
+
+stern-magnolie-magnolia-stellata--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/152248942
+  Urheber: Chuck Wilson
+  Lizenz: CC0
+
+vielbluetiger-apfel-malus-floribunda--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/274750805
+  Urheber: TC
+  Lizenz: CC0
+
+stein-weichsel-prunus-mahaleb--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Flors_de_prunus_mahaleb.JPG
+  Urheber: Victor M. Vicente Selvas
+  Lizenz: Public domain
+
+mandelbaeumchen-prunus-triloba--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Botanical_Garden_of_Brussels_-_Brussels,_Belgium_-_DSC06876.jpg
+  Urheber: Daderot
+  Lizenz: CC0
+
+japanische-skimmie-skimmia-japonica--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Skimmia_japonica11120.JPG
+  Urheber: I.Sáček, senior
+  Lizenz: CC0
+
+chinesische-wild-birne-pyrus-calleryana-chanticleer--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:202101_pear_tree_bw.jpg
+  Urheber: Shi Annan
+  Lizenz: CC0
+
+japanischer-spierstrauch-spiraea-japonica--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Peque%C3%B1a_caminata_en_Aldrans_15.jpg
+  Urheber: Álvaro de la Paz Franco
+  Lizenz: CC0
+
+purpur-weide-salix-purpurea--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20150312Salix_purpurea2.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+gewoehnliche-robinie-robinia-pseudoacacia--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/244618888
+  Urheber: Camille Boucher
+  Lizenz: CC0
+
+sommer-linde-tilia-platyphyllos--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/403236302
+  Urheber: Mirko Ubović
+  Lizenz: CC0
+
+rosa-fruehlings-tamariske-tamarix-parviflora--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/345530526
+  Urheber: Alex Heyman
+  Lizenz: CC0
+
+niedrige-purpurbeere-symphoricarpos-x-chenaultii-hancock--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/235895992
+  Urheber: Stephen James McWilliam
+  Lizenz: CC0
+
+chinesischer-blauregen-wisteria-sinensis--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Wisteria_bonsai_in_bloom,_Bonsai_Terrace,_Portland_Japanese_Garden.jpg
+  Urheber: Z3lvs
+  Lizenz: CC0
+
+weymouths-kiefer-pinus-strobus--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Bald_eagle_on_the_shore_of_Lake_James._Lake_James,_May_2010_(4904717701).jpg
+  Urheber: U.S. Fish and Wildlife Service Southeast Region
+  Lizenz: Public domain
+
+urweltmammutbaum-metasequoia-glyptostroboides--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/164464378
+  Urheber: andrew2285
+  Lizenz: CC0
+
+saeulen-eibe-taxus-baccata-fastigiata--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/334881261
+  Urheber: Stephen James McWilliam
+  Lizenz: CC0
+
+kanadische-hemlocktanne-tsuga-canadensis--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/18843594
+  Urheber: agbelliveau
+  Lizenz: CC0
+
+blauer-kriech-wacholder-juniperus-horizontalis-glauca--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/291364339
+  Urheber: Nathan Piechocki
+  Lizenz: CC0
+
+douglasie-pseudotsuga-menziesii--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/22156714
+  Urheber: Randal
+  Lizenz: CC0
+
+berg-mammutbaum-sequoiadendron-giganteum--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/183037912
+  Urheber: Irene
+  Lizenz: CC0
+
+kultur-stachelbeere-ribes-uva-crispa--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20140326Ribes_uva-crispa02.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+wald-geissbart-aruncus-dioicus--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Aruncus_dioicus_2016_G1.jpg
+  Urheber: George Chernilevsky
+  Lizenz: Public domain
+
+blaukissen-aubrieta-x-cultorum--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Aubrieta_royal_blue.jpg
+  Urheber: No machine-readable author provided. Tepeyac assumed (based on copyright claims).
+  Lizenz: Public domain
+
+grossblaettriges-kaukasus-vergissmeinnicht-brunnera-macrophylla--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Brunnera_macrophylla,_2022-04-23,_Bird_Park,_02.jpg
+  Urheber: Cbaile19
+  Lizenz: CC0
+
+karpaten-glockenblume-campanula-carpatica--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Campanula_carpatica,_Vy%C5%A1n%C3%BD_Slavkov,_2025-08-17.jpg
+  Urheber: Dušan Kreheľ
+  Lizenz: CC0
+
+knaeuel-glockenblume-campanula-glomerata--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Burgfelden08.jpg
+  Urheber: Ziegler175
+  Lizenz: CC0
+
+rotlaubiger-kriechender-guensel-ajuga-reptans-atropurpurea--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/216931019
+  Urheber: Charlie O'Brien
+  Lizenz: CC0
+
+japanische-herbst-anemone-anemone-hupehensis-var-japonica--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Anemone,_Japanese_(24668437464).jpg
+  Urheber: Bernard Spragg. NZ from Christchurch, New Zealand
+  Lizenz: CC0
+
+raublatt-aster-aster-novae-angliae--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/184861115
+  Urheber: Glenn Berry
+  Lizenz: CC0
+
+glattblatt-aster-aster-novi-belgii--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/240453851
+  Urheber: Guerric Haché
+  Lizenz: CC0
+
+garten-chrysantheme-chrysanthemum-x-grandiflorum--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Chrysanthemum_%C3%97grandiflorum_flower.jpg
+  Urheber: PushpaKhan
+  Lizenz: CC0
+
+traenendes-herz-dicentra-spectabilis--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/196663527
+  Urheber: Thierry Arbault
+  Lizenz: CC0
+
+maigloeckchen-convallaria-majalis--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/220334147
+  Urheber: irenemacaulay_
+  Lizenz: CC0
+
+grossbluetige-elfenblume-epimedium-grandiflorum--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/75238736
+  Urheber: Elle Dee Eff
+  Lizenz: CC0
+
+feinstrahl-erigeron-in-sorten--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Bee_on_the_wild_flower.jpg
+  Urheber: Rahul Mahasamund
+  Lizenz: CC0
+
+silber-hornkraut-cerastium-biebersteinii--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/86442095
+  Urheber: Алексей Ябс
+  Lizenz: CC0
+
+silber-hornkraut-cerastium-biebersteinii--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/60095196
+  Urheber: Алексей Ябс
+  Lizenz: CC0
+
+heide-nelke-dianthus-deltoides--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/294624663
+  Urheber: Mirko Ubović
+  Lizenz: CC0
+
+sonnenbraut-helenium-in-sorten--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Helenium_campestre.jpg
+  Urheber: John Kees
+  Lizenz: CC0
+
+sonnenroeschen-helianthemum-in-sorten--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/320298205
+  Urheber: Mati Mántaras
+  Lizenz: CC0
+
+taglilie-hemerocallis-in-sorten--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Orange_daylily_among_green_leaves_in_a_community_garden_on_Beacon_Hill,_Seattle.jpg
+  Urheber: Z3lvs
+  Lizenz: CC0
+
+funkie-hosta-in-sorten--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Hosta_Pauls_Glory.jpg
+  Urheber: Hardyplants
+  Lizenz: CC0
+
+vielfarbige-wolfsmilch-euphorbia-epithymoides--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/207517051
+  Urheber: Piermario Maculan
+  Lizenz: CC0
+
+echtes-maedesuess-filipendula-ulmaria--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/14683924
+  Urheber: Anthony O'Leary
+  Lizenz: CC0
+
+blutroter-storchschnabel-geranium-sanguineum--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/121316924
+  Urheber: Rachel Webster
+  Lizenz: CC0
+
+echte-nelkenwurz-geum-urbanum--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/184737378
+  Urheber: Sim Elliott
+  Lizenz: CC0
+
+purpurgloeckchen-heuchera-x-brizoides--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/26807915
+  Urheber: Alex Heyman
+  Lizenz: CC0
+
+garten-margerite-leucanthemum-x-superbum--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Fleur30.jpg
+  Urheber: unbekannt
+  Lizenz: Public domain
+
+gewoehnliche-goldnessel-lamium-galeobdolon--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/81918813
+  Urheber: Olsza Borys
+  Lizenz: CC0
+
+vielblaettrige-lupine-lupinus-polyphyllus--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Lupine_(48790436153).jpg
+  Urheber: Cindy Gustafson
+  Lizenz: Public domain
+
+blut-weiderich-lythrum-salicaria--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20230704Lythrum_salicaria1.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+goldfelberich-lysimachia-punctata--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/293045532
+  Urheber: Erin Springinotic
+  Lizenz: CC0
+
+immergruene-schleifenblume-iberis-sempervirens--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/279151096
+  Urheber: John Williams
+  Lizenz: CC0
+
+sibirische-schwertlilie-iris-sibirica--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/249011754
+  Urheber: Татьяна Горбушина
+  Lizenz: CC0
+
+tuerkischer-mohn-papaver-orientale--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Pink_poppy_beside_a_large_veined_leaf_in_a_community_garden_on_Beacon_Hill,_Seattle.jpg
+  Urheber: Z3lvs
+  Lizenz: CC0
+
+bauerngarten-pfingstrose-paeonia-officinalis--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Red_peony_in_bloom,_Lan_Su_Chinese_Garden.jpg
+  Urheber: Z3lvs
+  Lizenz: CC0
+
+polster-phlox-phlox-subulata--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Description_needed._(26749991162).jpg
+  Urheber: cotterillmike
+  Lizenz: CC0
+
+missouri-nachtkerze-oenothera-macrocarpa--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/347693685
+  Urheber: Piotr
+  Lizenz: CC0
+
+garten-phlox-phlox-paniculata--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/175258611
+  Urheber: scott_young
+  Lizenz: CC0
+
+grossgeflecktes-lungenkraut-pulmonaria-saccharata--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D0%B4%D1%83%D0%BD%D0%B8%D1%86%D0%B0_%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%BD%D0%B0%D1%8F_2026-06-12_15-31-24_%D0%A1%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D0%B2.jpg
+  Urheber: ИринаЯ
+  Lizenz: CC0
+
+echter-salomonsiegel-polygonatum-odoratum--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20140523Polygonatum_odoratum2.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+deutsche-schwertlilie-iris-x-germanica--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/210399650
+  Urheber: Gabriel Dixon
+  Lizenz: CC0
+
+katzenminze-nepeta-x-faassenii--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Kocimi%C4%99tka_(nepeta)_w_czasie_kwitnienia_01.jpg
+  Urheber: Zbigniew Czernik
+  Lizenz: CC0
+
+purpur-fetthenne-sedum-telephium--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:A_showy_stonecrop_with_red_tinges.jpg
+  Urheber: Terry.grignon
+  Lizenz: CC0
+
+hauswurz-sempervivum-in-sorten--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Joubarbe_31.jpg
+  Urheber: René Hourdry
+  Lizenz: CC0
+
+gewoehnliche-kuhschelle-pulsatilla-vulgaris--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/191177055
+  Urheber: Thierry Arbault
+  Lizenz: CC0
+
+goldrute-solidago-in-sorten--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Nature_of_Latvia_DSCF4840_-_Flickr_-_davispuh.jpg
+  Urheber: Dāvis Mosāns from Salaspils, Latvia
+  Lizenz: CC0
+
+steppen-salbei-salvia-nemorosa--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/232000420
+  Urheber: Евгения
+  Lizenz: CC0
+
+rispen-steinbrech-saxifraga-paniculata--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/402064992
+  Urheber: Jack Gelinas
+  Lizenz: CC0
+
+kastanienblaettriges-schaublatt-rodgersia-aesculifolia--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/367995141
+  Urheber: tuirnee
+  Lizenz: CC0
+
+garten-krokus-crocus-vernus--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Croco_violetto.jpg
+  Urheber: Amici delle Cose Semplici
+  Lizenz: Public domain
+
+kaiserkrone-fritillaria-imperialis--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Flora_K%C3%B6ln_-_6317.jpg
+  Urheber: Slick
+  Lizenz: CC0
+
+kleiner-winterling-eranthis-hyemalis--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/269551953
+  Urheber: Stari Plativky
+  Lizenz: CC0
+
+kleines-schneegloeckchen-galanthus-nivalis--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20220401_152424_Galanthus_nivalis_L.jpg
+  Urheber: Sdjurovic
+  Lizenz: CC0
+
+europaeische-trollblume-trollius-europaeus--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/367678328
+  Urheber: Mirko Ubović
+  Lizenz: CC0
+
+niederliegender-ehrenpreis-veronica-prostrata--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/63883728
+  Urheber: Силаева Татьяна Борисовна
+  Lizenz: CC0
+
+dreiblaettrige-waldsteinie-waldsteinia-ternata--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/22873828
+  Urheber: mister_bumble
+  Lizenz: CC0
+
+lilie-lilium-in-sorten--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/27402767
+  Urheber: Tom Erler
+  Lizenz: CC0
+
+hirschzunge-asplenium-scolopendrium--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:2020107Asplenium_scolopendrium1.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+maerzenbecher-leucojum-vernum--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/195471821
+  Urheber: Thierry Arbault
+  Lizenz: CC0
+
+kleine-traubenhyazinthe-muscari-botryoides--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Hyacinth_(148914049).jpeg
+  Urheber: Yılmaz Kilim
+  Lizenz: CC0
+
+garten-sandrohr-calamagrostis-x-acutiflora-karl-foerster--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/240745403
+  Urheber: andrew2285
+  Lizenz: CC0
+
+sibirischer-blaustern-scilla-siberica--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/266704302
+  Urheber: T. Middleton
+  Lizenz: CC0
+
+wald-hainsimse-luzula-sylvatica--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Luzula_sylvatica_-_Bergianska_tr%C3%A4dg%C3%A5rden_-_Stockholm,_Sweden_-_DSC00552.JPG
+  Urheber: Daderot
+  Lizenz: CC0
+
+chinaschilf-miscanthus-sinensis--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Yangmingshan_National_Park,_Part_II_-_Yangmingshan5012.jpg
+  Urheber: lumoplank
+  Lizenz: CC0
+
+schwanenblume-butomus-umbellatus--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20170718Butomus_umbellatus7.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+lampenputzergras-pennisetum-alopecuroides--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/138442427
+  Urheber: askalotl
+  Lizenz: CC0
+
+sumpf-dotterblume-caltha-palustris--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Around_Harzbach_2020-03-13_28.jpg
+  Urheber: Leonhard Lenz
+  Lizenz: CC0
+
+gewoehnlicher-froschloeffel-alisma-plantago-aquatica--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Alisma_plantago-aquatica_Oulu,_Finland_28.06.2013.jpg
+  Urheber: Matti Virtala
+  Lizenz: CC0
+
+hohes-pampasgras-cortaderia-selloana--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/145021459
+  Urheber: Alan Weakley
+  Lizenz: CC0
+
+baerenfell-schwingel-festuca-gautieri--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/311127353
+  Urheber: dbgi
+  Lizenz: CC0
+
+sumpf-schwertlilie-iris-pseudacorus--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/116527459
+  Urheber: Liubov Ilminska
+  Lizenz: CC0
+
+gewoehnliches-schilfrohr-phragmites-australis--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:R%C3%B6hricht_bei_Studernheim_1.jpg
+  Urheber: Sciencia58
+  Lizenz: CC0
+
+schmalblaettriger-rohrkolben-typha-angustifolia--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Typha_angustifolia,_Corsica,_France_-_20100806.jpg
+  Urheber: Paulu.
+  Lizenz: Public domain
+
+leberbalsam-ageratum-houstonianum--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Ageratum.jpg
+  Urheber: Usmonov Gayrat
+  Lizenz: CC0
+
+gewoehnlicher-tannenwedel-hippuris-vulgaris--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/149815772
+  Urheber: Игорь Загребин
+  Lizenz: CC0
+
+garten-loewenmaeulchen-antirrhinum-majus--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Antirrhinum_majus,_Potomac_appleblossom,_1.jpg
+  Urheber: Zythème
+  Lizenz: CC0
+
+gewoehnliches-pfeilkraut-sagittaria-sagittifolia--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/127838203
+  Urheber: Denis A
+  Lizenz: CC0
+
+gewoehnliche-teichsimse-schoenoplectus-lacustris--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20150616Schoenoplectus_lacustris2.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+gazanie-gazania-rigens--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Gazania_amarilla.jpg
+  Urheber: Dalacuel
+  Lizenz: CC0
+
+gewoehnliche-sonnenblume-helianthus-annuus--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:A_large,_yellow_sunflower_in_bloom._(9a606a64-25de-4265-82a8-f608642bf6d3).JPG
+  Urheber: NPS
+  Lizenz: Public domain
+
+fleissiges-lieschen-impatiens-walleriana--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Family_of_Sergeant_Major_Robert_Moore,_Head_Drum_Major_of_the_United_States_Army_Ceremonial_Band,_lays_a_wreath_at_the_Tomb_of_the_Unknown_Soldier_in_Arlington_National_Cemetery,_Virginia_on_June_23,_2025_-_6.jpg
+  Urheber: usarmyband
+  Lizenz: Public domain
+
+maennertreu-lobelia-erinus--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Lobelia_erinus_%27Cambridge_Blue%27_in_the_Jardin_botanique_Roger-Van_den_Hende.jpg
+  Urheber: Wilfredo Rodríguez (Wilfredor)
+  Lizenz: CC0
+
+duftsteinrich-lobularia-maritima--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Alyssum_maritimum_(Lobularia_maritima).jpg
+  Urheber: PinguinoH21
+  Lizenz: CC0
+
+haengende-pelargonie-pelargonium-peltatum--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:G%C3%A9ranium_lierre_(29246737117).jpg
+  Urheber: Sylvie burr
+  Lizenz: CC0
+
+zonal-pelargonie-pelargonium-zonale--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Flor_pelargonium_zonale_en_PUCP_(Lima,_Per%C3%BA,_2025).jpg
+  Urheber: Kirari.ed
+  Lizenz: CC0
+
+garten-ringelblume-calendula-officinalis--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/104893062
+  Urheber: rockybajada
+  Lizenz: CC0
+
+fiederblaettrige-schmuckblume-cosmos-bipinnatus--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/251000062
+  Urheber: Max Y
+  Lizenz: CC0
+
+knollenbegonie-begonia-x-tuberhybrida--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/336686528
+  Urheber: Agnes Trekker
+  Lizenz: CC0
+
+einjaehriger-sonnenhut-rudbeckia-hirta--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:2_Pollinator_Garden_at_Gavins_Point_NFH_(50109143137).jpg
+  Urheber: USFWS Mountain-Prairie
+  Lizenz: Public domain
+
+garten-petunie-petunia-x-atkinsiana--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/207950960
+  Urheber: Liubov Ilminska
+  Lizenz: CC0
+
+niedrige-tagetes-tagetes-patula--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/263133090
+  Urheber: jack12347
+  Lizenz: CC0
+
+hohe-tagetes-tagetes-erecta--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/128779549
+  Urheber: Dishant Bhatt
+  Lizenz: CC0
+
+silber-greiskraut-senecio-cineraria--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/298647187
+  Urheber: Ben Holt
+  Lizenz: CC0
+
+zinnie-zinnia-elegans--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/332440132
+  Urheber: Vinicius Cerutti
+  Lizenz: CC0
+
+steife-verbene-verbena-rigida--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/78207948
+  Urheber: Becky Dill
+  Lizenz: CC0
+
+bougainvillie-bougainvillea-glabra--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Bougainville_at_la_tonelle.jpg
+  Urheber: Abxbay
+  Lizenz: CC0
+
+echte-feige-ficus-carica--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:FCaricaI.jpg
+  Urheber: עמית לונן
+  Lizenz: CC0
+
+schlafbaum-albizia-julibrissin--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/121301999
+  Urheber: georgiangent
+  Lizenz: CC0
+
+aukube-aucuba-japonica--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/190710331
+  Urheber: Stephen James McWilliam
+  Lizenz: CC0
+
+chinesische-kraeuselmyrte-lagerstroemia-indica--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/181794585
+  Urheber: Nonbinary-Naturalist
+  Lizenz: CC0
+
+lorbeer-laurus-nobilis--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/189497392
+  Urheber: andrew2285
+  Lizenz: CC0
+
+grosses-fensterblatt-monstera-deliciosa--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/292720740
+  Urheber: Peter de Lange
+  Lizenz: CC0
+
+banane-musa-acuminata--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/82001027
+  Urheber: seanmegh
+  Lizenz: CC0
+
+riesen-palmlilie-yucca-elephantipes--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:General_view_-_San_Francisco_Botanical_Garden_-_DSC09775.JPG
+  Urheber: Daderot
+  Lizenz: CC0
+
+granatapfel-punica-granatum--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/78384829
+  Urheber: Lisa Ferrel
+  Lizenz: CC0
+
+beifussblaettriges-taubenkraut-ambrosia-artemisiifolia--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Ambrosia_artemisiifolia,_2021-08-15,_Seldom_Seen,_03.jpg
+  Urheber: Cbaile19
+  Lizenz: CC0
+
+oleander-nerium-oleander--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/91270303
+  Urheber: Haneesh K M
+  Lizenz: CC0
+
+gaensebluemchen-bellis-perennis--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20190319_Bellis_perennis_2.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+gewoehnliches-hirtentaeschel-capsella-bursa-pastoris--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20190319_Capsella_bursa-pastoris_1.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+acker-kratzdistel-cirsium-arvense--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Cirsium_arvense.jpg
+  Urheber: Nicolas Weghaupt
+  Lizenz: CC0
+
+chinesische-hanfpalme-trachycarpus-fortunei--inat1-840sq.jpg
+  Quelle: http://naturewatch.org.nz/observations/6031711
+  Urheber: Peter de Lange
+  Lizenz: CC0
+
+kleinbluetiges-knopfkraut-galinsoga-parviflora--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Galinsoga_parviflora,_2021-06-27,_Beechview,_01.jpg
+  Urheber: Cbaile19
+  Lizenz: CC0
+
+vergissmeinnicht-myosotis-sylvatica--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Woodland_Forget-me-not_(Myosotis_sylvatica).jpg
+  Urheber: Esaox
+  Lizenz: CC0
+
+grosser-sauerampfer-rumex-acetosa--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20150423Rumex_acetosa4.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+rot-klee-trifolium-pratense--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Red_clover_(Trifolium_pratense)_flower_heads,_Port_Hood,_Inverness_County,_Nova_Scotia.jpg
+  Urheber: Z3lvs
+  Lizenz: CC0
+
+spitz-wegerich-plantago-lanceolata--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/82960623
+  Urheber: Светлана Царахова
+  Lizenz: CC0
+
+huflattich-tussilago-farfara--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20220303Tussilago_farfara2.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+riesen-baerenklau-heracleum-mantegazzianum--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/221608423
+  Urheber: Alison Westwood
+  Lizenz: CC0
+
+acker-vogelknoeterich-polygonum-aviculare--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/180025820
+  Urheber: Darius Regnier
+  Lizenz: CC0
+
+busch-windroeschen-anemone-nemorosa--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/113740764
+  Urheber: Radosław Puchałka
+  Lizenz: CC0
+
+wildes-alpenveilchen-cyclamen-purpurascens--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Cyclamen_purpurascens_ENBLA08.jpg
+  Urheber: Enrico Blasutto
+  Lizenz: CC0
+
+rundblaettriger-sonnentau-drosera-rotundifolia--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Drosera_rotundifolia_-_Round-Leaved_Sundew_07.jpg
+  Urheber: Jasper Shide
+  Lizenz: CC0
+
+gewoehnliche-schachblume-fritillaria-meleagris--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Fritillaria_meleagris_(aboom,_wet)_2018.jpg
+  Urheber: Martin Ehrensberger
+  Lizenz: CC0
+
+gewoehnliches-leberbluemchen-hepatica-nobilis--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Hepatica_nobilis(3).jpg
+  Urheber: Rwimmer
+  Lizenz: Public domain
+
+wilde-tulpe-tulipa-sylvestris--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/155034712
+  Urheber: Patrick Le Mao
+  Lizenz: CC0
+
+grosse-brennnessel-urtica-dioica--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/349799114
+  Urheber: Stephen James McWilliam
+  Lizenz: CC0
+
+fruehlings-adonisroeschen-adonis-vernalis--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/357178170
+  Urheber: Zoltán Stekkelpak
   Lizenz: CC0

@@ -28,7 +28,7 @@ Hallo hier ist Jakob
 
 ## Bilder
 
-- `public/pflanzen-bilder/wiki/` – Bilder von Wikimedia Commons – ausschließlich
+- `public/pflanzen-bilder/wiki/` – Bilder von Wikimedia Commons und iNaturalist – ausschließlich
   gemeinfrei (CC0 oder Public Domain), dazu eigene Fotos (`--foto`), ebenfalls unter CC0. Urheber, Quelle und Lizenz jedes Bildes stehen in
   [`QUELLEN.txt`](public/pflanzen-bilder/wiki/QUELLEN.txt). Die Bilder wurden zugeschnitten und verkleinert.
   Sie stehen **nicht** unter der Lizenz des Codes, sondern unter ihrer jeweiligen Lizenz.

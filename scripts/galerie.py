@@ -46,6 +46,11 @@ out = [
     "> Diese Seite wird nicht automatisch aktualisiert. Nach Änderungen neu erzeugen mit `python3 scripts/galerie.py`.",
     "",
 ]
+missing = [(grp, b, d) for grp, b, d, key in plants if key not in files_by_key]
+if missing:
+    out += [f"## Noch ohne Bild ({len(missing)})", "",
+            "Für diese Pflanzen gibt es noch kein Bild (bisher gesucht: Wikimedia Commons und iNaturalist, nur CC0/Public Domain).", ""]
+    out += [f"- {d} – *{b}* ({grp})" for grp, b, d in missing] + [""]
 last = None
 for grp, b, d, key in plants:
     files = files_by_key.pop(key, [])
