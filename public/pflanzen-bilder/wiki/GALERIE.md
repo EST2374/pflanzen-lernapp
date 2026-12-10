@@ -1,16 +1,10 @@
 # Bildergalerie
 
-391 Pflanzen · 1513 Bilder. Klick auf ein Bild öffnet die Datei – dort kannst du sie über **⋯ → Delete file** löschen oder über den Stift umbenennen. Anleitung: [BILDER.md](BILDER.md).
+391 Pflanzen · 1517 Bilder. Klick auf ein Bild öffnet die Datei – dort kannst du sie über **⋯ → Delete file** löschen oder über den Stift umbenennen. Anleitung: [BILDER.md](BILDER.md).
 
 ❄️ = nur Winterprüfung · ☀️ = nur Sommerprüfung · ohne Zeichen = beide · Tipp: mit **Strg+F** nach einer Pflanze suchen.
 
 > Diese Seite wird nicht automatisch aktualisiert. Nach Änderungen neu erzeugen mit `python3 scripts/galerie.py`.
-
-## Noch ohne Bild (1)
-
-Für diese Pflanzen gibt es noch kein Bild (bisher gesucht: Wikimedia Commons und iNaturalist, CC0/Public Domain sowie CC BY/BY-SA).
-
-- Forrests Rhododendron – *Rhododendron forrestii Repens-Grp.* (Laubgehölze)
 
 ## Laubgehölze
 
@@ -1022,9 +1016,14 @@ Für diese Pflanzen gibt es noch kein Bild (bisher gesucht: Wikimedia Commons un
 <td align="center" valign="top"><a href="catawba-rhododendron-rhododendron-catawbiense--inat2-840sq.jpg"><img src="catawba-rhododendron-rhododendron-catawbiense--inat2-840sq.jpg" width="150" alt="Catawba-Rhododendron"></a><br><sub>CC0 · <a href="https://www.inaturalist.org/observations/119084553">Quelle</a></sub></td>
 </tr></table>
 
-### Forrests Rhododendron – *Rhododendron forrestii Repens-Grp.* (0)
+### Forrests Rhododendron – *Rhododendron forrestii Repens-Grp.* (4)
 
-⚠️ noch kein Bild
+<table><tr>
+<td align="center" valign="top"><a href="forrests-rhododendron-rhododendron-forrestii-repens-grp--wiki1-840sq.jpg"><img src="forrests-rhododendron-rhododendron-forrestii-repens-grp--wiki1-840sq.jpg" width="150" alt="Forrests Rhododendron"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Rhododendron_forrestii_-_VanDusen_Botanical_Garden_-_Vancouver,_BC_-_DSC07311.jpg">Quelle</a></sub></td>
+<td align="center" valign="top"><a href="forrests-rhododendron-rhododendron-forrestii-repens-grp--wiki2-840sq.jpg"><img src="forrests-rhododendron-rhododendron-forrestii-repens-grp--wiki2-840sq.jpg" width="150" alt="Forrests Rhododendron"></a><br><sub>CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Rhododendron_repens_%27Bad_Eilsen%27_J1.JPG">Quelle</a></sub></td>
+<td align="center" valign="top"><a href="forrests-rhododendron-rhododendron-forrestii-repens-grp--wiki3-840sq.jpg"><img src="forrests-rhododendron-rhododendron-forrestii-repens-grp--wiki3-840sq.jpg" width="150" alt="Forrests Rhododendron"></a><br><sub>CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Rhododendron_repens_%27Bad_Eilsen%27_J2.JPG">Quelle</a></sub></td>
+<td align="center" valign="top"><a href="forrests-rhododendron-rhododendron-forrestii-repens-grp--wiki4-840sq.jpg"><img src="forrests-rhododendron-rhododendron-forrestii-repens-grp--wiki4-840sq.jpg" width="150" alt="Forrests Rhododendron"></a><br><sub>CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Rhododendron_repens_%27Bengal%27.jpg">Quelle</a></sub></td>
+</tr></table>
 
 ### Japanische Azalee – *Rhododendron molle subsp. japonicum* (4)
 
