@@ -36,6 +36,6 @@ In der App unter **Liste** stehen alle Bilder je Pflanze. Ein Bild, das dort nir
 
 ## Bitte beachten
 
-- **Urheberrecht:** Die Seite ist öffentlich. Nur eigene Fotos oder Bilder mit der Lizenz **CC0** oder **Public Domain** verwenden (z. B. von Wikimedia Commons oder CC0-Fotos von iNaturalist) – keine CC BY, CC BY-SA, CC BY-NC oder Bilder ohne Lizenzangabe. Urheber, Quelle und Lizenz in `QUELLEN.txt` nachtragen. Keine doppelten Bilder (gleiche Datei unter anderem Namen).
+- **Urheberrecht:** Die Seite ist öffentlich. Nur eigene Fotos oder frei nutzbare Bilder verwenden (z. B. von Wikimedia Commons oder iNaturalist): bevorzugt **CC0** oder **Public Domain**, wenn es keins gibt auch **CC BY** oder **CC BY-SA** – keine CC BY-NC, CC BY-ND oder Bilder ohne Lizenzangabe. Urheber, Quelle und Lizenz in `QUELLEN.txt` nachtragen. Keine doppelten Bilder (gleiche Datei unter anderem Namen).
 - **Größe:** möglichst unter ca. 500 KB (z. B. 1200 px breit), sonst lädt die App auf dem Handy langsam.
 - **Format:** `.jpg`, `.png` oder `.webp`.

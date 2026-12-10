@@ -1,8 +1,9 @@
-Bilder von Wikimedia Commons (https://commons.wikimedia.org), ausschließlich gemeinfrei (CC0 oder Public Domain).
+Bilder von Wikimedia Commons (https://commons.wikimedia.org), vorrangig gemeinfrei (CC0 oder Public Domain).
 Zusätzlich eigene Fotos des Projektinhabers (Dateien mit --foto, Quelle: eigenes Foto), vom Urheber unter CC0 freigegeben.
-Zusätzlich Fotos von iNaturalist (https://www.inaturalist.org, Dateien mit --inat), nur solche, die der Urheber unter CC0 freigegeben hat.
+Zusätzlich Fotos von iNaturalist (https://www.inaturalist.org, Dateien mit --inat).
+Wo kein gemeinfreies Bild zu finden war, werden Bilder unter CC BY oder CC BY-SA verwendet (Lizenz und Urheber je Datei unten). Die bearbeiteten Fassungen stehen unter derselben Lizenz wie das Original.
 Bearbeitung: alle Bilder wurden quadratisch zugeschnitten, auf 840x840 px verkleinert und Metadaten entfernt.
-Die Bilder stehen nicht unter der Lizenz des Programmcodes. Andere Lizenzen (CC BY, CC BY-SA, CC BY-NC, ohne Angabe) werden nicht verwendet.
+Die Bilder stehen nicht unter der Lizenz des Programmcodes. Nicht verwendet werden CC BY-NC, CC BY-ND und Bilder ohne Lizenzangabe.
 
 gewoehnlicher-erbsenstrauch-caragana-arborescens--wiki3-840sq.jpg
   Quelle: https://commons.wikimedia.org/wiki/File:Caragana_arborescens_f006.jpg
@@ -2288,3 +2289,778 @@ fruehlings-adonisroeschen-adonis-vernalis--inat1-840sq.jpg
   Quelle: https://www.inaturalist.org/observations/357178170
   Urheber: Zoltán Stekkelpak
   Lizenz: CC0
+
+lydischer-ginster-genista-lydia--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Genista_lydia_1.jpg
+  Urheber: A. Barra
+  Lizenz: CC BY 3.0
+
+lydischer-ginster-genista-lydia--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/218352127
+  Urheber: Daniel Cahen
+  Lizenz: CC BY 4.0
+
+warzen-berberitze-berberis-verruculosa--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Atlas_roslin_pl_Berberys_gruczo%C5%82kowaty_2849_6462.jpg
+  Urheber: Joanna Boisse
+  Lizenz: CC BY-SA 4.0
+
+warzen-berberitze-berberis-verruculosa--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/76471516
+  Urheber: SK53
+  Lizenz: CC BY-SA 4.0
+
+immergruene-strauchmispel-cotoneaster-salicifolius-var-floccosus--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Cotoneaster_salicifolius_%27Gnom%27_kz01.jpg
+  Urheber: Krzysztof Ziarnek, Kenraiz
+  Lizenz: CC BY-SA 4.0
+
+immergruene-teppichmispel-cotoneaster-dammeri-major--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/365030289
+  Urheber: Michal Honskus
+  Lizenz: CC BY 4.0
+
+immergruene-teppichmispel-cotoneaster-dammeri-major--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Cotoneaster_dammeri_Major.jpg
+  Urheber: Abraham
+  Lizenz: CC BY-SA 4.0
+
+blut-buche-fagus-sylvatica-atropunicea--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Blutbuche-ND-OS-S_68.jpg
+  Urheber: Ilona Janzen
+  Lizenz: CC BY-SA 4.0
+
+amerikanische-gleditschie-gleditsia-triacanthos--inat1-840sq.jpg
+  Quelle: http://naturewatch.org.nz/observations/1195024
+  Urheber: Lisa Bennett
+  Lizenz: CC BY 4.0
+
+amerikanische-gleditschie-gleditsia-triacanthos--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/346693863
+  Urheber: Daniel Beevers
+  Lizenz: CC BY 4.0
+
+echter-roseneibisch-hibiscus-syriacus--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/96271170
+  Urheber: Ken Kneidel
+  Lizenz: CC0
+
+echter-roseneibisch-hibiscus-syriacus--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/225543177
+  Urheber: a_virginian
+  Lizenz: CC BY 4.0
+
+kletter-hortensie-hydrangea-anomala-subsp-petiolaris--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Hydrangea_July_2013-1.jpg
+  Urheber: Alvesgaspar
+  Lizenz: CC BY-SA 3.0
+
+kletter-hortensie-hydrangea-anomala-subsp-petiolaris--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/308655634
+  Urheber: 如此甚好
+  Lizenz: CC BY 4.0
+
+walnuss-juglans-regia--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/311020984
+  Urheber: Gianni Del Bufalo bygdb
+  Lizenz: CC BY 4.0
+
+walnuss-juglans-regia--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/401228638
+  Urheber: Jake Armstrong
+  Lizenz: CC BY 4.0
+
+echte-mehlbeere-sorbus-aria--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/168796489
+  Urheber: Robert H. Wardell
+  Lizenz: CC0
+
+echte-mehlbeere-sorbus-aria--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/401993389
+  Urheber: Mirko Ubović
+  Lizenz: CC0
+
+chinesischer-blauglockenbaum-paulownia-tomentosa--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:(ms)_Paulownia_tomentosa_7.jpg
+  Urheber: Hladac
+  Lizenz: CC BY-SA 4.0
+
+chinesischer-blauglockenbaum-paulownia-tomentosa--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:(ms)_Paulownia_tomentosa_1.jpg
+  Urheber: Hladac
+  Lizenz: CC BY-SA 4.0
+
+gewoehnlicher-faerber-ginster-genista-tinctoria--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/126547770
+  Urheber: Johan Kjær Prehn
+  Lizenz: CC BY 4.0
+
+gewoehnlicher-faerber-ginster-genista-tinctoria--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/128118736
+  Urheber: Tom Norton
+  Lizenz: CC BY 4.0
+
+alpen-johannisbeere-ribes-alpinum--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/232554685
+  Urheber: Ilkka Kaita-aho
+  Lizenz: CC0
+
+alpen-johannisbeere-ribes-alpinum--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Ribes_alpinum_2016-04-19_7874.JPG
+  Urheber: Salicyna
+  Lizenz: CC BY-SA 4.0
+
+braut-spierstrauch-spiraea-x-arguta--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Alpenforum_Bern_2018_Pflanzen_37.jpg
+  Urheber: Burkhard Mücke
+  Lizenz: CC BY-SA 4.0
+
+braut-spierstrauch-spiraea-x-arguta--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Alpenforum_Bern_2018_Pflanzen_36.jpg
+  Urheber: Burkhard Mücke
+  Lizenz: CC BY-SA 4.0
+
+belgischer-spierstrauch-spiraea-x-vanhouttei--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Ab_plant_1777.jpg
+  Urheber: Andrey Butko
+  Lizenz: CC BY-SA 3.0
+
+belgischer-spierstrauch-spiraea-x-vanhouttei--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Ab_plant_1780.jpg
+  Urheber: Andrey Butko
+  Lizenz: CC BY-SA 3.0
+
+chinesischer-flieder-syringa-x-chinensis--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Syringa_chinensis_Saugeana_2016-05-17_0110.jpg
+  Urheber: Salicyna
+  Lizenz: CC BY-SA 4.0
+
+chinesischer-flieder-syringa-x-chinensis--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/162832029
+  Urheber: Oleksandr Shynder
+  Lizenz: CC BY 4.0
+
+feld-ulme-ulmus-minor--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/89338896
+  Urheber: Aljaž
+  Lizenz: CC BY 4.0
+
+feld-ulme-ulmus-minor--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/135891191
+  Urheber: Eleftherios Katsillis
+  Lizenz: CC BY 4.0
+
+duftender-schneeball-viburnum-farreri--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/336569668
+  Urheber: Owen and Carol Fawcett.
+  Lizenz: CC BY 4.0
+
+duftender-schneeball-viburnum-farreri--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/412201601
+  Urheber: Nick Butcher
+  Lizenz: CC BY 4.0
+
+wolliger-schneeball-viburnum-lantana--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/288180192
+  Urheber: Laurent Kloetzer
+  Lizenz: CC0
+
+wolliger-schneeball-viburnum-lantana--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/162012114
+  Urheber: Igor Balashov
+  Lizenz: CC BY 4.0
+
+gefuellter-schneeball-viburnum-opulus-roseum--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:2024.05.19_2nd_Krywi%C4%8Dki_Lane_8_Tsna_Minsk_Belarus.jpg
+  Urheber: Tatiana Markina
+  Lizenz: CC BY-SA 4.0
+
+silber-linde-tilia-tomentosa--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20130820Tilia_tomentosa6.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+silber-linde-tilia-tomentosa--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20130719Tilia_tomentosa1.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+berg-ulme-ulmus-glabra--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20140407Ulmus_glabra2.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+berg-ulme-ulmus-glabra--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20140320Ulmus_glabra.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+irischer-saeulen-wacholder-juniperus-communis-hibernica--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/259089618
+  Urheber: zebedeugalinha
+  Lizenz: CC BY 4.0
+
+schirm-kiefer-pinus-pinea--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/308239777
+  Urheber: zebedeugalinha
+  Lizenz: CC BY 4.0
+
+schirm-kiefer-pinus-pinea--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/338239734
+  Urheber: zebedeugalinha
+  Lizenz: CC BY 4.0
+
+abendlaendischer-lebensbaum-thuja-occidentalis--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/245716430
+  Urheber: Tom Norton
+  Lizenz: CC BY 4.0
+
+riesen-lebensbaum-thuja-plicata--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/189375857
+  Urheber: Daniel Kennedy
+  Lizenz: CC BY 4.0
+
+echte-quitte-cydonia-oblonga--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20180423Cydonia_oblonga1.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+echte-quitte-cydonia-oblonga--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/404896020
+  Urheber: zebedeugalinha
+  Lizenz: CC BY 4.0
+
+aprikose-prunus-armeniaca-in-sorten--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/52312723
+  Urheber: etw
+  Lizenz: CC BY 4.0
+
+sauer-kirsche-prunus-cerasus-in-sorten--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/78388123
+  Urheber: Stephen James McWilliam
+  Lizenz: CC0
+
+pflaume-prunus-domestica-in-sorten--inat1-840sq.jpg
+  Quelle: http://www.inaturalist.org/observations/1807887
+  Urheber: Dave Behm
+  Lizenz: CC0
+
+pfirsich-prunus-persica-in-sorten--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/5573507
+  Urheber: Evan M. Raskin
+  Lizenz: CC BY 4.0
+
+pfirsich-prunus-persica-in-sorten--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/79809042
+  Urheber: lejones417
+  Lizenz: CC BY-SA 4.0
+
+birne-pyrus-communis-in-sorten--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/180036882
+  Urheber: bont
+  Lizenz: CC0
+
+birne-pyrus-communis-in-sorten--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/313553706
+  Urheber: fmunoz
+  Lizenz: CC BY 4.0
+
+schwarze-johannisbeere-ribes-nigrum--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/164902718
+  Urheber: Tyler Hacking
+  Lizenz: CC BY 4.0
+
+schwarze-johannisbeere-ribes-nigrum--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/78551843
+  Urheber: Yurii Basov
+  Lizenz: CC BY 4.0
+
+brombeere-rubus-laciniatus--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20110703-Rubus_laciniatus.jpg
+  Urheber: Malte
+  Lizenz: CC BY-SA 3.0
+
+brombeere-rubus-laciniatus--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Berries_3335.jpg
+  Urheber: Chris Light
+  Lizenz: CC BY-SA 4.0
+
+kultur-apfel-malus-domestica-in-sorten--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/273510153
+  Urheber: Alexander Dubynin
+  Lizenz: CC BY 4.0
+
+kultur-apfel-malus-domestica-in-sorten--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:1-3663_Rautatienomenapuun_hedelm%C3%A4t.jpg
+  Urheber: Matti Kivijärvi
+  Lizenz: CC BY-SA 4.0
+
+blaugruenes-stachelnuesschen-acaena-buchananii--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/138939697
+  Urheber: John Barkla
+  Lizenz: CC BY 4.0
+
+gewoehnliche-schafgarbe-achillea-millefolium--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/374741028
+  Urheber: olmagon
+  Lizenz: CC BY 4.0
+
+gewoehnliche-schafgarbe-achillea-millefolium--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/221247130
+  Urheber: prosperosity
+  Lizenz: CC BY 4.0
+
+garten-akelei-aquilegia-caerulea--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/368810050
+  Urheber: Anders Hastings
+  Lizenz: CC BY 4.0
+
+zwerg-astilbe-astilbe-chinensis-var-pumila--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Astilbe_chinensis_pumila._Locatie_De_Kruidhof.JPG
+  Urheber: Dominicus Johannes Bergsma
+  Lizenz: CC BY-SA 4.0
+
+netzblattstern-coreopsis-verticillata--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Coreopsis_2.jpg
+  Urheber: Neelix at English Wikipedia
+  Lizenz: Public domain
+
+netzblattstern-coreopsis-verticillata--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/379137118
+  Urheber: Nancy Anderson
+  Lizenz: CC BY-SA 4.0
+
+rote-garten-johannisbeere-ribes-rubrum--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20220622Ribes_rubrum1.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+rote-garten-johannisbeere-ribes-rubrum--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Ribes_rubrum_(white)_Hedemora_01.jpg
+  Urheber: Calle Eklund/V-wolf
+  Lizenz: CC BY-SA 3.0
+
+riesen-schleierkraut-gypsophila-paniculata--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/227822315
+  Urheber: Ane Hos
+  Lizenz: CC BY 4.0
+
+riesen-schleierkraut-gypsophila-paniculata--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/189192376
+  Urheber: Oleg Kosterin
+  Lizenz: CC BY 4.0
+
+kriechendes-schleierkraut-gypsophila-repens--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/50167366
+  Urheber: Tobias Schönberg
+  Lizenz: CC0
+
+kriechendes-schleierkraut-gypsophila-repens--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/170709895
+  Urheber: Gergely Nigg
+  Lizenz: CC BY 4.0
+
+felsen-steinkresse-aurinia-saxatilis--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20190424Aurinia_saxatilis1.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+felsen-steinkresse-aurinia-saxatilis--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Aurinia_saxatilis_%27Lutea%27_JdeM_01.jpg
+  Urheber: Cephas
+  Lizenz: CC BY-SA 4.0
+
+garten-rittersporn-delphinium-in-sorten--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Auckland,_the_domain,_winter_garden,_serra_temperata_12.jpg
+  Urheber: Francesco Bini
+  Lizenz: CC BY-SA 4.0
+
+garten-rittersporn-delphinium-in-sorten--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Delphinium_-_West_Garden_Hatfield_House_Herts_England.jpg
+  Urheber: Acabashi
+  Lizenz: CC BY-SA 4.0
+
+christrose-helleborus-niger--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:2006-12-18Helleborus_niger03.jpg
+  Urheber: Wildfeuer
+  Lizenz: CC BY 2.5
+
+christrose-helleborus-niger--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/20735557
+  Urheber: Riccardo Riva
+  Lizenz: CC BY 4.0
+
+pracht-scharte-liatris-spicata--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:-)_-_panoramio_-_Railwayman2016_(1).jpg
+  Urheber: Railwayman2016
+  Lizenz: CC BY-SA 3.0
+
+pracht-scharte-liatris-spicata--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/31024611
+  Urheber: Bonnie Semmling
+  Lizenz: CC BY 4.0
+
+pfennigkraut-lysimachia-nummularia--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/83452636
+  Urheber: Bruce Cook
+  Lizenz: CC0
+
+pfennigkraut-lysimachia-nummularia--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/18270102
+  Urheber: Julie Travaglini
+  Lizenz: CC BY 4.0
+
+kugel-primel-primula-denticulata--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/207397139
+  Urheber: Markus Lampinen
+  Lizenz: CC BY 4.0
+
+kugel-primel-primula-denticulata--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/30957588
+  Urheber: Siddarth Machado
+  Lizenz: CC BY 4.0
+
+teppich-fetthenne-sedum-spurium--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/320676227
+  Urheber: Michelle Lopez
+  Lizenz: CC0
+
+teppich-fetthenne-sedum-spurium--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/72203953
+  Urheber: Michel Langeveld
+  Lizenz: CC BY 4.0
+
+scharfer-mauerpfeffer-sedum-acre--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20140521Sedum_acre1.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+scharfer-mauerpfeffer-sedum-acre--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20180121Sedum_acre1.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+ausdauernder-lein-linum-perenne--inat1-840sq.jpg
+  Quelle: http://www.inaturalist.org/observations/6969
+  Urheber: tomhilton
+  Lizenz: CC BY 4.0
+
+ausdauernder-lein-linum-perenne--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:2016.04.22_11.36.43_DSC03559_-_Flickr_-_andrey_zharkikh.jpg
+  Urheber: Andrey Zharkikh from Salt Lake City, USA
+  Lizenz: CC BY 2.0
+
+kandelaber-koenigskerze-verbascum-olympicum--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/400261672
+  Urheber: Cody Hinchliff
+  Lizenz: CC BY 4.0
+
+gold-lauch-allium-moly--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/166050359
+  Urheber: bondarev
+  Lizenz: CC BY 4.0
+
+canna-canna-indica--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/249479686
+  Urheber: Christoph Moning
+  Lizenz: CC BY 4.0
+
+canna-canna-indica--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/41246660
+  Urheber: Guillermo López Escalera Argueta
+  Lizenz: CC BY-SA 4.0
+
+sand-thymian-thymus-serpyllum--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:20150520Thymus_serpyllum1.jpg
+  Urheber: AnRo0002
+  Lizenz: CC0
+
+sand-thymian-thymus-serpyllum--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/67194595
+  Urheber: Felicia Seichter
+  Lizenz: CC BY 4.0
+
+arends-steinbrech-saxifraga-x-arendsii--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Fleurs_confinement_IMG_20200317_151134.jpg
+  Urheber: Patafisik
+  Lizenz: CC BY-SA 4.0
+
+arends-steinbrech-saxifraga-x-arendsii--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/212933619
+  Urheber: Piermario Maculan
+  Lizenz: CC0
+
+herbst-zeitlose-colchicum-autumnale--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/63026448
+  Urheber: Markus Krieger
+  Lizenz: CC BY 4.0
+
+herbst-zeitlose-colchicum-autumnale--inat2-840sq.jpg
+  Quelle: http://www.inaturalist.org/observations/4113968
+  Urheber: Conrad Altmann
+  Lizenz: CC BY 4.0
+
+hyazinthe-hyacinthus-orientalis--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/341221356
+  Urheber: Holly Hodges
+  Lizenz: CC BY 4.0
+
+hyazinthe-hyacinthus-orientalis--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/150014879
+  Urheber: Laura Mae
+  Lizenz: CC BY 4.0
+
+gelbe-narzisse-narcissus-pseudonarcissus--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/148307860
+  Urheber: Daniele Giugia
+  Lizenz: CC BY 4.0
+
+gelbe-narzisse-narcissus-pseudonarcissus--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/109045706
+  Urheber: kitkat22
+  Lizenz: CC BY 4.0
+
+koenigsfarn-osmunda-regalis--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/383772591
+  Urheber: Derek Duplessis
+  Lizenz: CC BY 4.0
+
+koenigsfarn-osmunda-regalis--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/27115416
+  Urheber: Mike B
+  Lizenz: CC BY-SA 4.0
+
+wiesen-blaustrahlhafer-helictotrichon-sempervirens--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Dwarf_Oatgrass_5746.jpg
+  Urheber: Chris Light
+  Lizenz: CC BY-SA 4.0
+
+dichter-narzisse-narcissus-poeticus--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:A_Flower_of_a_Narcissus.jpg
+  Urheber: Uwe W.
+  Lizenz: CC BY-SA 3.0
+
+dichter-narzisse-narcissus-poeticus--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/159965911
+  Urheber: Gianluca Congi🪶🦆🌲
+  Lizenz: CC BY-SA 4.0
+
+flatter-binse-juncus-effusus--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:(MHNT)_Juncus_effusus_-_Young_plants.jpg
+  Urheber: Didier Descouens
+  Lizenz: CC BY-SA 4.0
+
+flatter-binse-juncus-effusus--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/147377525
+  Urheber: chiuluan
+  Lizenz: CC BY 4.0
+
+breitblaettriger-rohrkolben-typha-latifolia--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/397319584
+  Urheber: Jacob Moyer
+  Lizenz: CC0
+
+breitblaettriger-rohrkolben-typha-latifolia--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/58201864
+  Urheber: Patrick Hacker
+  Lizenz: CC BY 4.0
+
+dahlie-dahlia-in-sorten--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/252178345
+  Urheber: Neptalí Ramírez Marcial
+  Lizenz: CC BY 4.0
+
+seerose-nymphaea-in-sorten--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/81379670
+  Urheber: Bonnie Semmling
+  Lizenz: CC BY 4.0
+
+seerose-nymphaea-in-sorten--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/388662830
+  Urheber: Dustin Snider
+  Lizenz: CC BY 4.0
+
+garten-stiefmuetterchen-viola-x-wittrockiana--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:%22Pens%C3%A9es%22_literally_thoughts,_from_Grevenmacher,_LU.jpg
+  Urheber: Denise Hastert
+  Lizenz: CC BY-SA 4.0
+
+garten-stiefmuetterchen-viola-x-wittrockiana--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:(Viola_tricolor_)_-_panoramio.jpg
+  Urheber: collage bird's eye v…
+  Lizenz: CC BY-SA 3.0
+
+japanische-kamelie-camellia-japonica--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/194088710
+  Urheber: Hugo Innes
+  Lizenz: CC BY 4.0
+
+japanische-kamelie-camellia-japonica--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:0553Gb._%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%B8%D0%B9_%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4._%D0%9A%D0%B0%D0%BC%D0%B5%D0%BB%D0%B8%D1%8F_%D1%8F%D0%BF%D0%BE%D0%BD%D1%81%D0%BA%D0%B0%D1%8F.jpg
+  Urheber: Александровы АГ
+  Lizenz: CC BY-SA 4.0
+
+echte-zitrone-citrus-limon--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/332885727
+  Urheber: Niyan Shehan
+  Lizenz: CC0
+
+begonie-begonia-x-semperflorens-cultorum--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Begonia_(7774257544).jpg
+  Urheber: darius_saulenas
+  Lizenz: CC BY 2.0
+
+begonie-begonia-x-semperflorens-cultorum--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Begonia_semperflorens_%27Stara_Blanc%27_in_Jardin_des_Plantes_de_Toulouse_01.jpg
+  Urheber: Krzysztof Golik
+  Lizenz: CC BY-SA 4.0
+
+fuchsie-fuchsia-in-sorten--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Arete_de_reina.jpg
+  Urheber: ByronGo77
+  Lizenz: CC0
+
+fuchsie-fuchsia-in-sorten--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:-i---i-_(17660470603).jpg
+  Urheber: MATHIAS, M H from Guaratinguetá, Brasil
+  Lizenz: CC BY 2.0
+
+birken-feige-ficus-benjamina--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/176421919
+  Urheber: Greg Tasney
+  Lizenz: CC BY-SA 4.0
+
+waldmeister-galium-odoratum--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/329506808
+  Urheber: Peter de Lange
+  Lizenz: CC0
+
+waldmeister-galium-odoratum--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/119414047
+  Urheber: Patrycja Iciek
+  Lizenz: CC BY 4.0
+
+echte-kamille-matricaria-recutita--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/158078027
+  Urheber: KAnatoliy
+  Lizenz: CC BY 4.0
+
+duftveilchen-viola-odorata--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/40021186
+  Urheber: Katerina Kalogerini
+  Lizenz: CC BY 4.0
+
+duftveilchen-viola-odorata--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/117255004
+  Urheber: Étienne Lacroix-Carignan
+  Lizenz: CC0
+
+gewoehnliche-akelei-aquilegia-vulgaris--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/123355248
+  Urheber: xulescu_g
+  Lizenz: CC BY-SA 4.0
+
+berg-aster-aster-amellus--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/247754499
+  Urheber: Vladislav Tsepilov
+  Lizenz: CC0
+
+berg-aster-aster-amellus--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/313056537
+  Urheber: Mirko Ubović
+  Lizenz: CC0
+
+weiss-klee-trifolium-repens--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:%22Beauty_to_the_Greenery%22.jpg
+  Urheber: Bishwash kc
+  Lizenz: CC BY-SA 4.0
+
+weiss-klee-trifolium-repens--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/221521630
+  Urheber: Tom Norton
+  Lizenz: CC BY 4.0
+
+kriech-quecke-elymus-repens--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/6738892
+  Urheber: Chad Zirbel
+  Lizenz: CC0
+
+gelber-frauenschuh-cypripedium-calceolus--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:2018_Lichtenegg_04.jpg
+  Urheber: Derzno
+  Lizenz: CC BY-SA 4.0
+
+gelber-frauenschuh-cypripedium-calceolus--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/33792466
+  Urheber: Dmitry Kulakov
+  Lizenz: CC BY 4.0
+
+weisser-krokus-crocus-vernus-subsp-albiflorus--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/340068095
+  Urheber: Jose Gutierrez Higa
+  Lizenz: CC BY 4.0
+
+weisser-krokus-crocus-vernus-subsp-albiflorus--inat2-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/348690301
+  Urheber: vcpd
+  Lizenz: CC BY-SA 4.0
+
+echte-schluesselblume-primula-veris--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/270238276
+  Urheber: Mirko Ubović
+  Lizenz: CC0
+
+echte-schluesselblume-primula-veris--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:2013.04.29.-06-Kuehkopf_Stockstadt--Wiesen-Schluesselblume.jpg
+  Urheber: Andreas Eichler
+  Lizenz: CC BY-SA 3.0
+
+zuckerhut-fichte-picea-glauca-conica--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:2012_CommonwealthAve_Boston_USA_April_46905.jpg
+  Urheber: M2545
+  Lizenz: CC BY 3.0
+
+zuckerhut-fichte-picea-glauca-conica--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:2012_CommonwealthAve_Boston_USA_April_48297.jpg
+  Urheber: M2545
+  Lizenz: CC BY 3.0
+
+kissen-aster-aster-dumosus--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Symphyotrichum_dumosum_100127249_(cropped).jpg
+  Urheber: Becky
+  Lizenz: CC0
+
+kissen-aster-aster-dumosus--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Symphyotrichum_dumosum_102374396.jpg
+  Urheber: Becky
+  Lizenz: CC0
+
+tulpe-tulipa-in-sorten--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E7%9F%B3%E5%BB%88%E8%A1%97_Shixia_Street_event_%E6%B7%B1%E5%9C%B3%E7%9F%B3%E5%BB%88%E8%BF%8E%E6%98%A5%E8%8A%B1%E5%B8%82_Shenzhen_Spring_Festival_Flower_Fair_%E9%AC%B1%E9%87%91%E9%A6%99_February_2024_R12S_02.jpg
+  Urheber: Lanesihouemc POmeit
+  Lizenz: CC0
+
+tulpe-tulipa-in-sorten--inat1-840sq.jpg
+  Quelle: https://www.inaturalist.org/observations/12369573
+  Urheber: Joseph D Kurtz
+  Lizenz: CC BY 4.0
+
+blau-schwingel-festuca-cinerea--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Festuca_cinerea_elijah_blue.jpg
+  Urheber: Stickpen
+  Lizenz: CC0
+
+blau-schwingel-festuca-cinerea--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Festuca-elijahblue.jpg
+  Urheber: Stickpen
+  Lizenz: Public domain
+
+strauchige-dracaene-dracaena-fragrans--wiki1-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:Dracaena_fragrans_massangeana.jpg
+  Urheber: jkrup4
+  Lizenz: Public domain
+
+strauchige-dracaene-dracaena-fragrans--wiki2-840sq.jpg
+  Quelle: https://commons.wikimedia.org/wiki/File:At_Jard%C3%ADn_de_Aclimataci%C3%B3n_de_La_Orotava_2023_009.jpg
+  Urheber: Photograph by Mike Peel (www.mikepeel.net).
+  Lizenz: CC BY-SA 4.0
