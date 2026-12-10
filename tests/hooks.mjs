@@ -2,7 +2,7 @@
  * Test-Lader für `node --test` – ohne zusätzliche Abhängigkeiten:
  * - übersetzt .ts/.tsx aus src/ mit dem vorhandenen TypeScript-Compiler,
  * - löst Importe ohne Dateiendung auf (wie Vite),
- * - stellt `virtual:pflanzen-bilder` und `import.meta.env` bereit.
+ * - stellt `virtual:pflanzen-bilder`, `virtual:bildnachweise` und `import.meta.env` bereit.
  */
 import { registerHooks } from "node:module";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
@@ -29,6 +29,7 @@ function listImages(dir) {
 registerHooks({
   resolve(specifier, context, nextResolve) {
     if (specifier === VIRTUAL) return { url: "virtual:pflanzen-bilder", shortCircuit: true };
+    if (specifier === "virtual:bildnachweise") return { url: "virtual:bildnachweise", shortCircuit: true };
     if ((specifier.startsWith("./") || specifier.startsWith("../")) && context.parentURL?.startsWith("file:")) {
       const base = fileURLToPath(new URL(specifier, context.parentURL));
       if (!/\.[cm]?[jt]sx?$/.test(base))
@@ -42,6 +43,14 @@ registerHooks({
       return {
         format: "module",
         source: `export default ${JSON.stringify(listImages(join(PUBLIC, "pflanzen-bilder")))};`,
+        shortCircuit: true,
+      };
+    if (url === "virtual:bildnachweise")
+      return {
+        format: "module",
+        source:
+          `import { readFileSync } from "node:fs"; import { parseCredits } from ${JSON.stringify(pathToFileURL(join(ROOT, "src/credits.ts")).href)};` +
+          `export default parseCredits(readFileSync(${JSON.stringify(join(PUBLIC, "pflanzen-bilder/wiki/QUELLEN.txt"))}, "utf8"));`,
         shortCircuit: true,
       };
     if (url.startsWith("file:") && /\.tsx?$/.test(url) && !url.includes("/node_modules/")) {

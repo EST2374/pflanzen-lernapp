@@ -8,7 +8,7 @@
 
 ## Noch ohne Bild (1)
 
-Für diese Pflanzen gibt es noch kein Bild (bisher gesucht: Wikimedia Commons und iNaturalist, nur CC0/Public Domain).
+Für diese Pflanzen gibt es noch kein Bild (bisher gesucht: Wikimedia Commons und iNaturalist, CC0/Public Domain sowie CC BY/BY-SA).
 
 - Forrests Rhododendron – *Rhododendron forrestii Repens-Grp.* (Laubgehölze)
 

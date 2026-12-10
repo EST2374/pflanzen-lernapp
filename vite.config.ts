@@ -1,8 +1,9 @@
 import { defineConfig, Plugin } from "vite";
 import react from "@vitejs/plugin-react";
-import { readdirSync, statSync } from "node:fs";
+import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative, sep, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { parseCredits } from "./src/credits";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const PUBLIC = join(ROOT, "public");
@@ -44,8 +45,24 @@ function plantImages(): Plugin {
   };
 }
 
+const CREDITS = "virtual:bildnachweise";
+const QUELLEN = join(IMG_DIR, "wiki", "QUELLEN.txt");
+
+/** Bildnachweise (nur Bilder mit Namensnennungspflicht) als kleines Modul aus QUELLEN.txt. */
+function imageCredits(): Plugin {
+  return {
+    name: "bildnachweise",
+    resolveId: (id) => (id === CREDITS ? "\0" + CREDITS : null),
+    load(id) {
+      if (id !== "\0" + CREDITS) return null;
+      this.addWatchFile(QUELLEN);
+      return `export default ${JSON.stringify(parseCredits(readFileSync(QUELLEN, "utf8")))};`;
+    },
+  };
+}
+
 // Beim Build für GitHub Pages liegt die App unter https://est2374.github.io/pflanzen-lernapp/
 export default defineConfig(({ command }) => ({
   base: command === "build" ? "/pflanzen-lernapp/" : "/",
-  plugins: [react(), plantImages()],
+  plugins: [react(), plantImages(), imageCredits()],
 }));

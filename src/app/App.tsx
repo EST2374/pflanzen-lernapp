@@ -1,7 +1,9 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState, type MouseEvent } from "react";
 import { plants } from "../data";
 import { EXAM_ICON, EXAM_LABEL, ExamMode, loadExam, saveExam } from "../features";
 import { onImagesChanged } from "../images";
+import { creditFor, licenseUrl } from "../credits";
+import credits from "virtual:bildnachweise";
 import { inZ, poolOf, Z_LABEL, Z_MODES, ZMode } from "../util";
 import { Ctx, View } from "./context";
 import { Select } from "./common";
@@ -270,8 +272,29 @@ export function App({ initialMsg }: { initialMsg: string }) {
       {lightbox && (
         <div id="lb" onClick={() => setLightbox(null)}>
           <img src={lightbox} alt="" />
+          <Credit url={lightbox} />
         </div>
       )}
     </Ctx.Provider>
+  );
+}
+
+/** Namensnennung unter dem vergrößerten Bild – nur bei CC-BY-Bildern (gemeinfreie brauchen keine). */
+function Credit({ url }: { url: string }) {
+  const c = creditFor(url, credits);
+  if (!c) return null;
+  const lu = licenseUrl(c.l);
+  const stop = (e: MouseEvent) => e.stopPropagation();
+  return (
+    <p className="lb-credit" onClick={stop}>
+      Foto: <span title={c.a}>{c.a.length > 60 ? c.a.slice(0, 57) + "…" : c.a}</span> ·{" "}
+      {lu ? <a href={lu} target="_blank" rel="noopener noreferrer">{c.l}</a> : c.l}
+      {c.q.startsWith("http") && (
+        <>
+          {" "}· <a href={c.q} target="_blank" rel="noopener noreferrer">Quelle</a>
+        </>
+      )}
+      {" "}· zugeschnitten
+    </p>
   );
 }

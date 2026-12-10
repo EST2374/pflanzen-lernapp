@@ -49,7 +49,7 @@ out = [
 missing = [(grp, b, d) for grp, b, d, key in plants if key not in files_by_key]
 if missing:
     out += [f"## Noch ohne Bild ({len(missing)})", "",
-            "Für diese Pflanzen gibt es noch kein Bild (bisher gesucht: Wikimedia Commons und iNaturalist, nur CC0/Public Domain).", ""]
+            "Für diese Pflanzen gibt es noch kein Bild (bisher gesucht: Wikimedia Commons und iNaturalist, CC0/Public Domain sowie CC BY/BY-SA).", ""]
     out += [f"- {d} – *{b}* ({grp})" for grp, b, d in missing] + [""]
 last = None
 for grp, b, d, key in plants:

@@ -24,6 +24,7 @@ Tests: `tests/*.test.ts` mit dem eingebauten `node:test` (keine Extra-Abhängigk
 - `src/features.ts` – Prüfungsmodus Winter/Sommer, Saison-Ableitung, `SEASON_OVERRIDE`.
 - `src/images.ts` – Bildzuordnung über Dateinamen, Uploads in IndexedDB.
 - `src/util.ts` – Hilfen (`mix`, `rnd`, `withImages`, `variedImages`, `distractorsFor`, `loadChoice`/`loadKnown`, …).
+- `src/credits.ts` – Bildnachweise aus `QUELLEN.txt` (nur CC BY …), als `virtual:bildnachweise` bereitgestellt und in der Lightbox angezeigt.
 - `src/names.ts` – Namenslogik: `checkTyped` (Eintipp-Antworten), `shortBot`, `parseBotanicalParts`, `cleanPart`, `judgeSpeech`.
 - `src/app/App.tsx` – Navigation, Filter, Quiz-Arten-Auswahl (`QuizType`).
 - `src/app/games.tsx` – Quiz-Spiele (Suchspiel, Gattungsvergleich, Namensteile, Zuordnen), `Collage`.
