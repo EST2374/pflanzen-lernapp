@@ -303,20 +303,20 @@
 <td align="center" valign="top"><a href="blutroter-hartriegel-cornus-sanguinea--inat2-840sq.jpg"><img src="blutroter-hartriegel-cornus-sanguinea--inat2-840sq.jpg" width="150" alt="Blutroter Hartriegel"></a><br><sub>CC0 · <a href="https://www.inaturalist.org/observations/360140760">Quelle</a></sub></td>
 </tr></table>
 
-### Gewöhnliche Hasel – *Corylus avellana* (4)
+### Gewöhnliche Hasel – *Corylus avellana* (2)
 
 <table><tr>
-<td align="center" valign="top"><a href="gewoehnliche-hasel-corylus-avellana--foto1-840sq.jpg"><img src="gewoehnliche-hasel-corylus-avellana--foto1-840sq.jpg" width="150" alt="Gewöhnliche Hasel"></a><br><sub>CC0 · eigenes Foto</sub></td>
-<td align="center" valign="top"><a href="gewoehnliche-hasel-corylus-avellana--foto2-winter-840sq.jpg"><img src="gewoehnliche-hasel-corylus-avellana--foto2-winter-840sq.jpg" width="150" alt="Gewöhnliche Hasel"></a><br><sub>CC0 ❄️ · eigenes Foto</sub></td>
 <td align="center" valign="top"><a href="gewoehnliche-hasel-corylus-avellana--inat1-840sq.jpg"><img src="gewoehnliche-hasel-corylus-avellana--inat1-840sq.jpg" width="150" alt="Gewöhnliche Hasel"></a><br><sub>CC0 · <a href="https://www.inaturalist.org/observations/119747827">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="gewoehnliche-hasel-corylus-avellana--inat2-840sq.jpg"><img src="gewoehnliche-hasel-corylus-avellana--inat2-840sq.jpg" width="150" alt="Gewöhnliche Hasel"></a><br><sub>CC0 · <a href="https://www.inaturalist.org/observations/20421636">Quelle</a></sub></td>
 </tr></table>
 
-### Baum-Hasel – *Corylus colurna* (4)
+### Baum-Hasel – *Corylus colurna* (6)
 
 <table><tr>
 <td align="center" valign="top"><a href="baum-hasel-corylus-colurna--cc1-840sq.jpg"><img src="baum-hasel-corylus-colurna--cc1-840sq.jpg" width="150" alt="Baum-Hasel"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:20120827Corylus_colurna5.jpg">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="baum-hasel-corylus-colurna--cc2-840sq.jpg"><img src="baum-hasel-corylus-colurna--cc2-840sq.jpg" width="150" alt="Baum-Hasel"></a><br><sub>CC0 · <a href="https://commons.wikimedia.org/wiki/File:Corylus_colurna_foliage_oct2026_manu.jpg">Quelle</a></sub></td>
+<td align="center" valign="top"><a href="baum-hasel-corylus-colurna--foto1-840sq.jpg"><img src="baum-hasel-corylus-colurna--foto1-840sq.jpg" width="150" alt="Baum-Hasel"></a><br><sub>CC0 · eigenes Foto</sub></td>
+<td align="center" valign="top"><a href="baum-hasel-corylus-colurna--foto2-winter-840sq.jpg"><img src="baum-hasel-corylus-colurna--foto2-winter-840sq.jpg" width="150" alt="Baum-Hasel"></a><br><sub>CC0 ❄️ · eigenes Foto</sub></td>
 <td align="center" valign="top"><a href="baum-hasel-corylus-colurna--inat1-840sq.jpg"><img src="baum-hasel-corylus-colurna--inat1-840sq.jpg" width="150" alt="Baum-Hasel"></a><br><sub>CC0 · <a href="https://www.inaturalist.org/observations/259558437">Quelle</a></sub></td>
 <td align="center" valign="top"><a href="baum-hasel-corylus-colurna--inat2-840sq.jpg"><img src="baum-hasel-corylus-colurna--inat2-840sq.jpg" width="150" alt="Baum-Hasel"></a><br><sub>CC0 · <a href="https://www.inaturalist.org/observations/395777255">Quelle</a></sub></td>
 </tr></table>
