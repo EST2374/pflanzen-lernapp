@@ -27,8 +27,10 @@ export function creditFor(url: string, map: Record<string, Credit>): Credit | un
 /** Link zur Lizenz bei Creative Commons, z. B. „CC BY-SA 4.0“ → …/licenses/by-sa/4.0/, „CC0“ → …/publicdomain/zero/1.0/ */
 export function licenseUrl(l: string): string | undefined {
   if (/^CC0\b/i.test(l)) return "https://creativecommons.org/publicdomain/zero/1.0/deed.de";
-  const m = /^CC (BY(?:-SA)?) (\d\.\d)/i.exec(l);
-  return m ? `https://creativecommons.org/licenses/${m[1].toLowerCase()}/${m[2]}/deed.de` : undefined;
+  // optional mit Länderkürzel portierter Lizenzen, z. B. „CC BY-SA 3.0 de“ → …/by-sa/3.0/de/
+  const m = /^CC (BY(?:-SA)?) (\d\.\d)(?: ([a-z]{2}))?\b/i.exec(l);
+  const port = m?.[3] ? `${m[3].toLowerCase()}/` : "";
+  return m ? `https://creativecommons.org/licenses/${m[1].toLowerCase()}/${m[2]}/${port}deed.de` : undefined;
 }
 
 /** Anzeigename der Lizenz („Public domain“ → „gemeinfrei“). */

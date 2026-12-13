@@ -42,6 +42,7 @@ test("creditFor findet den Nachweis über den Dateinamen", () => {
 test("licenseUrl verlinkt auf Creative Commons", () => {
   assert.equal(licenseUrl("CC BY-SA 4.0"), "https://creativecommons.org/licenses/by-sa/4.0/deed.de");
   assert.equal(licenseUrl("CC BY 2.0"), "https://creativecommons.org/licenses/by/2.0/deed.de");
+  assert.equal(licenseUrl("CC BY-SA 3.0 de"), "https://creativecommons.org/licenses/by-sa/3.0/de/deed.de");
   assert.equal(licenseUrl("CC0"), "https://creativecommons.org/publicdomain/zero/1.0/deed.de");
   assert.equal(licenseUrl("Public domain"), undefined);
   assert.equal(licenseLabel("Public domain"), "gemeinfrei");
