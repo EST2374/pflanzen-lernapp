@@ -107,3 +107,18 @@ const lev = (a: string, b: string): number => {
   return d[b.length];
 };
 export const levenshtein = lev;
+
+/** Pflanzen alphabetisch nach botanischem Namen (Groß-/Kleinschreibung und Akzente egal), ohne das Original zu ändern. */
+export const sortByBotanical = (list: Plant[]): Plant[] =>
+  [...list].sort((a, b) => a.b.localeCompare(b.b, "de", { sensitivity: "base", numeric: true }));
+
+/** Bilder im Hintergrund laden und dekodieren, damit sie beim Anzeigen sofort da sind. */
+export function preloadImages(urls: string[]): void {
+  if (typeof Image === "undefined") return;
+  for (const u of urls) {
+    const img = new Image();
+    img.decoding = "async";
+    img.src = u;
+    img.decode?.().catch(() => {});
+  }
+}

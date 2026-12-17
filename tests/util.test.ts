@@ -2,7 +2,7 @@ import { test, beforeEach } from "node:test";
 import assert from "node:assert/strict";
 import { plants, Plant, PlantImage } from "../src/data.ts";
 import { initSeasons } from "../src/features.ts";
-import { distractorsFor, levenshtein, loadChoice, loadKnown, mix, poolOf, rnd, saveChoice, variedImages } from "../src/util.ts";
+import { distractorsFor, levenshtein, loadChoice, loadKnown, mix, poolOf, preloadImages, rnd, saveChoice, sortByBotanical, variedImages } from "../src/util.ts";
 import { installStorage } from "./storage.ts";
 
 initSeasons();
@@ -120,4 +120,18 @@ test("poolOf filtert nach Zwischenprüfung (Z) / ohne Z", () => {
   assert.ok(z.every((p) => p.z) && nz.every((p) => !p.z));
   assert.equal(z.length + nz.length, plants.length);
   assert.equal(poolOf({ ...f, z: "alle" }).length, plants.length);
+});
+
+test("sortByBotanical sortiert alphabetisch und lässt das Original unverändert", () => {
+  const sample = mix(plants.slice(0, 30));
+  const before = [...sample];
+  const sorted = sortByBotanical(sample);
+  assert.deepEqual(sample, before);
+  assert.equal(sorted.length, sample.length);
+  for (let i = 1; i < sorted.length; i++)
+    assert.ok(sorted[i - 1].b.localeCompare(sorted[i].b, "de", { sensitivity: "base" }) <= 0, `${sorted[i - 1].b} vor ${sorted[i].b}`);
+});
+
+test("preloadImages läuft ohne DOM ohne Fehler", () => {
+  preloadImages(["/a.jpg"]);
 });

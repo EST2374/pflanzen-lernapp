@@ -11,7 +11,7 @@ export function Pics({ urls, alt }: { urls: string[]; alt: string }) {
   return (
     <div className="grid" data-n={n}>
       {urls.slice(0, 5).map((u) => (
-        <img key={u} src={u} alt={alt} onClick={() => openLightbox(u)} />
+        <img key={u} src={u} alt={alt} decoding="async" onClick={() => openLightbox(u)} />
       ))}
     </div>
   );

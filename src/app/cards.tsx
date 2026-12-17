@@ -4,7 +4,18 @@ import { checkTyped } from "../names";
 import { imagesForExam, pickImages } from "../features";
 import { useApp } from "./context";
 import { Merkmal, Pics, Select, Tools, Verdict, Verwendung } from "./common";
-import { displayName, distractorsFor, KnownStatus, loadChoice, loadKnown, mix, rnd, saveChoice } from "../util";
+import {
+  displayName,
+  distractorsFor,
+  KnownStatus,
+  loadChoice,
+  loadKnown,
+  mix,
+  preloadImages,
+  rnd,
+  saveChoice,
+  sortByBotanical,
+} from "../util";
 
 export type Direction = "img" | "d2b" | "b2d";
 type AnswerMode = "mc" | "tx";
@@ -36,22 +47,45 @@ interface Card {
 function useDeck(dir: Direction, filter?: (p: Plant) => boolean) {
   const { pool: all, exam } = useApp();
   const pool = filter ? all.filter(filter) : all;
-  const last = useRef<Plant | null>(null);
-  const draw = useCallback((): Card | null => {
-    let list = pool;
-    if (dir === "img") {
-      const w = list.filter((p) => p.images.length);
-      if (w.length) list = w;
-    }
-    if (!list.length) return null;
-    const rest = list.filter((p) => p !== last.current);
-    const p = rnd(rest.length ? rest : list);
-    last.current = p;
-    return { p, pics: pickImages(p, imagesForExam(p, exam)), opts: mix([p, ...distractorsFor(p, 3)]) };
+  const poolKey = pool.map((p) => p.b).join("|");
+  const deckKey = `${poolKey}#${exam}#${dir}`;
+  const candidates = (): Plant[] => {
+    if (dir !== "img") return pool;
+    const w = pool.filter((p) => p.images.length);
+    return w.length ? w : pool;
+  };
+  const draw = useCallback(
+    (avoid: Plant | null): Card | null => {
+      const list = candidates();
+      if (!list.length) return null;
+      const rest = list.filter((p) => p !== avoid);
+      const p = rnd(rest.length ? rest : list);
+      return { p, pics: pickImages(p, imagesForExam(p, exam)), opts: mix([p, ...distractorsFor(p, 3)]) };
+    },
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [pool.map((p) => p.b).join("|"), exam, dir]);
-  const [card, setCard] = useState<Card | null>(draw);
-  return { card, next: () => setCard(draw()) };
+    [deckKey]
+  );
+  /** Nächste Karte ist schon gezogen und ihre Bilder werden im Hintergrund geladen. */
+  const upcoming = useRef<{ key: string; card: Card | null } | null>(null);
+  const prepare = (after: Card | null) => {
+    const c = draw(after?.p ?? null);
+    upcoming.current = { key: deckKey, card: c };
+    if (c) preloadImages(c.pics);
+  };
+  const [card, setCard] = useState<Card | null>(() => draw(null));
+  // Nach dem Anzeigen einer Karte die folgende vorbereiten (auch wenn Filter/Richtung wechseln).
+  useEffect(() => {
+    if (upcoming.current?.key !== deckKey || upcoming.current.card?.p === card?.p) prepare(card);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [card, deckKey]);
+  const next = () => {
+    const u = upcoming.current;
+    const ok = u && u.key === deckKey && u.card && u.card.p !== card?.p && candidates().includes(u.card.p);
+    const c = ok ? u.card : draw(card?.p ?? null);
+    upcoming.current = null;
+    setCard(c);
+  };
+  return { card, next };
 }
 
 const effective = (dir: Direction, p: Plant): Direction => (dir === "img" && !p.images.length ? "d2b" : dir);
@@ -196,8 +230,8 @@ export function Flashcards() {
     setTick((t) => t + 1);
   };
 
-  const known = pool.filter((p) => st[p.b] === "k");
-  const unknown = pool.filter((p) => st[p.b] === "n");
+  const known = sortByBotanical(pool.filter((p) => st[p.b] === "k"));
+  const unknown = sortByBotanical(pool.filter((p) => st[p.b] === "n"));
   const active = pool.filter((p) => st[p.b] !== "k").length;
 
   return (
